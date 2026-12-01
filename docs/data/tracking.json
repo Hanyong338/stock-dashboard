@@ -24475,7 +24475,7 @@
       "entry": 97500,
       "stop_line": 84642,
       "symbol": "012750.KS",
-      "status": "ACTIVE",
+      "status": "EXPIRED",
       "rets": [
         0.82,
         1.23,
@@ -24495,22 +24495,23 @@
         6.26,
         4.92,
         4.82,
-        5.23
+        5.23,
+        6.36
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-03T07:01:01.222359+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 89700,
-      "last_close": 102600,
+      "last_close": 103700,
       "hwm": 10.36,
       "hwm_day": 12,
       "mdd": -1.85,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 89700,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-11-30"
+      "final_ret": 6.36,
+      "closed_on": "2026-12-01",
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:TEL:SWING_PULLBACK:2026-11-03",
@@ -25103,13 +25104,14 @@
         33.48,
         31.04,
         37.0,
-        49.48
+        49.48,
+        46.23
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-04T07:05:08.143210+00:00",
       "reason": "기관 5일 중 5일 순매수(211억) + 240일선 위 10·20일선 지지",
       "stop": 169556,
-      "last_close": 275500,
+      "last_close": 269500,
       "hwm": 51.65,
       "hwm_day": 18,
       "mdd": -3.74,
@@ -25118,7 +25120,7 @@
       "stop_now": 184300,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:034730:TREND_RALLY:2026-11-04",
@@ -26061,22 +26063,23 @@
         -1.47,
         1.66,
         7.18,
-        11.6
+        11.6,
+        12.89
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-06T07:01:00.626727+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 49956,
-      "last_close": 60600,
-      "hwm": 13.44,
-      "hwm_day": 16,
+      "last_close": 61300,
+      "hwm": 15.47,
+      "hwm_day": 17,
       "mdd": -8.66,
       "tp_pct": 12.0,
       "tp_day": 16,
       "stop_now": 54300,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:241710:TREND_RALLY:2026-11-06",
@@ -26531,13 +26534,14 @@
         8.76,
         2.06,
         3.61,
-        7.56
+        7.56,
+        6.87
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-09T07:01:00.833408+00:00",
       "reason": "기관 5일 중 5일 순매수(950억) + 240일선 위 10·20일선 지지",
       "stop": 27828,
-      "last_close": 31300,
+      "last_close": 31100,
       "hwm": 13.23,
       "hwm_day": 8,
       "mdd": 0.0,
@@ -26546,7 +26550,7 @@
       "stop_now": 29100,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:317400:TREND_RALLY:2026-11-09",
@@ -26985,14 +26989,15 @@
         13.28,
         15.57,
         19.12,
-        22.25
+        22.25,
+        19.88
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-10T00:41:01.210335+00:00",
       "reason": "240일선 10,906 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 167억",
       "stop": 11584,
-      "checked_for": "2026-11-30",
-      "last_close": 14450,
+      "checked_for": "2026-12-01",
+      "last_close": 14170,
       "hwm": 30.29,
       "hwm_day": 10,
       "mdd": -1.1,
@@ -27108,14 +27113,15 @@
         2.11,
         0.68,
         -0.17,
-        0.17
+        0.17,
+        2.53
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-10T00:41:01.210335+00:00",
       "reason": "240일선 116,700 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 91억",
       "stop": 116032,
-      "checked_for": "2026-11-30",
-      "last_close": 118600,
+      "checked_for": "2026-12-01",
+      "last_close": 121400,
       "hwm": 7.26,
       "hwm_day": 4,
       "mdd": -2.36,
@@ -27941,13 +27947,14 @@
         3.8,
         5.89,
         9.15,
-        12.02
+        12.02,
+        9.84
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-11T07:01:00.593006+00:00",
       "reason": "외국인 순매수 63억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 11868,
-      "last_close": 14450,
+      "last_close": 14170,
       "hwm": 19.38,
       "hwm_day": 9,
       "mdd": -2.95,
@@ -27956,7 +27963,7 @@
       "stop_now": 12900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:036540:CLOSING_BET:2026-11-11",
@@ -28146,22 +28153,23 @@
         62.36,
         55.79,
         58.11,
-        84.56
+        84.56,
+        82.24
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-11T07:01:00.593006+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 23828,
-      "last_close": 47800,
-      "hwm": 91.31,
-      "hwm_day": 13,
+      "last_close": 47200,
+      "hwm": 93.82,
+      "hwm_day": 14,
       "mdd": 0.0,
       "tp_pct": 12.0,
       "tp_day": 1,
       "stop_now": 25900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:181710:TREND_RALLY:2026-11-11",
@@ -28268,13 +28276,14 @@
         24.33,
         27.95,
         19.77,
-        22.05
+        22.05,
+        24.33
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-11T07:01:00.593006+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 265151,
-      "last_close": 321000,
+      "last_close": 327000,
       "hwm": 32.32,
       "hwm_day": 11,
       "mdd": -1.9,
@@ -28283,7 +28292,7 @@
       "stop_now": 265151,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:121600:TREND_RALLY:2026-11-11",
@@ -29678,22 +29687,23 @@
         1.47,
         2.11,
         4.21,
-        9.47
+        9.47,
+        8.84
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-13T07:01:00.497046+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 21850,
-      "last_close": 26000,
-      "hwm": 10.32,
-      "hwm_day": 11,
+      "last_close": 25850,
+      "hwm": 11.79,
+      "hwm_day": 12,
       "mdd": 0.0,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 21850,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:ROP:SWING_PULLBACK:2026-11-13",
@@ -30167,22 +30177,23 @@
         0.0,
         0.0,
         1.13,
-        2.93
+        2.93,
+        3.61
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-16T07:01:00.975422+00:00",
       "reason": "외국인 순매수 80억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 20914,
-      "last_close": 22800,
-      "hwm": 2.93,
-      "hwm_day": 10,
+      "last_close": 22950,
+      "hwm": 4.51,
+      "hwm_day": 11,
       "mdd": -4.29,
       "tp_pct": 5.0,
       "tp_day": null,
       "stop_now": 20914,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:001450:CLOSING_BET:2026-11-16",
@@ -30744,22 +30755,23 @@
         54.8,
         61.27,
         71.08,
-        74.51
+        74.51,
+        80.49
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-17T07:01:00.843817+00:00",
       "reason": "1차 상승 +67% · 고점 후 12거래일 조정 · 거래량 71% 감소 · 20일선 지지",
       "stop": 95745,
-      "last_close": 178000,
-      "hwm": 84.31,
-      "hwm_day": 8,
+      "last_close": 184100,
+      "hwm": 92.75,
+      "hwm_day": 10,
       "mdd": 0.0,
       "tp_pct": 8.0,
       "tp_day": 1,
       "stop_now": 102000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:086450:TREND_RALLY:2026-11-17",
@@ -30788,13 +30800,14 @@
         2.42,
         3.02,
         2.42,
-        5.24
+        5.24,
+        3.83
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-17T07:01:00.843817+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 22816,
-      "last_close": 26100,
+      "last_close": 25750,
       "hwm": 8.06,
       "hwm_day": 2,
       "mdd": -2.42,
@@ -30803,7 +30816,7 @@
       "stop_now": 22816,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:009420:TREND_RALLY:2026-11-17",
@@ -30832,22 +30845,23 @@
         1.68,
         3.36,
         8.21,
-        13.62
+        13.62,
+        12.31
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-17T07:01:00.843817+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 49312,
-      "last_close": 60900,
-      "hwm": 14.74,
-      "hwm_day": 9,
+      "last_close": 60200,
+      "hwm": 20.9,
+      "hwm_day": 10,
       "mdd": -5.78,
       "tp_pct": 12.0,
       "tp_day": 9,
       "stop_now": 53600,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:SPOT:SWING_PULLBACK:2026-11-17",
@@ -31545,22 +31559,23 @@
         -0.67,
         -0.67,
         0.45,
-        2.24
+        2.24,
+        2.91
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-18T07:27:57.096833+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 21231,
-      "last_close": 22800,
-      "hwm": 2.24,
-      "hwm_day": 8,
+      "last_close": 22950,
+      "hwm": 3.81,
+      "hwm_day": 9,
       "mdd": -4.93,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 21231,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:241710:TREND_RALLY:2026-11-18",
@@ -31623,22 +31638,23 @@
         -6.47,
         -3.48,
         -4.58,
-        -1.84
+        -1.84,
+        1.74
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-18T07:27:57.096833+00:00",
       "reason": "480일선 돌파 7회 실패 후 재돌파 · 상단 우상향",
       "stop": 18623,
-      "last_close": 19730,
-      "hwm": 0.5,
-      "hwm_day": 6,
+      "last_close": 20450,
+      "hwm": 2.49,
+      "hwm_day": 9,
       "mdd": -9.45,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 18623,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:BILL:CLOSING_BET:2026-11-18",
@@ -32158,7 +32174,7 @@
       "entry": 214500,
       "stop_line": 207000,
       "symbol": "068270.KS",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         -0.7,
         -5.83,
@@ -32166,22 +32182,23 @@
         1.17,
         0.47,
         3.03,
-        3.26
+        3.26,
+        3.5
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-19T07:01:00.808926+00:00",
       "reason": "외국인 순매수 76억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 201825,
-      "last_close": 221500,
-      "hwm": 3.96,
-      "hwm_day": 6,
+      "last_close": 222000,
+      "hwm": 5.36,
+      "hwm_day": 8,
       "mdd": -7.23,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 201825,
+      "tp_day": 8,
+      "stop_now": 214500,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:222800:CLOSING_BET:2026-11-19",
@@ -32394,13 +32411,14 @@
         14.34,
         13.4,
         14.15,
-        29.81
+        29.81,
+        28.49
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-19T07:01:00.808926+00:00",
       "reason": "전일 +15.2% 대량 급등 → 거래량 38% 급감 · 도지(+0.6%) · 10일선 종가 사수",
       "stop": 48760,
-      "last_close": 68800,
+      "last_close": 68100,
       "hwm": 41.13,
       "hwm_day": 7,
       "mdd": -7.17,
@@ -32409,7 +32427,7 @@
       "stop_now": 53000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:261780:TREND_RALLY:2026-11-19",
@@ -33196,22 +33214,23 @@
         1.88,
         1.17,
         3.76,
-        3.99
+        3.99,
+        4.23
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-20T07:21:45.120847+00:00",
       "reason": "기관 5일 중 4일 순매수(846억) + 240일선 위 10·20일선 지지",
       "stop": 195960,
-      "last_close": 221500,
-      "hwm": 4.69,
-      "hwm_day": 5,
+      "last_close": 222000,
+      "hwm": 6.1,
+      "hwm_day": 7,
       "mdd": -6.57,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 195960,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:356860:TREND_RALLY:2026-11-20",
@@ -33274,13 +33293,14 @@
         6.03,
         4.81,
         2.22,
-        -1.29
+        -1.29,
+        -0.07
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-20T07:21:45.120847+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 133011,
-      "last_close": 137600,
+      "last_close": 139300,
       "hwm": 9.61,
       "hwm_day": 4,
       "mdd": -3.87,
@@ -33289,7 +33309,7 @@
       "stop_now": 133011,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:204620:TREND_RALLY:2026-11-20",
@@ -33315,13 +33335,14 @@
         -4.15,
         3.03,
         4.94,
-        5.26
+        5.26,
+        0.64
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-20T07:21:45.120847+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 5768,
-      "last_close": 6600,
+      "last_close": 6310,
       "hwm": 7.5,
       "hwm_day": 5,
       "mdd": -8.77,
@@ -33330,7 +33351,7 @@
       "stop_now": 5768,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:KDP:SWING_PULLBACK:2026-11-20",
@@ -33856,22 +33877,23 @@
         36.95,
         42.67,
         51.34,
-        54.38
+        54.38,
+        59.67
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-23T07:03:15.561501+00:00",
       "reason": "기관 5일 중 4일 순매수(89억) + 240일선 위 10·20일선 지지",
       "stop": 106076,
-      "last_close": 178000,
-      "hwm": 63.05,
-      "hwm_day": 4,
+      "last_close": 184100,
+      "hwm": 70.51,
+      "hwm_day": 6,
       "mdd": -0.52,
       "tp_pct": 12.0,
       "tp_day": 2,
       "stop_now": 115300,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:437730:TREND_RALLY:2026-11-23",
@@ -33896,13 +33918,14 @@
         12.43,
         11.5,
         12.24,
-        27.64
+        27.64,
+        26.35
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-23T07:03:15.561501+00:00",
       "reason": "기관 5일 중 4일 순매수(288억) + 240일선 위 10·20일선 지지",
       "stop": 49588,
-      "last_close": 68800,
+      "last_close": 68100,
       "hwm": 38.78,
       "hwm_day": 5,
       "mdd": 0.0,
@@ -33911,7 +33934,7 @@
       "stop_now": 53900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:290550:TREND_RALLY:2026-11-23",
@@ -33936,13 +33959,14 @@
         1.86,
         4.35,
         10.71,
-        10.87
+        10.87,
+        8.39
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-23T07:03:15.561501+00:00",
       "reason": "기관 5일 중 4일 순매수(127억) + 240일선 위 10·20일선 지지",
       "stop": 29624,
-      "last_close": 35700,
+      "last_close": 34900,
       "hwm": 18.79,
       "hwm_day": 5,
       "mdd": -4.35,
@@ -33951,7 +33975,7 @@
       "stop_now": 32200,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:241710:TREND_RALLY:2026-11-23",
@@ -33975,13 +33999,14 @@
         14.66,
         13.07,
         6.71,
-        9.63
+        9.63,
+        6.8
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-23T07:03:15.561501+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 111718,
-      "last_close": 124100,
+      "last_close": 120900,
       "hwm": 19.7,
       "hwm_day": 3,
       "mdd": -3.53,
@@ -33990,7 +34015,7 @@
       "stop_now": 113200,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:ROP:SWING_PULLBACK:2026-11-23",
@@ -34657,13 +34682,14 @@
         -1.79,
         -3.17,
         -3.98,
-        -3.66
+        -3.66,
+        -1.38
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "기관 순매수 195억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 114758,
-      "last_close": 118600,
+      "last_close": 121400,
       "hwm": 0.73,
       "hwm_day": 1,
       "mdd": -6.09,
@@ -34672,7 +34698,7 @@
       "stop_now": 114758,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:457190:CLOSING_BET:2026-11-24",
@@ -34696,22 +34722,23 @@
         -4.5,
         -3.04,
         4.87,
-        9.12
+        9.12,
+        4.14
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "기관 순매수 25억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 75624,
-      "last_close": 89700,
-      "hwm": 9.73,
-      "hwm_day": 4,
+      "last_close": 85600,
+      "hwm": 11.56,
+      "hwm_day": 5,
       "mdd": -6.81,
       "tp_pct": 5.0,
       "tp_day": 3,
       "stop_now": 82200,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:003230:CLOSING_BET:2026-11-24",
@@ -34734,22 +34761,23 @@
         6.94,
         7.43,
         6.45,
-        8.58
+        8.58,
+        5.96
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "외국인 순매수 28억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 1142700,
-      "last_close": 1329000,
-      "hwm": 8.82,
-      "hwm_day": 4,
+      "last_close": 1297000,
+      "hwm": 9.72,
+      "hwm_day": 5,
       "mdd": -3.84,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 1224000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:068270:SWING_PULLBACK:2026-11-24",
@@ -34767,27 +34795,28 @@
       "entry": 209000,
       "stop_line": 204805,
       "symbol": "068270.KS",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         3.83,
         3.11,
         5.74,
-        5.98
+        5.98,
+        6.22
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "거래대금 4300억 장대양봉 · 고점 후 13거래일 조정 · 거래량 76% 감소 · 20일선 지지",
       "stop": 199685,
-      "last_close": 221500,
-      "hwm": 6.7,
-      "hwm_day": 3,
+      "last_close": 222000,
+      "hwm": 8.13,
+      "hwm_day": 5,
       "mdd": 0.0,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 199685,
+      "tp_day": 5,
+      "stop_now": 209000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:108490:TREND_RALLY:2026-11-24",
@@ -34811,13 +34840,14 @@
         -1.87,
         -4.59,
         2.89,
-        3.57
+        3.57,
+        2.04
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "기관 5일 중 3일 순매수(509억) + 240일선 위 10·20일선 지지",
       "stop": 270480,
-      "last_close": 304500,
+      "last_close": 300000,
       "hwm": 7.48,
       "hwm_day": 4,
       "mdd": -5.1,
@@ -34826,7 +34856,7 @@
       "stop_now": 270480,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:232140:TREND_RALLY:2026-11-24",
@@ -34883,9 +34913,10 @@
         -3.35,
         -4.49,
         16.27,
+        16.27,
         16.27
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-24T07:01:00.743761+00:00",
       "reason": "480일선 돌파 6회 실패 후 재돌파 · 상단 우상향",
       "stop": 12098,
@@ -34898,7 +34929,7 @@
       "stop_now": 13150,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:020150:TREND_RALLY:2026-11-24",
@@ -35542,22 +35573,23 @@
       "rets": [
         4.18,
         10.51,
-        12.73
+        12.73,
+        16.59
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "외국인 순매수 61억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 145268,
-      "last_close": 178000,
-      "hwm": 19.06,
-      "hwm_day": 2,
+      "last_close": 184100,
+      "hwm": 24.51,
+      "hwm_day": 4,
       "mdd": -2.28,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 157900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:161890:CLOSING_BET:2026-11-25",
@@ -35577,22 +35609,23 @@
       "rets": [
         2.26,
         0.62,
-        1.33
+        1.33,
+        7.4
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "기관 순매수 32억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 118036,
-      "last_close": 130000,
-      "hwm": 6.78,
-      "hwm_day": 1,
+      "last_close": 137800,
+      "hwm": 9.04,
+      "hwm_day": 4,
       "mdd": -2.57,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 128300,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:241710:CLOSING_BET:2026-11-25",
@@ -35614,13 +35647,14 @@
       "rets": [
         -1.39,
         -6.93,
-        -4.39
+        -4.39,
+        -6.86
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "기관 순매수 34억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 119416,
-      "last_close": 124100,
+      "last_close": 120900,
       "hwm": 4.39,
       "hwm_day": 1,
       "mdd": -9.71,
@@ -35629,7 +35663,7 @@
       "stop_now": 119416,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:060720:TREND_RALLY:2026-11-25",
@@ -35652,13 +35686,14 @@
       "rets": [
         2.26,
         4.06,
-        22.41
+        22.41,
+        29.1
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "480일선 돌파 7회 실패 후 재돌파 · 상단 우상향",
       "stop": 12236,
-      "last_close": 16280,
+      "last_close": 17170,
       "hwm": 32.33,
       "hwm_day": 3,
       "mdd": -0.83,
@@ -35667,7 +35702,7 @@
       "stop_now": 13300,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:042510:TREND_RALLY:2026-11-25",
@@ -35690,22 +35725,23 @@
       "rets": [
         4.32,
         25.55,
-        42.05
+        42.05,
+        42.71
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 13828,
-      "last_close": 21350,
-      "hwm": 48.04,
-      "hwm_day": 3,
+      "last_close": 21450,
+      "hwm": 51.7,
+      "hwm_day": 4,
       "mdd": -3.39,
       "tp_pct": 12.0,
       "tp_day": 2,
       "stop_now": 15030,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:128940:TREND_RALLY:2026-11-25",
@@ -35728,13 +35764,14 @@
       "rets": [
         0.0,
         5.25,
-        5.89
+        5.89,
+        5.36
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "기관 5일 중 4일 순매수(566억) + 240일선 위 10·20일선 지지",
       "stop": 445071,
-      "last_close": 494000,
+      "last_close": 491500,
       "hwm": 12.11,
       "hwm_day": 3,
       "mdd": -1.39,
@@ -35743,7 +35780,7 @@
       "stop_now": 466500,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:003350:TREND_RALLY:2026-11-25",
@@ -35765,22 +35802,23 @@
       "rets": [
         7.69,
         6.43,
-        3.47
+        3.47,
+        4.43
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 13571,
-      "last_close": 14000,
+      "last_close": 14130,
       "hwm": 10.72,
       "hwm_day": 2,
-      "mdd": -1.33,
+      "mdd": -1.85,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 13571,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:468530:TREND_RALLY:2026-11-25",
@@ -35800,13 +35838,14 @@
       "rets": [
         7.13,
         5.77,
-        5.77
+        5.77,
+        5.46
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-25T07:01:00.842263+00:00",
       "reason": "기관 5일 중 5일 순매수(105억) + 240일선 위 10·20일선 지지",
       "stop": 60628,
-      "last_close": 69700,
+      "last_close": 69500,
       "hwm": 13.81,
       "hwm_day": 2,
       "mdd": -1.67,
@@ -35815,7 +35854,7 @@
       "stop_now": 65900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:MRNA:SWING_PULLBACK:2026-11-25",
@@ -36194,16 +36233,17 @@
       "status": "HALF_TP",
       "rets": [
         14.61,
-        21.77
+        21.77,
+        19.28
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T00:41:01.146841+00:00",
       "reason": "시초 +3.8% 갭 · 시초가 137,800 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 902억",
       "stop": 134162,
-      "checked_for": "2026-11-30",
-      "last_close": 166700,
-      "hwm": 24.18,
-      "hwm_day": 2,
+      "checked_for": "2026-12-01",
+      "last_close": 163300,
+      "hwm": 26.66,
+      "hwm_day": 3,
       "mdd": -1.83,
       "tp_pct": 8.0,
       "tp_day": 1,
@@ -36228,14 +36268,15 @@
       "status": "HALF_TP",
       "rets": [
         3.3,
-        10.66
+        10.66,
+        7.12
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T00:41:01.146841+00:00",
       "reason": "240일선 17,290 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 226억",
       "stop": 17199,
-      "checked_for": "2026-11-30",
-      "last_close": 19420,
+      "checked_for": "2026-12-01",
+      "last_close": 18800,
       "hwm": 14.53,
       "hwm_day": 2,
       "mdd": 0.0,
@@ -36262,22 +36303,23 @@
       "status": "HALF_TP",
       "rets": [
         1.49,
-        18.46
+        18.46,
+        16.98
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "전일 +17.0% 대량 급등 → 거래량 30% 급감 · 도지(+0.1%) · 10일선 종가 사수",
       "stop": 37122,
-      "last_close": 47800,
-      "hwm": 22.8,
-      "hwm_day": 2,
+      "last_close": 47200,
+      "hwm": 24.41,
+      "hwm_day": 3,
       "mdd": -1.49,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 40350,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:282720:CLOSING_BET:2026-11-26",
@@ -36299,22 +36341,23 @@
       "status": "HALF_TP",
       "rets": [
         -1.03,
-        3.45
+        3.45,
+        3.36
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "480일선 장대양봉 종가 돌파 · 거래대금 808억 · 거래량 전일 546%",
       "stop": 9952,
-      "last_close": 11090,
-      "hwm": 7.56,
-      "hwm_day": 2,
+      "last_close": 11080,
+      "hwm": 16.79,
+      "hwm_day": 3,
       "mdd": -2.52,
       "tp_pct": 5.0,
       "tp_day": 2,
       "stop_now": 10720,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:003490:SWING_PULLBACK:2026-11-26",
@@ -36333,25 +36376,26 @@
       "entry": 29700,
       "stop_line": 29621,
       "symbol": "003490.KS",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         1.52,
-        5.39
+        5.39,
+        4.71
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "1차 상승 +29% · 고점 후 12거래일 조정 · 거래량 76% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 28880,
-      "last_close": 31300,
-      "hwm": 5.89,
-      "hwm_day": 2,
+      "last_close": 31100,
+      "hwm": 8.08,
+      "hwm_day": 3,
       "mdd": -1.85,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 28880,
+      "tp_day": 3,
+      "stop_now": 29700,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:267850:SWING_PULLBACK:2026-11-26",
@@ -36370,22 +36414,23 @@
       "status": "ACTIVE",
       "rets": [
         -0.53,
-        3.13
+        3.13,
+        0.31
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "1차 상승 +100% · 고점 후 12거래일 조정 · 거래량 67% 감소 · 10일선 도지 지지",
       "stop": 12555,
-      "last_close": 13520,
+      "last_close": 13150,
       "hwm": 6.03,
       "hwm_day": 2,
-      "mdd": -1.37,
+      "mdd": -4.73,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 12555,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:190510:TREND_RALLY:2026-11-26",
@@ -36407,13 +36452,14 @@
       "status": "HALF_TP",
       "rets": [
         3.19,
-        10.53
+        10.53,
+        7.0
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "480일선 돌파 7회 실패 후 재돌파 · 상단 우상향",
       "stop": 16164,
-      "last_close": 19420,
+      "last_close": 18800,
       "hwm": 14.4,
       "hwm_day": 2,
       "mdd": 0.0,
@@ -36422,7 +36468,7 @@
       "stop_now": 17570,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:161890:TREND_RALLY:2026-11-26",
@@ -36441,22 +36487,23 @@
       "status": "ACTIVE",
       "rets": [
         -1.6,
-        -0.91
+        -0.91,
+        5.03
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-26T07:01:00.845553+00:00",
       "reason": "기관 5일 중 5일 순매수(248억) + 240일선 위 10·20일선 지지",
       "stop": 126694,
-      "last_close": 130000,
-      "hwm": 2.44,
-      "hwm_day": 1,
+      "last_close": 137800,
+      "hwm": 6.63,
+      "hwm_day": 3,
       "mdd": -4.73,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 126694,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:BRZE:SWING_PULLBACK:2026-11-25",
@@ -36618,16 +36665,17 @@
       "symbol": "218410.KQ",
       "status": "HALF_TP",
       "rets": [
-        9.7
+        9.7,
+        7.42
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T00:41:01.231824+00:00",
       "reason": "240일선 60,195 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 129억",
       "stop": 64680,
-      "checked_for": "2026-11-30",
-      "last_close": 72400,
-      "hwm": 11.36,
-      "hwm_day": 1,
+      "checked_for": "2026-12-01",
+      "last_close": 70900,
+      "hwm": 12.58,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 8.0,
       "tp_day": 1,
@@ -36651,17 +36699,18 @@
       "symbol": "128940.KS",
       "status": "ACTIVE",
       "rets": [
-        1.13
+        1.13,
+        0.61
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T00:41:01.231824+00:00",
       "reason": "시초 +2.7% 갭 · 시초가 479,000 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 108억",
       "stop": 478730,
-      "checked_for": "2026-11-30",
-      "last_close": 494000,
+      "checked_for": "2026-12-01",
+      "last_close": 491500,
       "hwm": 7.06,
       "hwm_day": 1,
-      "mdd": 0.0,
+      "mdd": -0.51,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 478730,
@@ -36684,16 +36733,17 @@
       "symbol": "457190.KS",
       "status": "ACTIVE",
       "rets": [
-        4.06
+        4.06,
+        -0.7
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T00:41:01.231824+00:00",
       "reason": "시초 +2.9% 갭 · 시초가 82,000 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 98억",
       "stop": 84476,
-      "checked_for": "2026-11-30",
-      "last_close": 89700,
-      "hwm": 4.64,
-      "hwm_day": 1,
+      "checked_for": "2026-12-01",
+      "last_close": 85600,
+      "hwm": 6.38,
+      "hwm_day": 2,
       "mdd": -1.97,
       "tp_pct": 8.0,
       "tp_day": null,
@@ -36717,17 +36767,18 @@
       "symbol": "232680.KQ",
       "status": "ACTIVE",
       "rets": [
+        0.33,
         0.33
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T00:41:01.231824+00:00",
       "reason": "240일선 12,797 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 89억",
       "stop": 14935,
-      "checked_for": "2026-11-30",
+      "checked_for": "2026-12-01",
       "last_close": 15290,
       "hwm": 7.28,
       "hwm_day": 1,
-      "mdd": -0.59,
+      "mdd": -3.22,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 14935,
@@ -36753,22 +36804,23 @@
       "symbol": "036930.KQ",
       "status": "HALF_TP",
       "rets": [
-        6.25
+        6.25,
+        4.08
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "외국인 순매수 172억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 144348,
-      "last_close": 166700,
-      "hwm": 8.35,
-      "hwm_day": 1,
+      "last_close": 163300,
+      "hwm": 10.52,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 156900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:218410:CLOSING_BET:2026-11-27",
@@ -36789,22 +36841,23 @@
       "symbol": "218410.KQ",
       "status": "HALF_TP",
       "rets": [
-        9.37
+        9.37,
+        7.1
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "기관 순매수 136억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 60904,
-      "last_close": 72400,
-      "hwm": 11.03,
-      "hwm_day": 1,
+      "last_close": 70900,
+      "hwm": 12.24,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 66200,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:232680:CLOSING_BET:2026-11-27",
@@ -36825,22 +36878,23 @@
       "symbol": "232680.KQ",
       "status": "HALF_TP",
       "rets": [
+        0.0,
         0.0
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "240일선 장대양봉 종가 돌파 · 거래대금 705억 · 거래량 전일 1096%",
       "stop": 14067,
       "last_close": 15290,
       "hwm": 6.93,
       "hwm_day": 1,
-      "mdd": -0.92,
+      "mdd": -3.53,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 15290,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:034730:CLOSING_BET:2026-11-27",
@@ -36861,22 +36915,23 @@
       "symbol": "034730.KS",
       "status": "HALF_TP",
       "rets": [
-        10.48
+        10.48,
+        14.68
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "기관 순매수 99억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 438840,
-      "last_close": 527000,
-      "hwm": 10.48,
-      "hwm_day": 1,
+      "last_close": 547000,
+      "hwm": 17.19,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 477000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:064400:CLOSING_BET:2026-11-27",
@@ -36895,24 +36950,25 @@
       "entry": 72000,
       "stop_line": 66000,
       "symbol": "064400.KS",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
-        3.75
+        3.75,
+        5.42
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "외국인 순매수 12억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 66240,
-      "last_close": 74700,
-      "hwm": 3.75,
-      "hwm_day": 1,
+      "last_close": 75900,
+      "hwm": 6.53,
+      "hwm_day": 2,
       "mdd": -0.56,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 66240,
+      "tp_day": 2,
+      "stop_now": 72000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:031980:CLOSING_BET:2026-11-27",
@@ -36933,22 +36989,23 @@
       "symbol": "031980.KQ",
       "status": "HALF_TP",
       "rets": [
-        10.83
+        10.83,
+        10.75
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "외국인 순매수 16억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 123188,
-      "last_close": 148400,
-      "hwm": 12.02,
-      "hwm_day": 1,
+      "last_close": 148300,
+      "hwm": 19.27,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 133900,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:457190:TREND_RALLY:2026-11-27",
@@ -36968,22 +37025,23 @@
       "symbol": "457190.KS",
       "status": "ACTIVE",
       "rets": [
-        4.06
+        4.06,
+        -0.7
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 79304,
-      "last_close": 89700,
-      "hwm": 4.64,
-      "hwm_day": 1,
+      "last_close": 85600,
+      "hwm": 6.38,
+      "hwm_day": 2,
       "mdd": -1.97,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 79304,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:036710:TREND_RALLY:2026-11-27",
@@ -37001,22 +37059,23 @@
       "symbol": "036710.KQ",
       "status": "ACTIVE",
       "rets": [
-        2.5
+        2.5,
+        1.03
       ],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-27T07:01:00.772578+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 6265,
-      "last_close": 6980,
-      "hwm": 3.38,
-      "hwm_day": 1,
+      "last_close": 6880,
+      "hwm": 5.73,
+      "hwm_day": 2,
       "mdd": -4.85,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 6265,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:TLN:SWING_PULLBACK:2026-11-27",
@@ -37417,20 +37476,22 @@
       "entry": 18550,
       "stop_line": null,
       "symbol": "356680.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        4.53
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T00:41:00.747327+00:00",
       "reason": "전일 고가 14,990 돌파 · 30분 거래대금 451억 · 거래량 전일 하루의 127%",
       "stop": 18179,
-      "checked_for": "2026-11-30",
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "checked_for": "2026-12-01",
+      "last_close": 19390,
+      "hwm": 10.78,
+      "hwm_day": 1,
+      "mdd": 0.0,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 18179,
+      "tp_day": 1,
+      "stop_now": 18550,
       "final_ret": null,
       "closed_on": ""
     },
@@ -37448,20 +37509,22 @@
       "entry": 23200,
       "stop_line": null,
       "symbol": "456010.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        21.55
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T00:41:00.747327+00:00",
       "reason": "240일선 18,116 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 120억",
       "stop": 22736,
-      "checked_for": "2026-11-30",
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "checked_for": "2026-12-01",
+      "last_close": 28200,
+      "hwm": 27.16,
+      "hwm_day": 1,
+      "mdd": -1.51,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 22736,
+      "tp_day": 1,
+      "stop_now": 23200,
       "final_ret": null,
       "closed_on": ""
     },
@@ -37479,17 +37542,19 @@
       "entry": 7620,
       "stop_line": null,
       "symbol": "059120.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -0.92
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T00:41:00.747327+00:00",
       "reason": "240일선 6,965 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 31억",
       "stop": 7468,
-      "checked_for": "2026-11-30",
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "checked_for": "2026-12-01",
+      "last_close": 7550,
+      "hwm": 1.18,
+      "hwm_day": 1,
+      "mdd": -4.33,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 7468,
@@ -37513,22 +37578,24 @@
       "entry": 470500,
       "stop_line": 452000,
       "symbol": "006400.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        0.64
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "기관 순매수 761억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 440700,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 473500,
+      "hwm": 5.63,
+      "hwm_day": 1,
+      "mdd": 0.0,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 440700,
+      "tp_day": 1,
+      "stop_now": 470500,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:356680:CLOSING_BET:2026-11-30",
@@ -37547,22 +37614,24 @@
       "entry": 18550,
       "stop_line": 14680,
       "symbol": "356680.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        4.53
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "외국인 순매수 33억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 17066,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 19390,
+      "hwm": 10.78,
+      "hwm_day": 1,
+      "mdd": 0.0,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 17066,
+      "tp_day": 1,
+      "stop_now": 18550,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:222800:CLOSING_BET:2026-11-30",
@@ -37581,22 +37650,24 @@
       "entry": 111500,
       "stop_line": 106700,
       "symbol": "222800.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        1.52
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "외국인 순매수 102억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 104032,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 113200,
+      "hwm": 5.56,
+      "hwm_day": 1,
+      "mdd": -1.26,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 104032,
+      "tp_day": 1,
+      "stop_now": 111500,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:018260:CLOSING_BET:2026-11-30",
@@ -37615,22 +37686,24 @@
       "entry": 207000,
       "stop_line": 199800,
       "symbol": "018260.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        3.62
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "외국인 순매수 40억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 194805,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 214500,
+      "hwm": 5.07,
+      "hwm_day": 1,
+      "mdd": 0.0,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 194805,
+      "tp_day": 1,
+      "stop_now": 207000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:003490:CLOSING_BET:2026-11-30",
@@ -37649,22 +37722,24 @@
       "entry": 31300,
       "stop_line": 30100,
       "symbol": "003490.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -0.64
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "기관 순매수 80억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 29348,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 31100,
+      "hwm": 2.56,
+      "hwm_day": 1,
+      "mdd": -2.24,
       "tp_pct": 5.0,
       "tp_day": null,
       "stop_now": 29348,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:007810:CLOSING_BET:2026-11-30",
@@ -37683,22 +37758,24 @@
       "entry": 81700,
       "stop_line": 75700,
       "symbol": "007810.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -2.94
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "외국인 순매수 25억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 75164,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 79300,
+      "hwm": 3.06,
+      "hwm_day": 1,
+      "mdd": -3.3,
       "tp_pct": 5.0,
       "tp_day": null,
       "stop_now": 75164,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:000500:CLOSING_BET:2026-11-30",
@@ -37717,22 +37794,24 @@
       "entry": 244000,
       "stop_line": 210500,
       "symbol": "000500.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "HALF_TP",
+      "rets": [
+        1.02
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "외국인 순매수 18억 집중 + 윗꼬리 없는 양봉 고가 마감",
       "stop": 224480,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 246500,
+      "hwm": 7.17,
+      "hwm_day": 1,
+      "mdd": 0.0,
       "tp_pct": 5.0,
-      "tp_day": null,
-      "stop_now": 224480,
+      "tp_day": 1,
+      "stop_now": 244000,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:059120:CLOSING_BET:2026-11-30",
@@ -37751,22 +37830,24 @@
       "entry": 7620,
       "stop_line": 6977,
       "symbol": "059120.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -0.92
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "240일선 장대양봉 종가 돌파 · 거래대금 152억 · 거래량 전일 413%",
       "stop": 7010,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 7550,
+      "hwm": 1.18,
+      "hwm_day": 1,
+      "mdd": -4.33,
       "tp_pct": 5.0,
       "tp_day": null,
       "stop_now": 7010,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:012750:SWING_PULLBACK:2026-11-30",
@@ -37785,22 +37866,24 @@
       "entry": 102600,
       "stop_line": 101045,
       "symbol": "012750.KS",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        1.07
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "1차 상승 +26% · 고점 후 7거래일 조정 · 거래량 46% 감소 · 20일선 지지",
       "stop": 98519,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 103700,
+      "hwm": 2.24,
+      "hwm_day": 1,
+      "mdd": -1.07,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 98519,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:277810:TREND_RALLY:2026-11-30",
@@ -37819,22 +37902,24 @@
       "entry": 573000,
       "stop_line": 404433,
       "symbol": "277810.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        2.09
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 527160,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 585000,
+      "hwm": 4.71,
+      "hwm_day": 1,
+      "mdd": -2.62,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 527160,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "kr:218410:TREND_RALLY:2026-11-30",
@@ -37853,22 +37938,24 @@
       "entry": 72400,
       "stop_line": 52938,
       "symbol": "218410.KQ",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -2.07
+      ],
+      "last_date": "2026-12-01",
       "snapshot_at": "2026-11-30T08:02:56.773783+00:00",
       "reason": "기관 5일 중 4일 순매수(380억) + 240일선 위 10·20일선 지지",
       "stop": 66608,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 70900,
+      "hwm": 2.62,
+      "hwm_day": 1,
+      "mdd": -2.62,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 66608,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-11-30"
+      "checked_for": "2026-12-01"
     },
     {
       "id": "us:LSCC:CLOSING_BET:2026-11-30",
@@ -38174,19 +38261,19 @@
   },
   "summary": {
     "total": 925,
-    "pending": 23,
-    "active": 129,
-    "half_tp": 297,
-    "closed": 716,
-    "win_rate": 43.5,
-    "in_the_money": 71.5,
-    "hit_5": 50.7,
-    "hit_10": 27.3,
-    "avg_hwm": 7.96,
-    "avg_mdd": -7.09,
-    "closed_avg_final": -3.43
+    "pending": 9,
+    "active": 131,
+    "half_tp": 308,
+    "closed": 717,
+    "win_rate": 44.3,
+    "in_the_money": 70.9,
+    "hit_5": 51.4,
+    "hit_10": 27.5,
+    "avg_hwm": 8.04,
+    "avg_mdd": -7.02,
+    "closed_avg_final": -3.42
   },
-  "updated_at": "2026-12-01T06:02:11.895047+00:00",
+  "updated_at": "2026-12-01T06:41:00.609128+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
