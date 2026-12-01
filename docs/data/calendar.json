@@ -59,8 +59,8 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "48.03B",
-      "previous": "42.65B",
-      "actual": "48.61B"
+      "actual": "48.61B",
+      "previous": "42.65B"
     },
     {
       "start": "2026-12-01",
@@ -69,8 +69,8 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "38.9%",
-      "previous": "36.0%",
-      "actual": "42.4%"
+      "actual": "42.4%",
+      "previous": "36.0%"
     },
     {
       "start": "2026-12-01",
@@ -79,8 +79,8 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "96.8%",
-      "previous": "93.9%",
-      "actual": "100.2%"
+      "actual": "100.2%",
+      "previous": "93.9%"
     },
     {
       "start": "2026-12-01",
@@ -88,8 +88,8 @@
       "title": "한국 제조업 PMI",
       "category": "macro",
       "detail": "08:30",
-      "previous": "51.3",
-      "actual": "52.4"
+      "actual": "52.4",
+      "previous": "51.3"
     },
     {
       "start": "2026-12-02",
@@ -252,6 +252,13 @@
     {
       "start": "2026-12-10",
       "end": "2026-12-10",
+      "title": "미국 실업수당",
+      "category": "macro",
+      "detail": "21:30"
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
       "title": "FOMC 금리결정",
       "category": "major",
       "detail": "03:00",
@@ -316,7 +323,7 @@
       "title": "한국 무역수지",
       "category": "macro",
       "detail": "08:00",
-      "previous": "42.65B"
+      "previous": "48.61B"
     },
     {
       "start": "2026-12-15",
@@ -324,7 +331,7 @@
       "title": "한국 수입",
       "category": "macro",
       "detail": "08:00",
-      "previous": "36.0%"
+      "previous": "42.4%"
     },
     {
       "start": "2026-12-15",
@@ -332,7 +339,7 @@
       "title": "한국 수출",
       "category": "macro",
       "detail": "08:00",
-      "previous": "93.9%"
+      "previous": "100.2%"
     },
     {
       "start": "2026-12-16",
@@ -438,6 +445,14 @@
       "previous": "1.25%"
     },
     {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "한국 PPI",
+      "category": "macro",
+      "detail": "05:00",
+      "previous": "-0.1%"
+    },
+    {
       "start": "2026-12-25",
       "end": "2026-12-25",
       "title": "기독탄신일 (한국 휴장)",
@@ -466,11 +481,11 @@
       "detail": ""
     },
     {
-      "start": "2027-01-12",
-      "end": "2027-01-12",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
       "title": "JP모건 실적",
       "category": "earnings",
-      "detail": "JPM",
+      "detail": "JPM 장전",
       "eps_forecast": "$5.94"
     },
     {
@@ -655,8 +670,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-01",
+  "built_on": "2026-12-02",
   "builder_version": 10,
-  "updated_at": "2026-11-30T18:41:42.510891+00:00",
-  "values_updated_at": "2026-12-01T07:21:01.287494+00:00"
+  "updated_at": "2026-12-01T16:32:28.719165+00:00"
 }
