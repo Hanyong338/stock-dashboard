@@ -60,10 +60,11 @@
     "2026-12-01": {
       "gemini-3.6-flash": {
         "200": 15,
-        "ReadTimeout": 2
+        "ReadTimeout": 2,
+        "503": 1
       },
       "gemini-3.8-flash": {
-        "503": 2
+        "503": 3
       }
     }
   },
