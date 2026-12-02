@@ -28,12 +28,22 @@
     {
       "start": "2026-12-01",
       "end": "2026-12-01",
+      "title": "마벨 실적",
+      "category": "earnings",
+      "detail": "MRVL",
+      "eps_forecast": "$0.79",
+      "eps": "$0.85",
+      "surprise": "7.59"
+    },
+    {
+      "start": "2026-12-01",
+      "end": "2026-12-01",
       "title": "ISM 제조업",
       "category": "macro",
       "detail": "23:00",
       "consensus": "55.0",
-      "previous": "55.5",
-      "actual": "55.4"
+      "actual": "55.4",
+      "previous": "55.5"
     },
     {
       "start": "2026-12-01",
@@ -42,8 +52,8 @@
       "category": "macro",
       "detail": "23:00",
       "consensus": "7.440M",
-      "previous": "7.525M",
-      "actual": "7.739M"
+      "actual": "7.739M",
+      "previous": "7.525M"
     },
     {
       "start": "2026-12-01",
@@ -52,8 +62,8 @@
       "category": "macro",
       "detail": "22:45",
       "consensus": "54.5",
-      "previous": "54.9",
-      "actual": "53.8"
+      "actual": "53.8",
+      "previous": "54.9"
     },
     {
       "start": "2026-12-01",
@@ -97,20 +107,12 @@
     {
       "start": "2026-12-02",
       "end": "2026-12-02",
-      "title": "마벨 실적",
-      "category": "earnings",
-      "detail": "MRVL 장마감 후",
-      "eps_forecast": "$0.79",
-      "eps": "$0.62"
-    },
-    {
-      "start": "2026-12-02",
-      "end": "2026-12-02",
       "title": "ADP 고용",
       "category": "macro",
       "detail": "21:15",
       "consensus": "80K",
-      "previous": "86K"
+      "actual": "76K",
+      "previous": "67K"
     },
     {
       "start": "2026-12-02",
@@ -119,8 +121,8 @@
       "category": "macro",
       "detail": "07:00",
       "consensus": "2.9%",
-      "previous": "2.8%",
-      "actual": "2.7%"
+      "actual": "2.7%",
+      "previous": "2.8%"
     },
     {
       "start": "2026-12-03",
@@ -213,7 +215,8 @@
       "title": "한국 GDP",
       "category": "macro",
       "detail": "07:00",
-      "previous": "1.0%"
+      "consensus": "3.4%",
+      "previous": "3.4%"
     },
     {
       "start": "2026-12-10",
@@ -309,18 +312,26 @@
     {
       "start": "2026-12-15",
       "end": "2026-12-15",
-      "title": "미국 PPI",
+      "title": "S&P글로벌 서비스업 PMI",
       "category": "macro",
-      "detail": "21:30",
-      "previous": "0.3%"
+      "detail": "22:45",
+      "previous": "56.1"
     },
     {
       "start": "2026-12-15",
       "end": "2026-12-15",
-      "title": "미국 근원 PPI",
+      "title": "S&P글로벌 제조업 PMI",
+      "category": "macro",
+      "detail": "22:45",
+      "previous": "53.8"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "미국 소매판매",
       "category": "macro",
       "detail": "21:30",
-      "previous": "5.0%"
+      "previous": "0.6%"
     },
     {
       "start": "2026-12-15",
@@ -360,7 +371,7 @@
       "title": "S&P글로벌 제조업 PMI",
       "category": "macro",
       "detail": "22:45",
-      "previous": "54.9"
+      "previous": "53.8"
     },
     {
       "start": "2026-12-16",
@@ -369,14 +380,6 @@
       "category": "macro",
       "detail": "21:30",
       "previous": "0.6%"
-    },
-    {
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "title": "한국 실업률",
-      "category": "macro",
-      "detail": "07:00",
-      "previous": "2.5%"
     },
     {
       "start": "2026-12-17",
@@ -452,10 +455,66 @@
     {
       "start": "2026-12-22",
       "end": "2026-12-22",
+      "title": "리치먼드 연은지수",
+      "category": "macro",
+      "detail": "23:00",
+      "previous": "3"
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "title": "미국 소비자신뢰",
+      "category": "macro",
+      "detail": "23:00",
+      "previous": "103.3"
+    },
+    {
+      "start": "2026-12-22",
+      "end": "2026-12-22",
       "title": "한국 PPI",
       "category": "macro",
       "detail": "05:00",
       "previous": "-0.1%"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "title": "미국 PCE",
+      "category": "macro",
+      "detail": "21:30",
+      "previous": "0.3%"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "title": "미국 근원 PCE",
+      "category": "macro",
+      "detail": "21:30",
+      "previous": "0.3%"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "title": "미국 내구재",
+      "category": "macro",
+      "detail": "21:30",
+      "previous": "0.5%"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "title": "미국 신규주택판매",
+      "category": "macro",
+      "detail": "23:00",
+      "previous": "701K"
+    },
+    {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "title": "한국 소비자심리",
+      "category": "macro",
+      "detail": "05:00",
+      "previous": "103.1"
     },
     {
       "start": "2026-12-25",
@@ -561,6 +620,46 @@
       "category": "earnings",
       "detail": "MS",
       "eps_forecast": "$2.93"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "TI 실적",
+      "category": "earnings",
+      "detail": "TXN",
+      "eps_forecast": "$2.61"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "UPS 실적",
+      "category": "earnings",
+      "detail": "UPS",
+      "eps_forecast": "$2.77"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "보잉 실적",
+      "category": "earnings",
+      "detail": "BA",
+      "eps_forecast": "($0.47)"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "시게이트 실적",
+      "category": "earnings",
+      "detail": "STX",
+      "eps_forecast": "$8.97"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "title": "유나이티드헬스 실적",
+      "category": "earnings",
+      "detail": "UNH",
+      "eps_forecast": "$2.28"
     },
     {
       "start": "2027-01-28",
@@ -675,8 +774,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-02",
+  "built_on": "2026-12-03",
   "builder_version": 10,
-  "updated_at": "2026-12-01T16:32:28.719165+00:00",
-  "values_updated_at": "2026-12-02T07:01:00.561394+00:00"
+  "updated_at": "2026-12-02T21:57:25.601436+00:00"
 }
