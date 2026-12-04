@@ -107,6 +107,26 @@
     {
       "start": "2026-12-02",
       "end": "2026-12-02",
+      "title": "세일즈포스 실적",
+      "category": "earnings",
+      "detail": "CRM",
+      "eps_forecast": "$2.41",
+      "eps": "$3.08",
+      "surprise": "27.8"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "title": "스노우플레이크 실적",
+      "category": "earnings",
+      "detail": "SNOW",
+      "eps_forecast": "($0.32)",
+      "eps": "($0.70)",
+      "surprise": "-118.75"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
       "title": "ADP 고용",
       "category": "macro",
       "detail": "21:15",
@@ -127,28 +147,11 @@
     {
       "start": "2026-12-03",
       "end": "2026-12-03",
-      "title": "세일즈포스 실적",
-      "category": "earnings",
-      "detail": "CRM 장마감 후",
-      "eps_forecast": "$2.41",
-      "eps": "$2.66"
-    },
-    {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "title": "스노우플레이크 실적",
-      "category": "earnings",
-      "detail": "SNOW 장마감 후",
-      "eps_forecast": "($0.32)",
-      "eps": "($0.84)"
-    },
-    {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
       "title": "ISM 서비스업",
       "category": "macro",
       "detail": "23:00",
-      "consensus": "54.5",
+      "consensus": "54.6",
+      "actual": "55.8",
       "previous": "54.5"
     },
     {
@@ -158,6 +161,7 @@
       "category": "macro",
       "detail": "22:45",
       "consensus": "54.7",
+      "actual": "53.8",
       "previous": "56.1"
     },
     {
@@ -167,8 +171,8 @@
       "category": "macro",
       "detail": "21:30",
       "consensus": "192K",
-      "previous": "191K",
-      "actual": "181K"
+      "actual": "181K",
+      "previous": "191K"
     },
     {
       "start": "2026-12-04",
@@ -250,7 +254,7 @@
       "title": "미국 CPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "3.7%"
+      "previous": "0.4%"
     },
     {
       "start": "2026-12-10",
@@ -290,6 +294,13 @@
       "detail": "03:00"
     },
     {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "FOMC 점도표",
+      "category": "major",
+      "detail": "03:00"
+    },
+    {
       "start": "2026-12-11",
       "end": "2026-12-11",
       "title": "코스트코 실적",
@@ -315,26 +326,18 @@
     {
       "start": "2026-12-15",
       "end": "2026-12-15",
-      "title": "S&P글로벌 서비스업 PMI",
-      "category": "macro",
-      "detail": "22:45",
-      "previous": "56.1"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "S&P글로벌 제조업 PMI",
-      "category": "macro",
-      "detail": "22:45",
-      "previous": "53.8"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "미국 소매판매",
+      "title": "미국 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "0.6%"
+      "previous": "0.3%"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "미국 근원 PPI",
+      "category": "macro",
+      "detail": "21:30",
+      "previous": "5.0%"
     },
     {
       "start": "2026-12-15",
@@ -366,7 +369,7 @@
       "title": "S&P글로벌 서비스업 PMI",
       "category": "macro",
       "detail": "22:45",
-      "previous": "56.1"
+      "previous": "53.8"
     },
     {
       "start": "2026-12-16",
@@ -383,6 +386,14 @@
       "category": "macro",
       "detail": "21:30",
       "previous": "0.6%"
+    },
+    {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "title": "한국 실업률",
+      "category": "macro",
+      "detail": "07:00",
+      "previous": "2.5%"
     },
     {
       "start": "2026-12-17",
@@ -665,6 +676,62 @@
       "eps_forecast": "$2.28"
     },
     {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "ASML 실적",
+      "category": "earnings",
+      "detail": "ASML",
+      "eps_forecast": "$17.08"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "램리서치 실적",
+      "category": "earnings",
+      "detail": "LRCX",
+      "eps_forecast": "$2.34"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "마이크로소프트 실적",
+      "category": "earnings",
+      "detail": "MSFT",
+      "eps_forecast": "$4.86"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "메타 실적",
+      "category": "earnings",
+      "detail": "META",
+      "eps_forecast": "$8.14"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "서비스나우 실적",
+      "category": "earnings",
+      "detail": "NOW",
+      "eps_forecast": "$0.62"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "스타벅스 실적",
+      "category": "earnings",
+      "detail": "SBUX",
+      "eps_forecast": "$0.75"
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "title": "테슬라 실적",
+      "category": "earnings",
+      "detail": "TSLA",
+      "eps_forecast": "$0.24"
+    },
+    {
       "start": "2027-01-28",
       "end": "2027-01-28",
       "title": "FOMC 금리결정",
@@ -777,8 +844,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-04",
   "builder_version": 10,
-  "updated_at": "2026-12-02T21:57:25.601436+00:00",
-  "values_updated_at": "2026-12-03T14:01:00.982408+00:00"
+  "updated_at": "2026-12-04T01:24:27.587398+00:00"
 }
