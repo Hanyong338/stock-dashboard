@@ -22693,7 +22693,7 @@
       "stop_now": 18.86,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ED:SWING_PULLBACK:2026-10-29",
@@ -25430,7 +25430,7 @@
       "entry": 28.4,
       "stop_line": 28.17,
       "symbol": "RXO",
-      "status": "ACTIVE",
+      "status": "EXPIRED",
       "rets": [
         -1.83,
         -2.82,
@@ -25450,22 +25450,23 @@
         3.77,
         2.64,
         3.45,
-        3.06
+        3.06,
+        4.26
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-04T21:41:01.044870+00:00",
       "reason": "1차 상승 +53% · 고점 후 6거래일 조정 · 거래량 35% 감소 · 20일선 지지",
       "stop": 27.47,
-      "last_close": 29.27,
-      "hwm": 4.12,
-      "hwm_day": 16,
+      "last_close": 29.61,
+      "hwm": 4.52,
+      "hwm_day": 20,
       "mdd": -3.17,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 27.47,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": 4.26,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GKOS:TREND_RALLY:2026-11-04",
@@ -25518,7 +25519,7 @@
       "entry": 167.32,
       "stop_line": 149.99,
       "symbol": "PG",
-      "status": "ACTIVE",
+      "status": "EXPIRED",
       "rets": [
         -0.13,
         -1.15,
@@ -25538,22 +25539,23 @@
         3.31,
         3.37,
         2.81,
-        4.18
+        4.18,
+        4.68
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-04T21:41:01.044870+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 153.93,
-      "last_close": 174.32,
-      "hwm": 4.33,
-      "hwm_day": 15,
+      "last_close": 175.15,
+      "hwm": 4.81,
+      "hwm_day": 20,
       "mdd": -3.1,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 153.93,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": 4.68,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WFC:TREND_RALLY:2026-11-04",
@@ -25615,7 +25617,7 @@
       "entry": 88.45,
       "stop_line": 81.18,
       "symbol": "NEE",
-      "status": "ACTIVE",
+      "status": "EXPIRED",
       "rets": [
         -0.23,
         -1.7,
@@ -25635,22 +25637,23 @@
         -3.96,
         -3.9,
         -3.08,
-        -1.11
+        -1.11,
+        -1.14
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-04T21:41:01.044870+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 81.37,
-      "last_close": 87.47,
+      "last_close": 87.44,
       "hwm": 1.8,
       "hwm_day": 1,
       "mdd": -6.23,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 81.37,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": -1.14,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:064400:SWING_PULLBACK:2026-11-05",
@@ -25854,22 +25857,23 @@
         31.52,
         32.16,
         27.78,
-        30.69
+        30.69,
+        70.88
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-06T01:42:30.665758+00:00",
       "reason": "1차 상승 +54% · 고점 후 6거래일 조정 · 거래량 10% 감소 · 20일선 지지",
       "stop": 20.21,
-      "last_close": 28.32,
-      "hwm": 35.21,
-      "hwm_day": 16,
+      "last_close": 37.03,
+      "hwm": 71.9,
+      "hwm_day": 19,
       "mdd": -7.01,
       "tp_pct": 8.0,
       "tp_day": 9,
       "stop_now": 21.67,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:XYZ:TREND_RALLY:2026-11-05",
@@ -25950,13 +25954,14 @@
         0.34,
         0.43,
         -2.55,
-        -1.56
+        -1.56,
+        -1.6
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-06T01:42:30.665758+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 986.24,
-      "last_close": 1055.26,
+      "last_close": 1054.86,
       "hwm": 4.29,
       "hwm_day": 7,
       "mdd": -2.92,
@@ -25965,7 +25970,7 @@
       "stop_now": 986.24,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:018260:TREND_RALLY:2026-11-06",
@@ -26297,13 +26302,14 @@
         1.23,
         1.34,
         2.13,
-        3.92
+        3.92,
+        3.25
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-06T21:41:00.710918+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 97.82,
-      "last_close": 110.5,
+      "last_close": 109.79,
       "hwm": 5.01,
       "hwm_day": 4,
       "mdd": -3.13,
@@ -26312,7 +26318,7 @@
       "stop_now": 97.82,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DUK:TREND_RALLY:2026-11-06",
@@ -26348,13 +26354,14 @@
         3.23,
         2.43,
         2.08,
-        2.76
+        2.76,
+        2.79
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-06T21:41:00.710918+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 117.56,
-      "last_close": 131.31,
+      "last_close": 131.35,
       "hwm": 3.98,
       "hwm_day": 13,
       "mdd": -0.5,
@@ -26363,7 +26370,7 @@
       "stop_now": 117.56,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ROKU:TREND_RALLY:2026-11-06",
@@ -26398,7 +26405,7 @@
       "stop_now": 151.85,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BDX:TREND_RALLY:2026-11-06",
@@ -26434,13 +26441,14 @@
         3.53,
         2.32,
         0.73,
-        1.87
+        1.87,
+        1.53
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-06T21:41:00.710918+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 194.93,
-      "last_close": 215.85,
+      "last_close": 215.12,
       "hwm": 5.14,
       "hwm_day": 13,
       "mdd": -1.36,
@@ -26449,7 +26457,7 @@
       "stop_now": 194.93,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TEVA:TREND_RALLY:2026-11-06",
@@ -26652,13 +26660,14 @@
         -3.65,
         1.05,
         0.91,
-        0.07
+        0.07,
+        -1.47
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-09T21:41:00.936940+00:00",
       "reason": "전일 +11.7% 대량 급등 → 거래량 36% 급감 · 도지(-0.2%) · 10일선 종가 사수",
       "stop": 13.1,
-      "last_close": 14.25,
+      "last_close": 14.03,
       "hwm": 2.74,
       "hwm_day": 15,
       "mdd": -8.6,
@@ -26667,7 +26676,7 @@
       "stop_now": 13.1,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RRC:SWING_PULLBACK:2026-11-09",
@@ -26702,13 +26711,14 @@
         4.61,
         4.5,
         5.63,
-        6.12
+        6.12,
+        2.89
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-09T21:41:00.936940+00:00",
       "reason": "1차 상승 +53% · 고점 후 9거래일 조정 · 거래량 67% 감소 · 20일선 지지",
       "stop": 47.33,
-      "last_close": 51.84,
+      "last_close": 50.26,
       "hwm": 7.72,
       "hwm_day": 3,
       "mdd": -2.87,
@@ -26717,7 +26727,7 @@
       "stop_now": 47.33,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DXC:SWING_PULLBACK:2026-11-09",
@@ -26910,13 +26920,14 @@
         0.76,
         -1.54,
         -0.47,
-        -0.04
+        -0.04,
+        0.27
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-09T21:41:00.936940+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 239.14,
-      "last_close": 259.83,
+      "last_close": 260.63,
       "hwm": 2.79,
       "hwm_day": 3,
       "mdd": -7.63,
@@ -26925,7 +26936,7 @@
       "stop_now": 239.14,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TEM:TREND_RALLY:2026-11-09",
@@ -27504,13 +27515,14 @@
         8.31,
         5.84,
         6.74,
-        9.01
+        9.01,
+        9.31
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-10T21:41:00.900227+00:00",
       "reason": "1차 상승 +34% · 고점 후 5거래일 조정 · 거래량 31% 감소 · 10일선 도지 지지",
       "stop": 884.18,
-      "last_close": 998.61,
+      "last_close": 1001.37,
       "hwm": 10.66,
       "hwm_day": 15,
       "mdd": -1.94,
@@ -27519,7 +27531,7 @@
       "stop_now": 916.06,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TEL:SWING_PULLBACK:2026-11-10",
@@ -27632,22 +27644,23 @@
         -1.88,
         -3.5,
         -5.33,
-        -4.72
+        -4.72,
+        -5.84
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-10T21:41:00.900227+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 260.27,
-      "last_close": 267.53,
+      "last_close": 264.38,
       "hwm": 3.37,
       "hwm_day": 4,
-      "mdd": -5.73,
+      "mdd": -6.47,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 260.27,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:JHX:TREND_RALLY:2026-11-10",
@@ -27720,13 +27733,14 @@
         0.68,
         -0.83,
         -2.19,
-        -0.59
+        -0.59,
+        -0.29
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-10T21:41:00.900227+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 309.06,
-      "last_close": 333.96,
+      "last_close": 334.96,
       "hwm": 1.07,
       "hwm_day": 11,
       "mdd": -3.33,
@@ -27735,7 +27749,7 @@
       "stop_now": 309.06,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:036930:CLOSING_BET:2026-11-11",
@@ -28763,22 +28777,23 @@
         1.66,
         -0.12,
         -1.14,
-        -0.8
+        -0.8,
+        -0.96
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-11T21:57:45.184364+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 90.65,
-      "last_close": 97.74,
+      "last_close": 97.58,
       "hwm": 4.81,
       "hwm_day": 3,
-      "mdd": -2.7,
+      "mdd": -2.83,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 90.65,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:REG:TREND_RALLY:2026-11-11",
@@ -28811,13 +28826,14 @@
         -0.53,
         -3.03,
         -3.12,
-        -1.88
+        -1.88,
+        -1.48
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-11T21:57:45.184364+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 72.25,
-      "last_close": 74.75,
+      "last_close": 75.05,
       "hwm": 0.68,
       "hwm_day": 3,
       "mdd": -4.4,
@@ -28826,7 +28842,7 @@
       "stop_now": 72.25,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:VVV:TREND_RALLY:2026-11-11",
@@ -28859,13 +28875,14 @@
         7.52,
         5.79,
         4.57,
-        7.97
+        7.97,
+        8.13
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-11T21:57:45.184364+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 33.03,
-      "last_close": 38.76,
+      "last_close": 38.82,
       "hwm": 9.93,
       "hwm_day": 11,
       "mdd": -9.83,
@@ -28874,7 +28891,7 @@
       "stop_now": 33.03,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:PRI:TREND_RALLY:2026-11-11",
@@ -28907,22 +28924,23 @@
         -0.08,
         -1.02,
         -1.61,
-        -2.52
+        -2.52,
+        -4.09
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-11T21:57:45.184364+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 278.42,
-      "last_close": 288.15,
+      "last_close": 283.53,
       "hwm": 1.21,
       "hwm_day": 1,
-      "mdd": -3.62,
+      "mdd": -6.21,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 278.42,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:021240:CLOSING_BET:2026-11-12",
@@ -29187,13 +29205,14 @@
         4.79,
         3.31,
         2.47,
-        3.66
+        3.66,
+        4.76
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-12T21:41:01.017135+00:00",
       "reason": "거래대금 $667M 장대양봉 · 고점 후 6거래일 조정 · 거래량 42% 감소 · 20일선 지지",
       "stop": 151.87,
-      "last_close": 165.17,
+      "last_close": 166.93,
       "hwm": 5.52,
       "hwm_day": 9,
       "mdd": -1.31,
@@ -29202,7 +29221,7 @@
       "stop_now": 151.87,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GEHC:SWING_PULLBACK:2026-11-12",
@@ -29234,13 +29253,14 @@
         3.4,
         1.66,
         2.35,
-        1.81
+        1.81,
+        1.08
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-12T21:41:01.017135+00:00",
       "reason": "1차 상승 +34% · 고점 후 6거래일 조정 · 거래량 68% 감소 · 10일선 도지 지지",
       "stop": 79.75,
-      "last_close": 83.32,
+      "last_close": 82.72,
       "hwm": 3.82,
       "hwm_day": 13,
       "mdd": -1.89,
@@ -29249,7 +29269,7 @@
       "stop_now": 79.75,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ETSY:SWING_PULLBACK:2026-11-12",
@@ -29317,13 +29337,14 @@
         -4.03,
         -3.58,
         -3.72,
-        -2.66
+        -2.66,
+        -2.2
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-12T21:41:01.017135+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 98.47,
-      "last_close": 104.18,
+      "last_close": 104.67,
       "hwm": 1.17,
       "hwm_day": 1,
       "mdd": -6.37,
@@ -29332,7 +29353,7 @@
       "stop_now": 98.47,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WRBY:TREND_RALLY:2026-11-12",
@@ -29877,13 +29898,14 @@
         3.01,
         2.01,
         1.7,
-        2.0
+        2.0,
+        2.75
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-13T21:41:01.223695+00:00",
       "reason": "1차 상승 +29% · 고점 후 7거래일 조정 · 거래량 31% 감소 · 10일선 도지 지지",
       "stop": 82.23,
-      "last_close": 86.37,
+      "last_close": 87.01,
       "hwm": 3.63,
       "hwm_day": 10,
       "mdd": -3.0,
@@ -29892,7 +29914,7 @@
       "stop_now": 82.23,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ANF:SWING_PULLBACK:2026-11-13",
@@ -29961,22 +29983,23 @@
         1.55,
         0.87,
         0.52,
-        2.46
+        2.46,
+        2.74
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-13T21:41:01.223695+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 86.5,
-      "last_close": 95.89,
-      "hwm": 2.79,
-      "hwm_day": 12,
+      "last_close": 96.15,
+      "hwm": 2.84,
+      "hwm_day": 13,
       "mdd": -1.66,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 86.5,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WEC:TREND_RALLY:2026-11-13",
@@ -30007,13 +30030,14 @@
         1.26,
         0.25,
         -0.12,
-        0.98
+        0.98,
+        1.47
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-13T21:41:01.223695+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 108.19,
-      "last_close": 118.75,
+      "last_close": 119.33,
       "hwm": 1.73,
       "hwm_day": 8,
       "mdd": -1.89,
@@ -30022,7 +30046,7 @@
       "stop_now": 108.19,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GME:TREND_RALLY:2026-11-13",
@@ -30053,22 +30077,23 @@
         1.9,
         -1.08,
         -0.93,
-        -0.62
+        -0.62,
+        -1.62
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-13T21:41:01.223695+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 23.78,
-      "last_close": 25.69,
+      "last_close": 25.43,
       "hwm": 7.31,
       "hwm_day": 7,
-      "mdd": -2.82,
+      "mdd": -3.56,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 23.78,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:316140:CLOSING_BET:2026-11-16",
@@ -30597,13 +30622,14 @@
         7.09,
         6.21,
         2.8,
-        6.48
+        6.48,
+        6.99
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-16T21:41:00.942928+00:00",
       "reason": "1차 상승 +31% · 고점 후 8거래일 조정 · 거래량 49% 감소 · 10일선 도지 지지",
       "stop": 131.63,
-      "last_close": 147.69,
+      "last_close": 148.4,
       "hwm": 13.19,
       "hwm_day": 6,
       "mdd": -2.09,
@@ -30612,7 +30638,7 @@
       "stop_now": 138.7,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:OVV:SWING_PULLBACK:2026-11-16",
@@ -30678,22 +30704,23 @@
         6.31,
         8.2,
         10.18,
-        10.63
+        10.63,
+        12.27
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-16T21:41:00.942928+00:00",
       "reason": "거래대금 $290M 장대양봉 · 고점 후 5거래일 조정 · 거래량 39% 감소 · 10일선 도지 지지",
       "stop": 199.39,
-      "last_close": 229.53,
-      "hwm": 10.88,
-      "hwm_day": 11,
+      "last_close": 232.93,
+      "hwm": 12.64,
+      "hwm_day": 12,
       "mdd": -3.6,
       "tp_pct": 8.0,
       "tp_day": 9,
       "stop_now": 207.48,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SWK:SWING_PULLBACK:2026-11-16",
@@ -30756,13 +30783,14 @@
         -2.03,
         -3.16,
         -3.23,
-        -2.85
+        -2.85,
+        -3.1
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-16T21:41:00.942928+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 545.42,
-      "last_close": 575.96,
+      "last_close": 574.46,
       "hwm": -0.14,
       "hwm_day": 1,
       "mdd": -4.6,
@@ -30771,7 +30799,7 @@
       "stop_now": 545.42,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:COST:TREND_RALLY:2026-11-16",
@@ -30801,13 +30829,14 @@
         -1.43,
         -3.05,
         -3.29,
-        -2.11
+        -2.11,
+        -1.66
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-16T21:41:00.942928+00:00",
       "reason": "480일선 돌파 6회 실패 후 재돌파 · 상단 우상향",
       "stop": 1024.64,
-      "last_close": 1090.29,
+      "last_close": 1095.26,
       "hwm": 0.89,
       "hwm_day": 1,
       "mdd": -4.11,
@@ -30816,7 +30845,7 @@
       "stop_now": 1024.64,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:053800:SWING_PULLBACK:2026-11-17",
@@ -30983,13 +31012,14 @@
         3.05,
         3.41,
         3.84,
-        5.45
+        5.45,
+        4.63
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "1차 상승 +33% · 고점 후 9거래일 조정 · 거래량 66% 감소 · 20일선 지지",
       "stop": 575.18,
-      "last_close": 634.8,
+      "last_close": 629.89,
       "hwm": 5.65,
       "hwm_day": 10,
       "mdd": -4.8,
@@ -30998,7 +31028,7 @@
       "stop_now": 575.18,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CCL:SWING_PULLBACK:2026-11-17",
@@ -31100,13 +31130,14 @@
         13.74,
         11.2,
         9.62,
-        11.74
+        11.74,
+        12.04
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "1차 상승 +30% · 고점 후 5거래일 조정 · 거래량 36% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 83.13,
-      "last_close": 95.34,
+      "last_close": 95.59,
       "hwm": 14.73,
       "hwm_day": 7,
       "mdd": -2.34,
@@ -31115,7 +31146,7 @@
       "stop_now": 85.32,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CSL:SWING_PULLBACK:2026-11-17",
@@ -31133,7 +31164,7 @@
       "entry": 386.58,
       "stop_line": 383.8,
       "symbol": "CSL",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         2.23,
         0.34,
@@ -31144,22 +31175,23 @@
         7.2,
         6.4,
         6.56,
-        6.35
+        6.35,
+        8.77
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "1차 상승 +25% · 고점 후 9거래일 조정 · 거래량 38% 감소 · 10일선 도지 지지",
       "stop": 374.2,
-      "last_close": 411.13,
-      "hwm": 7.7,
-      "hwm_day": 8,
+      "last_close": 420.47,
+      "hwm": 9.18,
+      "hwm_day": 11,
       "mdd": -2.4,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 374.2,
+      "tp_day": 11,
+      "stop_now": 386.58,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SARO:SWING_PULLBACK:2026-11-17",
@@ -31177,7 +31209,7 @@
       "entry": 27.38,
       "stop_line": 26.97,
       "symbol": "SARO",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         -0.26,
         -1.53,
@@ -31188,22 +31220,23 @@
         2.59,
         2.01,
         2.59,
-        5.66
+        5.66,
+        8.51
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "1차 상승 +47% · 고점 후 6거래일 조정 · 거래량 53% 감소 · 10일선 도지 지지",
       "stop": 26.3,
-      "last_close": 28.93,
-      "hwm": 6.17,
-      "hwm_day": 10,
+      "last_close": 29.71,
+      "hwm": 8.51,
+      "hwm_day": 11,
       "mdd": -3.52,
       "tp_pct": 8.0,
-      "tp_day": null,
-      "stop_now": 26.3,
+      "tp_day": 11,
+      "stop_now": 27.38,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BSY:SWING_PULLBACK:2026-11-17",
@@ -31269,22 +31302,23 @@
         -1.41,
         -2.88,
         -4.87,
-        -4.26
+        -4.26,
+        -3.99
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 90.89,
-      "last_close": 94.58,
+      "last_close": 94.85,
       "hwm": 0.08,
       "hwm_day": 1,
-      "mdd": -5.03,
+      "mdd": -5.24,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 90.89,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RSG:TREND_RALLY:2026-11-17",
@@ -31313,13 +31347,14 @@
         0.13,
         -0.47,
         -2.27,
-        -1.64
+        -1.64,
+        -2.27
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 232.7,
-      "last_close": 248.78,
+      "last_close": 247.2,
       "hwm": 1.21,
       "hwm_day": 6,
       "mdd": -3.61,
@@ -31328,7 +31363,7 @@
       "stop_now": 232.7,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TECH:TREND_RALLY:2026-11-17",
@@ -31400,22 +31435,23 @@
         6.35,
         0.53,
         -0.62,
-        -1.78
+        -1.78,
+        -4.97
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 63.91,
-      "last_close": 68.23,
+      "last_close": 66.02,
       "hwm": 6.55,
       "hwm_day": 7,
-      "mdd": -2.89,
+      "mdd": -5.1,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 63.91,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:NXST:TREND_RALLY:2026-11-17",
@@ -31444,13 +31480,14 @@
         3.28,
         4.24,
         6.73,
-        5.78
+        5.78,
+        3.73
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-17T21:41:00.572429+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 188.55,
-      "last_close": 216.79,
+      "last_close": 212.6,
       "hwm": 8.25,
       "hwm_day": 9,
       "mdd": -4.69,
@@ -31459,7 +31496,7 @@
       "stop_now": 188.55,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:FRSH:TREND_RALLY:2026-11-17",
@@ -31796,13 +31833,14 @@
         -6.48,
         -6.0,
         -5.92,
-        -6.2
+        -6.2,
+        -5.98
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "전일 +14.3% 대량 급등 → 거래량 36% 급감 · 도지(+0.9%) · 10일선 종가 사수",
       "stop": 60.73,
-      "last_close": 61.92,
+      "last_close": 62.06,
       "hwm": 0.86,
       "hwm_day": 1,
       "mdd": -7.03,
@@ -31811,7 +31849,7 @@
       "stop_now": 60.73,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GM:SWING_PULLBACK:2026-11-18",
@@ -31875,14 +31913,15 @@
         1.27,
         2.75,
         4.57,
-        5.49
+        5.49,
+        -0.7
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "1차 상승 +27% · 고점 후 13거래일 조정 · 거래량 20일 평균 이하 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 43.9,
-      "last_close": 48.02,
-      "hwm": 7.36,
+      "last_close": 45.2,
+      "hwm": 7.38,
       "hwm_day": 9,
       "mdd": -4.24,
       "tp_pct": 8.0,
@@ -31890,7 +31929,7 @@
       "stop_now": 43.9,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ZETA:SWING_PULLBACK:2026-11-18",
@@ -31989,13 +32028,14 @@
         5.13,
         1.83,
         0.78,
-        1.35
+        1.35,
+        0.06
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "1차 상승 +42% · 고점 후 10거래일 조정 · 거래량 6% 감소 · 10일선 도지 지지",
       "stop": 32.4,
-      "last_close": 33.79,
+      "last_close": 33.36,
       "hwm": 6.12,
       "hwm_day": 7,
       "mdd": -2.73,
@@ -32004,7 +32044,7 @@
       "stop_now": 32.4,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WMT:TREND_RALLY:2026-11-18",
@@ -32032,13 +32072,14 @@
         4.53,
         2.1,
         -0.01,
-        -0.57
+        -0.57,
+        -1.04
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 117.17,
-      "last_close": 126.64,
+      "last_close": 126.04,
       "hwm": 4.58,
       "hwm_day": 5,
       "mdd": -3.21,
@@ -32047,7 +32088,7 @@
       "stop_now": 117.17,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MAR:TREND_RALLY:2026-11-18",
@@ -32075,13 +32116,14 @@
         -1.15,
         -1.16,
         0.41,
-        0.3
+        0.3,
+        -0.43
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 391.83,
-      "last_close": 427.16,
+      "last_close": 424.05,
       "hwm": 0.82,
       "hwm_day": 9,
       "mdd": -4.88,
@@ -32090,7 +32132,7 @@
       "stop_now": 391.83,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BJ:TREND_RALLY:2026-11-18",
@@ -32191,13 +32233,14 @@
         -0.1,
         -0.09,
         0.29,
-        2.76
+        2.76,
+        1.56
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-18T21:41:01.201268+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 341.12,
-      "last_close": 381.01,
+      "last_close": 376.57,
       "hwm": 3.25,
       "hwm_day": 9,
       "mdd": -1.2,
@@ -32206,7 +32249,7 @@
       "stop_now": 341.12,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:LYFT:TREND_RALLY:2026-11-18",
@@ -32727,13 +32770,14 @@
         17.98,
         18.06,
         18.3,
-        18.09
+        18.09,
+        18.03
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "480일선 장대양봉 종가 돌파 · 거래대금 $233M · 거래량 전일 740%",
       "stop": 132.9,
-      "last_close": 170.6,
+      "last_close": 170.5,
       "hwm": 18.59,
       "hwm_day": 8,
       "mdd": -2.4,
@@ -32742,7 +32786,7 @@
       "stop_now": 144.46,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DXCM:SWING_PULLBACK:2026-11-19",
@@ -32760,7 +32804,7 @@
       "entry": 80.19,
       "stop_line": 79.18,
       "symbol": "DXCM",
-      "status": "ACTIVE",
+      "status": "SL_HIT",
       "rets": [
         -1.08,
         2.78,
@@ -32769,22 +32813,23 @@
         6.19,
         2.89,
         5.77,
-        6.11
+        6.11,
+        -10.79
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "거래대금 $464M 장대양봉 · 고점 후 11거래일 조정 · 거래량 16% 감소 · 20일선 지지",
       "stop": 77.2,
-      "last_close": 85.09,
-      "hwm": 7.47,
+      "last_close": 71.54,
+      "hwm": 7.48,
       "hwm_day": 8,
-      "mdd": -1.8,
+      "mdd": -11.8,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 77.2,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": -10.79,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BBIO:SWING_PULLBACK:2026-11-19",
@@ -32811,13 +32856,14 @@
         16.55,
         13.98,
         9.91,
-        12.5
+        12.5,
+        15.84
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "1차 상승 +26% · 고점 후 6거래일 조정 · 거래량 20일 평균 이하 · 10일선 도지 지지",
       "stop": 75.79,
-      "last_close": 87.95,
+      "last_close": 90.56,
       "hwm": 18.0,
       "hwm_day": 6,
       "mdd": -3.48,
@@ -32826,7 +32872,7 @@
       "stop_now": 78.18,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:EL:SWING_PULLBACK:2026-11-19",
@@ -32853,13 +32899,14 @@
         10.07,
         12.94,
         14.43,
-        15.67
+        15.67,
+        14.11
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "1차 상승 +26% · 고점 후 7거래일 조정 · 거래량 17% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 99.14,
-      "last_close": 117.72,
+      "last_close": 116.13,
       "hwm": 16.52,
       "hwm_day": 8,
       "mdd": -2.51,
@@ -32868,7 +32915,7 @@
       "stop_now": 101.77,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ETSY:SWING_PULLBACK:2026-11-19",
@@ -32966,22 +33013,23 @@
         1.2,
         2.76,
         2.55,
-        1.51
+        1.51,
+        -2.41
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "거래대금 $207M 장대양봉 · 고점 후 15거래일 조정 · 거래량 72% 감소 · 10일선 도지 지지",
       "stop": 76.22,
-      "last_close": 80.11,
+      "last_close": 77.02,
       "hwm": 5.78,
       "hwm_day": 7,
-      "mdd": -1.57,
+      "mdd": -2.85,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 76.22,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DGX:TREND_RALLY:2026-11-19",
@@ -33008,14 +33056,15 @@
         1.62,
         1.51,
         1.84,
-        3.99
+        3.99,
+        2.11
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 238.36,
-      "last_close": 269.43,
-      "hwm": 4.65,
+      "last_close": 264.55,
+      "hwm": 4.67,
       "hwm_day": 8,
       "mdd": -0.59,
       "tp_pct": 12.0,
@@ -33023,7 +33072,7 @@
       "stop_now": 238.36,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DRI:TREND_RALLY:2026-11-19",
@@ -33050,13 +33099,14 @@
         5.13,
         5.56,
         5.13,
-        5.79
+        5.79,
+        5.44
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 212.89,
-      "last_close": 244.79,
+      "last_close": 243.98,
       "hwm": 6.08,
       "hwm_day": 8,
       "mdd": -2.76,
@@ -33065,7 +33115,7 @@
       "stop_now": 212.89,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BILL:TREND_RALLY:2026-11-19",
@@ -33092,13 +33142,14 @@
         -3.67,
         -3.17,
         -3.09,
-        -3.37
+        -3.37,
+        -3.15
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 58.95,
-      "last_close": 61.92,
+      "last_close": 62.06,
       "hwm": -2.78,
       "hwm_day": 8,
       "mdd": -4.23,
@@ -33107,7 +33158,7 @@
       "stop_now": 58.95,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:IBN:TREND_RALLY:2026-11-19",
@@ -33134,13 +33185,14 @@
         3.98,
         4.53,
         4.15,
-        6.99
+        6.99,
+        5.04
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 32.11,
-      "last_close": 37.34,
+      "last_close": 36.66,
       "hwm": 7.13,
       "hwm_day": 8,
       "mdd": -1.0,
@@ -33149,7 +33201,7 @@
       "stop_now": 32.11,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BRZE:TREND_RALLY:2026-11-19",
@@ -33176,13 +33228,14 @@
         0.58,
         0.67,
         0.8,
-        0.78
+        0.78,
+        0.8
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 42.54,
-      "last_close": 46.6,
+      "last_close": 46.61,
       "hwm": 0.91,
       "hwm_day": 8,
       "mdd": -0.13,
@@ -33191,7 +33244,7 @@
       "stop_now": 42.54,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CHE:TREND_RALLY:2026-11-19",
@@ -33218,22 +33271,23 @@
         2.27,
         -0.87,
         -1.69,
-        -1.18
+        -1.18,
+        -1.98
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 507.22,
-      "last_close": 544.83,
+      "last_close": 540.4,
       "hwm": 2.77,
       "hwm_day": 3,
-      "mdd": -2.05,
+      "mdd": -3.44,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 507.22,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SGRY:TREND_RALLY:2026-11-19",
@@ -33260,13 +33314,14 @@
         0.22,
         -1.09,
         -0.45,
-        -1.01
+        -1.01,
+        -0.9
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-19T21:41:01.094048+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 24.55,
-      "last_close": 26.42,
+      "last_close": 26.45,
       "hwm": 1.01,
       "hwm_day": 1,
       "mdd": -1.52,
@@ -33275,7 +33330,7 @@
       "stop_now": 24.55,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:439090:MORNING_BREAKOUT:2026-11-20",
@@ -33537,13 +33592,14 @@
         1.75,
         -2.1,
         -1.26,
-        0.8
+        0.8,
+        0.43
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "1차 상승 +26% · 고점 후 7거래일 조정 · 거래량 20일 평균 이하 · 10일선 도지 지지",
       "stop": 33.82,
-      "last_close": 35.12,
+      "last_close": 34.99,
       "hwm": 4.02,
       "hwm_day": 2,
       "mdd": -3.87,
@@ -33552,7 +33608,7 @@
       "stop_now": 33.82,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:AJG:SWING_PULLBACK:2026-11-20",
@@ -33578,13 +33634,14 @@
         4.74,
         3.92,
         0.84,
-        3.2
+        3.2,
+        3.03
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "1차 상승 +28% · 고점 후 12거래일 조정 · 거래량 35% 감소 · 20일선 지지",
       "stop": 270.83,
-      "last_close": 288.19,
+      "last_close": 287.73,
       "hwm": 5.5,
       "hwm_day": 3,
       "mdd": -1.63,
@@ -33593,7 +33650,7 @@
       "stop_now": 270.83,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:PHM:SWING_PULLBACK:2026-11-20",
@@ -33619,9 +33676,10 @@
         7.88,
         4.56,
         1.99,
+        1.85,
         1.85
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "거래대금 $431M 장대양봉 · 고점 후 12거래일 조정 · 거래량 46% 감소 · 10일선 도지 지지",
       "stop": 120.02,
@@ -33634,7 +33692,7 @@
       "stop_now": 124.67,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GKOS:SWING_PULLBACK:2026-11-20",
@@ -33660,13 +33718,14 @@
         11.27,
         10.49,
         11.82,
-        11.84
+        11.84,
+        11.16
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "1차 상승 +53% · 고점 후 7거래일 조정 · 거래량 20일 평균 이하 · 10일선 도지 지지",
       "stop": 227.56,
-      "last_close": 265.41,
+      "last_close": 263.79,
       "hwm": 16.44,
       "hwm_day": 7,
       "mdd": 0.0,
@@ -33675,7 +33734,7 @@
       "stop_now": 237.31,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:KYMR:SWING_PULLBACK:2026-11-20",
@@ -33701,22 +33760,23 @@
         52.22,
         50.03,
         50.7,
-        54.57
+        54.57,
+        54.99
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "1차 상승 +33% · 고점 후 9거래일 조정 · 거래량 30% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 111.53,
-      "last_close": 178.23,
-      "hwm": 56.1,
-      "hwm_day": 2,
+      "last_close": 178.72,
+      "hwm": 58.06,
+      "hwm_day": 8,
       "mdd": 0.0,
       "tp_pct": 8.0,
       "tp_day": 1,
       "stop_now": 115.31,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:AXGN:SWING_PULLBACK:2026-11-20",
@@ -33742,13 +33802,14 @@
         8.74,
         9.61,
         12.18,
-        15.05
+        15.05,
+        13.13
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "1차 상승 +69% · 고점 후 7거래일 조정 · 거래량 69% 감소 · 10일선 도지 지지",
       "stop": 53.75,
-      "last_close": 64.14,
+      "last_close": 63.07,
       "hwm": 16.36,
       "hwm_day": 7,
       "mdd": 0.0,
@@ -33757,7 +33818,7 @@
       "stop_now": 55.75,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:INSM:TREND_RALLY:2026-11-20",
@@ -33783,13 +33844,14 @@
         20.6,
         20.68,
         20.92,
-        20.71
+        20.71,
+        20.64
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 130.02,
-      "last_close": 170.6,
+      "last_close": 170.5,
       "hwm": 21.21,
       "hwm_day": 7,
       "mdd": 0.0,
@@ -33798,7 +33860,7 @@
       "stop_now": 141.33,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SJM:TREND_RALLY:2026-11-20",
@@ -33824,13 +33886,14 @@
         -5.1,
         -2.41,
         -3.46,
-        -1.33
+        -1.33,
+        -0.82
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 122.99,
-      "last_close": 131.9,
+      "last_close": 132.58,
       "hwm": 0.31,
       "hwm_day": 1,
       "mdd": -6.42,
@@ -33839,7 +33902,7 @@
       "stop_now": 122.99,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WRB:TREND_RALLY:2026-11-20",
@@ -33865,22 +33928,23 @@
         1.28,
         -0.72,
         -1.86,
-        -1.24
+        -1.24,
+        -2.15
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 72.05,
-      "last_close": 77.34,
+      "last_close": 76.63,
       "hwm": 1.88,
       "hwm_day": 3,
-      "mdd": -2.07,
+      "mdd": -3.14,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 72.05,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TAK:TREND_RALLY:2026-11-20",
@@ -33906,13 +33970,14 @@
         5.74,
         4.09,
         2.2,
-        2.8
+        2.8,
+        4.04
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-20T21:41:01.077236+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 20.03,
-      "last_close": 22.38,
+      "last_close": 22.65,
       "hwm": 6.16,
       "hwm_day": 4,
       "mdd": -1.15,
@@ -33921,7 +33986,7 @@
       "stop_now": 20.03,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:030530:TREND_RALLY:2026-11-23",
@@ -34228,13 +34293,14 @@
         5.75,
         5.24,
         5.39,
-        6.63
+        6.63,
+        5.97
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +39% · 고점 후 13거래일 조정 · 거래량 42% 감소 · 20일선 지지",
       "stop": 442.38,
-      "last_close": 488.5,
+      "last_close": 485.5,
       "hwm": 7.4,
       "hwm_day": 6,
       "mdd": -0.1,
@@ -34243,7 +34309,7 @@
       "stop_now": 442.38,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:U:SWING_PULLBACK:2026-11-23",
@@ -34268,13 +34334,14 @@
         5.94,
         8.09,
         12.91,
-        11.75
+        11.75,
+        6.4
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +40% · 고점 후 6거래일 조정 · 거래량 12% 감소 · 20일선 지지",
       "stop": 45.01,
-      "last_close": 53.06,
+      "last_close": 50.52,
       "hwm": 13.66,
       "hwm_day": 6,
       "mdd": -5.31,
@@ -34283,7 +34350,7 @@
       "stop_now": 47.48,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SWK:SWING_PULLBACK:2026-11-23",
@@ -34308,22 +34375,23 @@
         0.16,
         -0.55,
         0.72,
-        1.01
+        1.01,
+        -1.25
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +34% · 고점 후 13거래일 조정 · 거래량 70% 감소 · 10일선 도지 지지",
       "stop": 105.12,
-      "last_close": 111.86,
-      "hwm": 1.99,
-      "hwm_day": 6,
+      "last_close": 109.36,
+      "hwm": 2.03,
+      "hwm_day": 7,
       "mdd": -5.43,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 105.12,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:STE:SWING_PULLBACK:2026-11-23",
@@ -34348,22 +34416,23 @@
         1.67,
         0.42,
         -0.68,
-        0.64
+        0.64,
+        -0.36
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +27% · 고점 후 6거래일 조정 · 거래량 14% 감소 · 10일선 도지 지지",
       "stop": 249.26,
-      "last_close": 258.55,
+      "last_close": 255.99,
       "hwm": 2.47,
       "hwm_day": 2,
-      "mdd": -0.93,
+      "mdd": -1.57,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 249.26,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CROX:SWING_PULLBACK:2026-11-23",
@@ -34388,13 +34457,14 @@
         2.69,
         2.0,
         2.69,
-        3.58
+        3.58,
+        4.33
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +42% · 고점 후 6거래일 조정 · 거래량 14% 감소 · 10일선 도지 지지",
       "stop": 152.04,
-      "last_close": 163.43,
+      "last_close": 164.61,
       "hwm": 6.27,
       "hwm_day": 5,
       "mdd": -2.1,
@@ -34403,7 +34473,7 @@
       "stop_now": 152.04,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TREX:SWING_PULLBACK:2026-11-23",
@@ -34428,13 +34498,14 @@
         5.57,
         3.73,
         4.29,
-        4.2
+        4.2,
+        4.6
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +35% · 고점 후 10거래일 조정 · 거래량 43% 감소 · 10일선 도지 지지",
       "stop": 48.9,
-      "last_close": 53.87,
+      "last_close": 54.08,
       "hwm": 6.27,
       "hwm_day": 4,
       "mdd": -2.15,
@@ -34443,7 +34514,7 @@
       "stop_now": 48.9,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:VCTR:SWING_PULLBACK:2026-11-23",
@@ -34468,22 +34539,23 @@
         3.56,
         5.79,
         9.35,
-        10.03
+        10.03,
+        11.54
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "거래대금 $168M 장대양봉 · 고점 후 10거래일 조정 · 거래량 60% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 109.63,
-      "last_close": 126.48,
-      "hwm": 11.76,
-      "hwm_day": 6,
+      "last_close": 128.21,
+      "hwm": 11.77,
+      "hwm_day": 7,
       "mdd": -4.47,
       "tp_pct": 8.0,
       "tp_day": 5,
       "stop_now": 114.95,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ADPT:SWING_PULLBACK:2026-11-23",
@@ -34508,13 +34580,14 @@
         -0.45,
         6.55,
         3.35,
-        8.23
+        8.23,
+        7.49
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "1차 상승 +26% · 고점 후 10거래일 조정 · 거래량 24% 감소 · 10일선 도지 지지",
       "stop": 28.04,
-      "last_close": 31.38,
+      "last_close": 31.16,
       "hwm": 10.52,
       "hwm_day": 6,
       "mdd": -5.48,
@@ -34523,7 +34596,7 @@
       "stop_now": 28.99,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ZS:TREND_RALLY:2026-11-23",
@@ -34548,22 +34621,23 @@
         4.47,
         13.62,
         12.5,
-        15.57
+        15.57,
+        32.07
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 210.9,
-      "last_close": 264.94,
-      "hwm": 15.85,
-      "hwm_day": 6,
+      "last_close": 302.75,
+      "hwm": 35.05,
+      "hwm_day": 7,
       "mdd": -6.41,
       "tp_pct": 12.0,
       "tp_day": 4,
       "stop_now": 229.24,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TLN:TREND_RALLY:2026-11-23",
@@ -34588,22 +34662,23 @@
         -1.42,
         2.07,
         4.53,
-        5.74
+        5.74,
+        9.17
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 335.64,
-      "last_close": 385.77,
-      "hwm": 7.37,
-      "hwm_day": 6,
+      "last_close": 398.27,
+      "hwm": 9.84,
+      "hwm_day": 7,
       "mdd": -9.77,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 335.64,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TSN:TREND_RALLY:2026-11-23",
@@ -34628,13 +34703,14 @@
         0.4,
         -0.24,
         -2.07,
-        -0.13
+        -0.13,
+        -0.43
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 57.91,
-      "last_close": 62.87,
+      "last_close": 62.68,
       "hwm": 2.13,
       "hwm_day": 1,
       "mdd": -2.83,
@@ -34643,7 +34719,7 @@
       "stop_now": 57.91,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:VRNS:TREND_RALLY:2026-11-23",
@@ -34668,22 +34744,23 @@
         0.38,
         0.26,
         0.51,
-        -0.45
+        -0.45,
+        1.23
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 46.75,
-      "last_close": 49.19,
-      "hwm": 0.57,
-      "hwm_day": 5,
+      "last_close": 50.02,
+      "hwm": 1.25,
+      "hwm_day": 7,
       "mdd": -0.47,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 46.75,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GSAT:TREND_RALLY:2026-11-23",
@@ -34708,13 +34785,14 @@
         0.76,
         0.9,
         1.28,
-        1.16
+        1.16,
+        0.62
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 81.33,
-      "last_close": 86.96,
+      "last_close": 86.49,
       "hwm": 1.5,
       "hwm_day": 6,
       "mdd": -1.28,
@@ -34723,7 +34801,7 @@
       "stop_now": 81.33,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BOX:TREND_RALLY:2026-11-23",
@@ -34748,13 +34826,14 @@
         2.7,
         -3.05,
         0.26,
-        8.76
+        8.76,
+        5.4
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 41.91,
-      "last_close": 49.54,
+      "last_close": 48.01,
       "hwm": 11.54,
       "hwm_day": 6,
       "mdd": -4.22,
@@ -34763,7 +34842,7 @@
       "stop_now": 41.91,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TFX:TREND_RALLY:2026-11-23",
@@ -34788,13 +34867,14 @@
         2.77,
         1.67,
         0.51,
-        1.94
+        1.94,
+        0.41
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-23T21:41:00.457620+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 150.68,
-      "last_close": 166.95,
+      "last_close": 164.45,
       "hwm": 3.44,
       "hwm_day": 3,
       "mdd": -1.14,
@@ -34803,7 +34883,7 @@
       "stop_now": 150.68,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:282720:CLOSING_BET:2026-11-24",
@@ -35322,22 +35402,23 @@
         2.77,
         3.49,
         4.43,
-        5.3
+        5.3,
+        4.28
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "480일선 장대양봉 종가 돌파 · 거래대금 $144M · 거래량 전일 449%",
       "stop": 47.75,
-      "last_close": 54.65,
-      "hwm": 5.97,
-      "hwm_day": 5,
+      "last_close": 54.12,
+      "hwm": 6.33,
+      "hwm_day": 6,
       "mdd": 0.0,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 51.9,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WCN:SWING_PULLBACK:2026-11-24",
@@ -35361,22 +35442,23 @@
         1.28,
         -0.12,
         -1.0,
-        -1.08
+        -1.08,
+        -3.19
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "1차 상승 +29% · 고점 후 6거래일 조정 · 거래량 31% 감소 · 20일선 지지",
       "stop": 176.54,
-      "last_close": 181.9,
+      "last_close": 178.03,
       "hwm": 2.39,
       "hwm_day": 1,
-      "mdd": -1.63,
+      "mdd": -3.78,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 176.54,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:FWONK:SWING_PULLBACK:2026-11-24",
@@ -35400,13 +35482,14 @@
         2.29,
         2.39,
         3.2,
-        5.01
+        5.01,
+        4.33
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "1차 상승 +25% · 고점 후 9거래일 조정 · 거래량 22% 감소 · 20일선 지지",
       "stop": 100.86,
-      "last_close": 110.5,
+      "last_close": 109.79,
       "hwm": 5.27,
       "hwm_day": 5,
       "mdd": -2.03,
@@ -35415,7 +35498,7 @@
       "stop_now": 100.86,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:LYFT:SWING_PULLBACK:2026-11-24",
@@ -35439,13 +35522,14 @@
         10.59,
         7.93,
         7.43,
-        7.93
+        7.93,
+        5.45
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "거래대금 $455M 장대양봉 · 고점 후 14거래일 조정 · 거래량 58% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 15.67,
-      "last_close": 17.42,
+      "last_close": 17.02,
       "hwm": 11.99,
       "hwm_day": 2,
       "mdd": -3.04,
@@ -35454,7 +35538,7 @@
       "stop_now": 16.14,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MHK:SWING_PULLBACK:2026-11-24",
@@ -35478,13 +35562,14 @@
         6.15,
         2.64,
         1.68,
-        1.48
+        1.48,
+        3.16
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "1차 상승 +35% · 고점 후 11거래일 조정 · 거래량 46% 감소 · 10일선 도지 지지",
       "stop": 140.02,
-      "last_close": 147.46,
+      "last_close": 149.9,
       "hwm": 6.59,
       "hwm_day": 3,
       "mdd": -0.72,
@@ -35493,7 +35578,7 @@
       "stop_now": 140.02,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:LW:SWING_PULLBACK:2026-11-24",
@@ -35517,13 +35602,14 @@
         0.42,
         -1.55,
         -2.17,
-        0.34
+        0.34,
+        -0.1
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "1차 상승 +28% · 고점 후 11거래일 조정 · 거래량 17% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 49.45,
-      "last_close": 52.36,
+      "last_close": 52.13,
       "hwm": 1.33,
       "hwm_day": 1,
       "mdd": -3.64,
@@ -35532,7 +35618,7 @@
       "stop_now": 49.45,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:HQY:SWING_PULLBACK:2026-11-24",
@@ -35556,14 +35642,15 @@
         1.26,
         -1.0,
         -1.38,
-        3.89
+        3.89,
+        2.48
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "거래대금 $171M 장대양봉 · 고점 후 14거래일 조정 · 거래량 50% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 91.17,
-      "last_close": 99.31,
-      "hwm": 6.75,
+      "last_close": 97.96,
+      "hwm": 7.42,
       "hwm_day": 5,
       "mdd": -4.28,
       "tp_pct": 8.0,
@@ -35571,7 +35658,7 @@
       "stop_now": 91.17,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TTEK:SWING_PULLBACK:2026-11-24",
@@ -35595,22 +35682,23 @@
         2.02,
         -0.83,
         -1.08,
-        1.4
+        1.4,
+        1.72
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "1차 상승 +26% · 고점 후 11거래일 조정 · 거래량 30% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 35.34,
-      "last_close": 37.65,
-      "hwm": 3.39,
-      "hwm_day": 2,
+      "last_close": 37.77,
+      "hwm": 3.5,
+      "hwm_day": 6,
       "mdd": -2.1,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 35.34,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:KYMR:TREND_RALLY:2026-11-24",
@@ -35634,22 +35722,23 @@
         0.93,
         -0.53,
         -0.09,
-        2.48
+        2.48,
+        2.76
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 160.01,
-      "last_close": 178.23,
-      "hwm": 3.5,
-      "hwm_day": 3,
+      "last_close": 178.72,
+      "hwm": 4.8,
+      "hwm_day": 6,
       "mdd": -6.83,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 160.01,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TGT:TREND_RALLY:2026-11-24",
@@ -35673,22 +35762,23 @@
         -2.32,
         -2.88,
         -2.71,
-        0.11
+        0.11,
+        -0.06
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 161.98,
-      "last_close": 176.26,
-      "hwm": 0.3,
-      "hwm_day": 5,
+      "last_close": 175.95,
+      "hwm": 1.33,
+      "hwm_day": 6,
       "mdd": -4.37,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 161.98,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:DLTR:TREND_RALLY:2026-11-24",
@@ -35712,13 +35802,14 @@
         -3.96,
         -4.75,
         -7.8,
-        -4.5
+        -4.5,
+        -4.04
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 142.28,
-      "last_close": 147.69,
+      "last_close": 148.4,
       "hwm": 0.87,
       "hwm_day": 1,
       "mdd": -8.49,
@@ -35727,7 +35818,7 @@
       "stop_now": 142.28,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:KR:TREND_RALLY:2026-11-24",
@@ -35751,22 +35842,23 @@
         -1.08,
         -4.36,
         -5.43,
-        -4.54
+        -4.54,
+        -3.38
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 64.51,
-      "last_close": 66.94,
+      "last_close": 67.75,
       "hwm": 1.61,
       "hwm_day": 1,
-      "mdd": -6.4,
+      "mdd": -7.57,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 64.51,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RCL:TREND_RALLY:2026-11-24",
@@ -35790,22 +35882,23 @@
         -0.92,
         0.84,
         4.06,
-        3.89
+        3.89,
+        4.66
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-24T21:41:00.895467+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 292.81,
-      "last_close": 330.65,
-      "hwm": 4.54,
-      "hwm_day": 5,
+      "last_close": 333.1,
+      "hwm": 5.96,
+      "hwm_day": 6,
       "mdd": -4.48,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 292.81,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:053800:CLOSING_BET:2026-11-25",
@@ -36147,13 +36240,14 @@
         3.53,
         10.4,
         8.01,
-        14.41
+        14.41,
+        11.37
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "1차 상승 +43% · 고점 후 12거래일 조정 · 거래량 34% 감소 · 20일선 지지",
       "stop": 207.24,
-      "last_close": 252.67,
+      "last_close": 245.96,
       "hwm": 17.61,
       "hwm_day": 4,
       "mdd": -2.32,
@@ -36162,7 +36256,7 @@
       "stop_now": 220.84,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TMO:SWING_PULLBACK:2026-11-25",
@@ -36185,13 +36279,14 @@
         -0.36,
         0.35,
         -1.25,
-        2.48
+        2.48,
+        1.31
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "거래대금 $1.6B 장대양봉 · 고점 후 12거래일 조정 · 거래량 28% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 654.17,
-      "last_close": 702.5,
+      "last_close": 694.51,
       "hwm": 3.08,
       "hwm_day": 4,
       "mdd": -1.62,
@@ -36200,7 +36295,7 @@
       "stop_now": 654.17,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SLS:SWING_PULLBACK:2026-11-25",
@@ -36223,22 +36318,23 @@
         6.97,
         14.02,
         30.38,
-        30.54
+        30.54,
+        38.29
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "1차 상승 +156% · 고점 후 6거래일 조정 · 거래량 90% 감소 · 10일선 도지 지지",
       "stop": 11.75,
-      "last_close": 16.67,
-      "hwm": 33.05,
-      "hwm_day": 3,
+      "last_close": 17.66,
+      "hwm": 43.77,
+      "hwm_day": 5,
       "mdd": -2.11,
       "tp_pct": 8.0,
       "tp_day": 2,
       "stop_now": 12.77,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:PCOR:SWING_PULLBACK:2026-11-25",
@@ -36261,22 +36357,23 @@
         1.23,
         1.21,
         6.91,
-        8.22
+        8.22,
+        9.05
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "1차 상승 +43% · 고점 후 8거래일 조정 · 거래량 7% 감소 · 20일선 지지",
       "stop": 70.95,
-      "last_close": 80.69,
-      "hwm": 8.34,
-      "hwm_day": 4,
+      "last_close": 81.31,
+      "hwm": 9.51,
+      "hwm_day": 5,
       "mdd": -0.91,
       "tp_pct": 8.0,
       "tp_day": 4,
       "stop_now": 74.56,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:VSXY:SWING_PULLBACK:2026-11-25",
@@ -36294,27 +36391,28 @@
       "entry": 91.54,
       "stop_line": 90.22,
       "symbol": "VSXY",
-      "status": "HALF_TP",
+      "status": "SL_HIT",
       "rets": [
         2.94,
         12.61,
         8.21,
-        5.56
+        5.56,
+        -24.34
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "1차 상승 +37% · 고점 후 12거래일 조정 · 거래량 20% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
       "stop": 87.96,
-      "last_close": 96.63,
+      "last_close": 69.26,
       "hwm": 14.7,
       "hwm_day": 3,
-      "mdd": -1.33,
+      "mdd": -25.06,
       "tp_pct": 8.0,
       "tp_day": 2,
       "stop_now": 91.54,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": -8.17,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:GILD:TREND_RALLY:2026-11-25",
@@ -36337,22 +36435,23 @@
         0.15,
         -0.95,
         -1.35,
-        -1.43
+        -1.43,
+        -2.8
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 162.6,
-      "last_close": 174.21,
+      "last_close": 171.8,
       "hwm": 0.6,
       "hwm_day": 2,
-      "mdd": -1.81,
+      "mdd": -2.87,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 162.6,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SPOT:TREND_RALLY:2026-11-25",
@@ -36375,13 +36474,14 @@
         0.64,
         0.99,
         1.41,
-        2.98
+        2.98,
+        2.18
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 567.14,
-      "last_close": 634.8,
+      "last_close": 629.89,
       "hwm": 3.18,
       "hwm_day": 4,
       "mdd": -1.58,
@@ -36390,7 +36490,7 @@
       "stop_now": 567.14,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SNY:TREND_RALLY:2026-11-25",
@@ -36413,22 +36513,23 @@
         -1.93,
         -1.25,
         -0.35,
-        0.48
+        0.48,
+        -0.5
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 50.04,
-      "last_close": 54.65,
-      "hwm": 1.12,
-      "hwm_day": 4,
+      "last_close": 54.12,
+      "hwm": 1.46,
+      "hwm_day": 5,
       "mdd": -2.48,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 50.04,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MRSH:TREND_RALLY:2026-11-25",
@@ -36451,22 +36552,23 @@
         0.64,
         -0.88,
         -2.58,
-        -1.04
+        -1.04,
+        -1.47
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 199.33,
-      "last_close": 214.41,
+      "last_close": 213.47,
       "hwm": 1.13,
       "hwm_day": 2,
-      "mdd": -2.71,
+      "mdd": -2.96,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 199.33,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ROIV:TREND_RALLY:2026-11-25",
@@ -36484,27 +36586,28 @@
       "entry": 42.2,
       "stop_line": 37.53,
       "symbol": "ROIV",
-      "status": "ACTIVE",
+      "status": "HALF_TP",
       "rets": [
         2.49,
         5.62,
         7.09,
-        10.59
+        10.59,
+        11.82
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-25T21:41:00.836893+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 38.82,
-      "last_close": 46.67,
-      "hwm": 10.88,
-      "hwm_day": 4,
+      "last_close": 47.19,
+      "hwm": 12.87,
+      "hwm_day": 5,
       "mdd": -0.15,
       "tp_pct": 12.0,
-      "tp_day": null,
-      "stop_now": 38.82,
+      "tp_day": 5,
+      "stop_now": 42.2,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:036930:MORNING_BREAKOUT:2026-11-26",
@@ -36831,13 +36934,14 @@
         0.22,
         0.3,
         0.43,
-        0.41
+        0.41,
+        0.43
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-26T21:41:01.358858+00:00",
       "reason": "1차 상승 +77% · 고점 후 8거래일 조정 · 거래량 20일 평균 이하 · 20일선 지지",
       "stop": 45.05,
-      "last_close": 46.6,
+      "last_close": 46.61,
       "hwm": 0.54,
       "hwm_day": 4,
       "mdd": -0.0,
@@ -36846,7 +36950,7 @@
       "stop_now": 45.05,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RKT:TREND_RALLY:2026-11-25",
@@ -36869,13 +36973,14 @@
         -1.57,
         -4.51,
         -1.5,
-        1.83
+        1.83,
+        -2.61
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-26T21:41:01.358858+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 14.08,
-      "last_close": 15.58,
+      "last_close": 14.9,
       "hwm": 4.77,
       "hwm_day": 4,
       "mdd": -6.41,
@@ -36884,7 +36989,7 @@
       "stop_now": 14.08,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:WTW:TREND_RALLY:2026-11-25",
@@ -36907,13 +37012,14 @@
         2.07,
         1.02,
         -0.92,
-        0.4
+        0.4,
+        0.19
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-26T21:41:01.358858+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 324.36,
-      "last_close": 353.96,
+      "last_close": 353.24,
       "hwm": 2.17,
       "hwm_day": 1,
       "mdd": -1.57,
@@ -36922,7 +37028,7 @@
       "stop_now": 324.36,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RPRX:TREND_RALLY:2026-11-25",
@@ -36945,22 +37051,23 @@
         0.41,
         -1.52,
         -1.09,
-        2.08
+        2.08,
+        2.45
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-26T21:41:01.358858+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 64.92,
-      "last_close": 72.04,
-      "hwm": 2.59,
-      "hwm_day": 4,
+      "last_close": 72.3,
+      "hwm": 2.69,
+      "hwm_day": 5,
       "mdd": -2.25,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 64.92,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:218410:MORNING_BREAKOUT:2026-11-27",
@@ -37433,22 +37540,23 @@
       "rets": [
         3.55,
         6.04,
-        7.27
+        7.27,
+        10.74
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "거래대금 $336M 장대양봉 · 고점 후 10거래일 조정 · 거래량 12% 감소 · 20일선 지지",
       "stop": 344.56,
-      "last_close": 385.77,
-      "hwm": 8.92,
-      "hwm_day": 3,
+      "last_close": 398.27,
+      "hwm": 11.42,
+      "hwm_day": 4,
       "mdd": 0.0,
       "tp_pct": 8.0,
       "tp_day": 3,
       "stop_now": 359.64,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:NBIX:SWING_PULLBACK:2026-11-27",
@@ -37470,13 +37578,14 @@
       "rets": [
         0.99,
         1.08,
-        4.73
+        4.73,
+        4.46
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "1차 상승 +29% · 고점 후 11거래일 조정 · 거래량 20일 평균 이하 · 20일선 지지",
       "stop": 158.44,
-      "last_close": 172.99,
+      "last_close": 172.54,
       "hwm": 5.91,
       "hwm_day": 3,
       "mdd": -1.1,
@@ -37485,7 +37594,7 @@
       "stop_now": 158.44,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:XMTR:SWING_PULLBACK:2026-11-27",
@@ -37507,22 +37616,23 @@
       "rets": [
         3.16,
         5.74,
-        4.26
+        4.26,
+        2.74
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "1차 상승 +38% · 고점 후 11거래일 조정 · 거래량 55% 감소 · 10일선 도지 지지",
       "stop": 105.98,
-      "last_close": 115.91,
+      "last_close": 114.22,
       "hwm": 7.78,
       "hwm_day": 2,
-      "mdd": 0.0,
+      "mdd": -0.01,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 105.98,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:BSY:SWING_PULLBACK:2026-11-27",
@@ -37579,14 +37689,15 @@
       "rets": [
         -2.27,
         -1.44,
-        0.65
+        0.65,
+        0.93
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 912.77,
-      "last_close": 998.61,
-      "hwm": 2.17,
+      "last_close": 1001.37,
+      "hwm": 2.18,
       "hwm_day": 3,
       "mdd": -2.75,
       "tp_pct": 12.0,
@@ -37594,7 +37705,7 @@
       "stop_now": 912.77,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CB:TREND_RALLY:2026-11-27",
@@ -37616,22 +37727,23 @@
       "rets": [
         -0.99,
         -1.93,
-        -1.1
+        -1.1,
+        -1.88
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 350.54,
-      "last_close": 376.83,
+      "last_close": 373.87,
       "hwm": 0.28,
       "hwm_day": 1,
-      "mdd": -2.23,
+      "mdd": -2.6,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 350.54,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ADP:TREND_RALLY:2026-11-27",
@@ -37653,22 +37765,23 @@
       "rets": [
         -1.34,
         -2.19,
-        -0.71
+        -0.71,
+        -1.32
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 293.88,
-      "last_close": 317.16,
+      "last_close": 315.21,
       "hwm": -0.47,
       "hwm_day": 1,
-      "mdd": -2.65,
+      "mdd": -2.83,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 293.88,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:AJG:TREND_RALLY:2026-11-27",
@@ -37690,13 +37803,14 @@
       "rets": [
         -0.78,
         -3.72,
-        -1.47
+        -1.47,
+        -1.63
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 269.1,
-      "last_close": 288.19,
+      "last_close": 287.73,
       "hwm": 0.51,
       "hwm_day": 1,
       "mdd": -3.93,
@@ -37705,7 +37819,7 @@
       "stop_now": 269.1,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MDLZ:TREND_RALLY:2026-11-27",
@@ -37727,22 +37841,23 @@
       "rets": [
         -1.2,
         -1.86,
-        -1.2
+        -1.2,
+        -1.93
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 62.35,
-      "last_close": 66.96,
+      "last_close": 66.46,
       "hwm": -0.34,
       "hwm_day": 1,
-      "mdd": -2.39,
+      "mdd": -2.55,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 62.35,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MSI:TREND_RALLY:2026-11-27",
@@ -37764,22 +37879,23 @@
       "rets": [
         0.35,
         0.25,
-        2.81
+        2.81,
+        3.83
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 501.24,
-      "last_close": 560.12,
-      "hwm": 2.95,
-      "hwm_day": 3,
+      "last_close": 565.67,
+      "hwm": 3.99,
+      "hwm_day": 4,
       "mdd": -1.27,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 501.24,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ATAT:TREND_RALLY:2026-11-27",
@@ -37801,22 +37917,23 @@
       "rets": [
         -1.52,
         -0.07,
-        -0.42
+        -0.42,
+        -2.37
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-27T21:41:01.155365+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 37.65,
-      "last_close": 40.75,
+      "last_close": 39.95,
       "hwm": 1.42,
       "hwm_day": 1,
-      "mdd": -1.77,
+      "mdd": -2.49,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 37.65,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:356680:MORNING_BREAKOUT:2026-11-30",
@@ -38359,22 +38476,23 @@
       "status": "HALF_TP",
       "rets": [
         6.47,
-        6.56
+        6.56,
+        25.84
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "240일선 장대양봉 종가 돌파 · 거래대금 $89M · 거래량 전일 428%",
       "stop": 109.21,
-      "last_close": 121.92,
-      "hwm": 8.04,
-      "hwm_day": 2,
+      "last_close": 143.97,
+      "hwm": 36.04,
+      "hwm_day": 3,
       "mdd": -0.6,
       "tp_pct": 5.0,
       "tp_day": 1,
       "stop_now": 114.41,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:EW:SWING_PULLBACK:2026-11-30",
@@ -38395,22 +38513,23 @@
       "status": "ACTIVE",
       "rets": [
         -0.79,
-        -0.03
+        -0.03,
+        0.02
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "1차 상승 +27% · 고점 후 10거래일 조정 · 거래량 12% 감소 · 20일선 지지",
       "stop": 100.92,
-      "last_close": 104.91,
+      "last_close": 104.96,
       "hwm": 1.91,
       "hwm_day": 1,
-      "mdd": -0.91,
+      "mdd": -1.54,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 100.92,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:HTHT:SWING_PULLBACK:2026-11-30",
@@ -38431,14 +38550,15 @@
       "status": "ACTIVE",
       "rets": [
         0.96,
-        2.99
+        2.99,
+        1.25
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "1차 상승 +29% · 고점 후 9거래일 조정 · 거래량 46% 감소 · 20일선 지지",
       "stop": 49.87,
-      "last_close": 53.43,
-      "hwm": 3.06,
+      "last_close": 52.53,
+      "hwm": 3.1,
       "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 8.0,
@@ -38446,7 +38566,7 @@
       "stop_now": 49.87,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:TSLA:TREND_RALLY:2026-11-30",
@@ -38467,22 +38587,23 @@
       "status": "ACTIVE",
       "rets": [
         2.59,
-        2.62
+        2.62,
+        2.67
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 380.63,
-      "last_close": 424.59,
-      "hwm": 3.41,
-      "hwm_day": 2,
+      "last_close": 424.76,
+      "hwm": 4.05,
+      "hwm_day": 3,
       "mdd": -0.15,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 380.63,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:AAPL:TREND_RALLY:2026-11-30",
@@ -38503,22 +38624,23 @@
       "status": "ACTIVE",
       "rets": [
         -0.79,
-        -0.86
+        -0.86,
+        -2.02
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 332.67,
-      "last_close": 350.95,
+      "last_close": 346.85,
       "hwm": -0.48,
       "hwm_day": 2,
-      "mdd": -1.57,
+      "mdd": -2.9,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 332.67,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:QCOM:TREND_RALLY:2026-11-30",
@@ -38574,22 +38696,23 @@
       "status": "ACTIVE",
       "rets": [
         -0.35,
-        1.27
+        1.27,
+        0.46
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 610.67,
-      "last_close": 672.19,
+      "last_close": 666.83,
       "hwm": 1.92,
       "hwm_day": 2,
-      "mdd": -0.5,
+      "mdd": -0.99,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 610.67,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SHOP:TREND_RALLY:2026-11-30",
@@ -38645,13 +38768,14 @@
       "status": "ACTIVE",
       "rets": [
         1.43,
-        3.34
+        3.34,
+        1.03
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-11-30T21:41:00.817403+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 297.4,
-      "last_close": 334.07,
+      "last_close": 326.59,
       "hwm": 4.65,
       "hwm_day": 2,
       "mdd": -1.02,
@@ -38660,7 +38784,7 @@
       "stop_now": 297.4,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:042510:CLOSING_BET:2026-12-01",
@@ -38901,22 +39025,23 @@
       "symbol": "BBY",
       "status": "ACTIVE",
       "rets": [
-        0.22
+        0.22,
+        0.81
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "거래대금 $410M 장대양봉 · 고점 후 15거래일 조정 · 거래량 19% 감소 · 20일선 지지",
       "stop": 98.78,
-      "last_close": 103.82,
-      "hwm": 1.72,
-      "hwm_day": 1,
-      "mdd": -1.0,
+      "last_close": 104.43,
+      "hwm": 1.76,
+      "hwm_day": 2,
+      "mdd": -1.53,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 98.78,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:RGLD:SWING_PULLBACK:2026-12-01",
@@ -38936,22 +39061,23 @@
       "symbol": "RGLD",
       "status": "ACTIVE",
       "rets": [
-        0.09
+        0.09,
+        2.56
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "1차 상승 +26% · 고점 후 15거래일 조정 · 거래량 52% 감소 · 20일선 지지",
       "stop": 243.97,
-      "last_close": 252.93,
-      "hwm": 1.65,
-      "hwm_day": 1,
+      "last_close": 259.16,
+      "hwm": 3.88,
+      "hwm_day": 2,
       "mdd": -1.06,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 243.97,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CTAS:TREND_RALLY:2026-12-01",
@@ -38971,22 +39097,23 @@
       "symbol": "CTAS",
       "status": "ACTIVE",
       "rets": [
-        -0.22
+        -0.22,
+        -2.57
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 206.52,
-      "last_close": 223.65,
+      "last_close": 218.39,
       "hwm": 1.35,
       "hwm_day": 1,
-      "mdd": -0.83,
+      "mdd": -4.29,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 206.52,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:EL:TREND_RALLY:2026-12-01",
@@ -39006,22 +39133,23 @@
       "symbol": "EL",
       "status": "ACTIVE",
       "rets": [
-        1.08
+        1.08,
+        -0.28
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 107.14,
-      "last_close": 117.72,
+      "last_close": 116.13,
       "hwm": 1.82,
       "hwm_day": 1,
-      "mdd": -0.34,
+      "mdd": -1.43,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 107.14,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:AWK:TREND_RALLY:2026-12-01",
@@ -39041,22 +39169,23 @@
       "symbol": "AWK",
       "status": "ACTIVE",
       "rets": [
-        1.62
+        1.62,
+        2.88
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 138.86,
-      "last_close": 153.38,
-      "hwm": 1.76,
-      "hwm_day": 1,
+      "last_close": 155.28,
+      "hwm": 2.93,
+      "hwm_day": 2,
       "mdd": 0.0,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 138.86,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ULTA:TREND_RALLY:2026-12-01",
@@ -39076,22 +39205,23 @@
       "symbol": "ULTA",
       "status": "ACTIVE",
       "rets": [
-        0.7
+        0.7,
+        -1.27
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
       "stop": 593.07,
-      "last_close": 649.18,
+      "last_close": 636.45,
       "hwm": 1.82,
       "hwm_day": 1,
-      "mdd": -1.43,
+      "mdd": -1.57,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 593.07,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:CCL:TREND_RALLY:2026-12-01",
@@ -39111,22 +39241,23 @@
       "symbol": "CCL",
       "status": "ACTIVE",
       "rets": [
-        -2.28
+        -2.28,
+        -1.61
       ],
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-01T21:41:00.629765+00:00",
       "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
       "stop": 27.49,
-      "last_close": 29.2,
+      "last_close": 29.4,
       "hwm": -0.23,
       "hwm_day": 1,
-      "mdd": -3.13,
+      "mdd": -3.8,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 27.49,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:006340:CLOSING_BET:2026-12-02",
@@ -39395,22 +39526,24 @@
       "entry": 107.79,
       "stop_line": 106.69,
       "symbol": "CAKE",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -0.83
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "거래대금 $323M 장대양봉 · 고점 후 9거래일 조정 · 거래량 58% 감소 · 20일선 지지",
       "stop": 104.02,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 106.89,
+      "hwm": -0.56,
+      "hwm_day": 1,
+      "mdd": -4.83,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 104.02,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:MIDD:SWING_PULLBACK:2026-12-02",
@@ -39428,22 +39561,24 @@
       "entry": 135.82,
       "stop_line": 134.92,
       "symbol": "MIDD",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -1.29
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "1차 상승 +31% · 고점 후 15거래일 조정 · 거래량 14% 감소 · 20일선 지지",
       "stop": 131.55,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 134.07,
+      "hwm": -0.21,
+      "hwm_day": 1,
+      "mdd": -1.74,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 131.55,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ALGT:SWING_PULLBACK:2026-12-02",
@@ -39461,22 +39596,24 @@
       "entry": 96.52,
       "stop_line": 95.15,
       "symbol": "ALGT",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        -0.1
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "1차 상승 +47% · 고점 후 6거래일 조정 · 거래량 1% 감소 · 10일선 도지 지지",
       "stop": 92.77,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 96.42,
+      "hwm": 1.03,
+      "hwm_day": 1,
+      "mdd": -2.15,
       "tp_pct": 8.0,
       "tp_day": null,
       "stop_now": 92.77,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SN:TREND_RALLY:2026-12-02",
@@ -39494,22 +39631,24 @@
       "entry": 256.05,
       "stop_line": 198.83,
       "symbol": "SN",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        0.76
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
       "stop": 235.57,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 257.99,
+      "hwm": 1.13,
+      "hwm_day": 1,
+      "mdd": -2.04,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 235.57,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:APD:TREND_RALLY:2026-12-02",
@@ -39527,22 +39666,24 @@
       "entry": 320.99,
       "stop_line": 298.56,
       "symbol": "APD",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        0.82
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 295.31,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 323.63,
+      "hwm": 1.34,
+      "hwm_day": 1,
+      "mdd": -0.64,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 295.31,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:SIG:TREND_RALLY:2026-12-02",
@@ -39560,22 +39701,24 @@
       "entry": 105.8,
       "stop_line": 108.81,
       "symbol": "SIG",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "SL_HIT",
+      "rets": [
+        -4.04
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
       "stop": 106.09,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 101.53,
+      "hwm": -0.25,
+      "hwm_day": 1,
+      "mdd": -5.18,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 106.09,
-      "final_ret": null,
-      "closed_on": "",
-      "checked_for": "2026-12-02"
+      "final_ret": -4.04,
+      "closed_on": "2026-12-03",
+      "checked_for": "2026-12-03"
     },
     {
       "id": "us:ICLR:TREND_RALLY:2026-12-02",
@@ -39593,22 +39736,24 @@
       "entry": 211.5,
       "stop_line": 183.31,
       "symbol": "ICLR",
-      "status": "PENDING",
-      "rets": [],
-      "last_date": "",
+      "status": "ACTIVE",
+      "rets": [
+        0.12
+      ],
+      "last_date": "2026-12-03",
       "snapshot_at": "2026-12-02T21:57:25.601436+00:00",
       "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
       "stop": 194.58,
-      "last_close": null,
-      "hwm": null,
-      "hwm_day": null,
-      "mdd": null,
+      "last_close": 211.76,
+      "hwm": 3.07,
+      "hwm_day": 1,
+      "mdd": -0.95,
       "tp_pct": 12.0,
       "tp_day": null,
       "stop_now": 194.58,
       "final_ret": null,
       "closed_on": "",
-      "checked_for": "2026-12-02"
+      "checked_for": "2026-12-03"
     },
     {
       "id": "kr:456010:CLOSING_BET:2026-12-03",
@@ -40073,6 +40218,402 @@
       "final_ret": null,
       "closed_on": "",
       "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:FFIV:CLOSING_BET:2026-12-03",
+      "market": "us",
+      "code": "FFIV",
+      "name": "F5 Inc",
+      "board": "NASDAQ",
+      "tags": [
+        "네트워크 장비"
+      ],
+      "section": "CLOSING_BET",
+      "section_name": "종가베팅 유력주",
+      "type": "C",
+      "found_on": "2026-12-03",
+      "entry": 391.9,
+      "stop_line": 352.29,
+      "symbol": "FFIV",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "240일선 장대양봉 종가 돌파 · 거래대금 $167M · 거래량 전일 565%",
+      "stop": 360.55,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 5.0,
+      "tp_day": null,
+      "stop_now": 360.55,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:ABBV:SWING_PULLBACK:2026-12-03",
+      "market": "us",
+      "code": "ABBV",
+      "name": "AbbVie Inc",
+      "board": "NYSE",
+      "tags": [
+        "제약"
+      ],
+      "section": "SWING_PULLBACK",
+      "section_name": "눌림목 스윙 대기주",
+      "type": "20일선",
+      "found_on": "2026-12-03",
+      "entry": 285.6,
+      "stop_line": 283.39,
+      "symbol": "ABBV",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "거래대금 $1.8B 장대양봉 · 고점 후 6거래일 조정 · 거래량 15% 감소 · 20일선 지지",
+      "stop": 276.31,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 8.0,
+      "tp_day": null,
+      "stop_now": 276.31,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:FCN:SWING_PULLBACK:2026-12-03",
+      "market": "us",
+      "code": "FCN",
+      "name": "FTI Consulting Inc",
+      "board": "NYSE",
+      "tags": [
+        "전문 서비스"
+      ],
+      "section": "SWING_PULLBACK",
+      "section_name": "눌림목 스윙 대기주",
+      "type": "20일선",
+      "found_on": "2026-12-03",
+      "entry": 210.15,
+      "stop_line": 204.18,
+      "symbol": "FCN",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "1차 상승 +54% · 고점 후 5거래일 조정 · 거래량 20일 평균 이하 · 20일선 지지",
+      "stop": 199.08,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 8.0,
+      "tp_day": null,
+      "stop_now": 199.08,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:MGNI:SWING_PULLBACK:2026-12-03",
+      "market": "us",
+      "code": "MGNI",
+      "name": "Magnite Inc",
+      "board": "NASDAQ",
+      "tags": [
+        "데이터·IT플랫폼"
+      ],
+      "section": "SWING_PULLBACK",
+      "section_name": "눌림목 스윙 대기주",
+      "type": "20일선",
+      "found_on": "2026-12-03",
+      "entry": 28.14,
+      "stop_line": 27.74,
+      "symbol": "MGNI",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "1차 상승 +37% · 고점 후 14거래일 조정 · 거래량 6% 감소 · 20일선 지지",
+      "stop": 27.05,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 8.0,
+      "tp_day": null,
+      "stop_now": 27.05,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:AMGN:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "AMGN",
+      "name": "Amgen Inc",
+      "board": "NASDAQ",
+      "tags": [
+        "바이오"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "A",
+      "found_on": "2026-12-03",
+      "entry": 477.52,
+      "stop_line": 434.03,
+      "symbol": "AMGN",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+      "stop": 439.32,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 439.32,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:DIS:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "DIS",
+      "name": "Walt Disney Company",
+      "board": "NYSE",
+      "tags": [
+        "레저·엔터"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "A",
+      "found_on": "2026-12-03",
+      "entry": 129.95,
+      "stop_line": 112.64,
+      "symbol": "DIS",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+      "stop": 119.55,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 119.55,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:ARGX:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "ARGX",
+      "name": "argenx SE",
+      "board": "NASDAQ",
+      "tags": [
+        "바이오"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "A",
+      "found_on": "2026-12-03",
+      "entry": 1195.23,
+      "stop_line": 934.83,
+      "symbol": "ARGX",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+      "stop": 1099.61,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 1099.61,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:IBM:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "IBM",
+      "name": "International Business Machines Corporation",
+      "board": "NYSE",
+      "tags": [
+        "컴퓨터·하드웨어"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "B",
+      "found_on": "2026-12-03",
+      "entry": 274.67,
+      "stop_line": 238.73,
+      "symbol": "IBM",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+      "stop": 252.7,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 252.7,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:ACN:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "ACN",
+      "name": "Accenture plc",
+      "board": "NYSE",
+      "tags": [
+        "비즈니스 서비스"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "B",
+      "found_on": "2026-12-03",
+      "entry": 249.7,
+      "stop_line": 222.26,
+      "symbol": "ACN",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+      "stop": 229.72,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 229.72,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:WMB:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "WMB",
+      "name": "Williams Companies Inc",
+      "board": "NYSE",
+      "tags": [
+        "가스 유통"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "B",
+      "found_on": "2026-12-03",
+      "entry": 73.83,
+      "stop_line": 70.22,
+      "symbol": "WMB",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+      "stop": 68.46,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 68.46,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:TOST:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "TOST",
+      "name": "Toast Inc",
+      "board": "NYSE",
+      "tags": [
+        "IT서비스"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "B",
+      "found_on": "2026-12-03",
+      "entry": 35.63,
+      "stop_line": 32.24,
+      "symbol": "TOST",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
+      "stop": 32.78,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 32.78,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
+    },
+    {
+      "id": "us:S:TREND_RALLY:2026-12-03",
+      "market": "us",
+      "code": "S",
+      "name": "SentinelOne Inc",
+      "board": "NYSE",
+      "tags": [
+        "소프트웨어"
+      ],
+      "section": "TREND_RALLY",
+      "section_name": "대시세 추세 랠리주",
+      "type": "B",
+      "found_on": "2026-12-03",
+      "entry": 26.58,
+      "stop_line": 23.7,
+      "symbol": "S",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-04T01:24:27.587398+00:00",
+      "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+      "stop": 24.45,
+      "last_close": null,
+      "hwm": null,
+      "hwm_day": null,
+      "mdd": null,
+      "tp_pct": 12.0,
+      "tp_day": null,
+      "stop_now": 24.45,
+      "final_ret": null,
+      "closed_on": "",
+      "checked_for": "2026-12-03"
     }
   ],
   "updated_for": {
@@ -40080,20 +40621,20 @@
     "us": "2026-09-25"
   },
   "summary": {
-    "total": 966,
-    "pending": 21,
-    "active": 137,
-    "half_tp": 324,
-    "closed": 732,
-    "win_rate": 45.3,
-    "in_the_money": 77.0,
-    "hit_5": 52.6,
+    "total": 978,
+    "pending": 26,
+    "active": 136,
+    "half_tp": 327,
+    "closed": 738,
+    "win_rate": 45.5,
+    "in_the_money": 72.0,
+    "hit_5": 52.3,
     "hit_10": 29.0,
-    "avg_hwm": 8.37,
-    "avg_mdd": -6.92,
-    "closed_avg_final": -3.26
+    "avg_hwm": 8.44,
+    "avg_mdd": -6.94,
+    "closed_avg_final": -3.25
   },
-  "updated_at": "2026-12-03T08:44:22.218507+00:00",
+  "updated_at": "2026-12-04T01:24:27.587398+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
