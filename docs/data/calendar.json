@@ -127,16 +127,6 @@
     {
       "start": "2026-12-02",
       "end": "2026-12-02",
-      "title": "ADP 고용",
-      "category": "macro",
-      "detail": "21:15",
-      "consensus": "80K",
-      "actual": "76K",
-      "previous": "67K"
-    },
-    {
-      "start": "2026-12-02",
-      "end": "2026-12-02",
       "title": "한국 CPI",
       "category": "macro",
       "detail": "07:00",
@@ -175,48 +165,12 @@
       "previous": "191K"
     },
     {
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "title": "미국 고용지표",
-      "category": "macro",
-      "detail": "21:30",
-      "consensus": "92K",
-      "previous": "144K",
-      "actual": "-6K"
-    },
-    {
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "title": "미국 실업률",
-      "category": "macro",
-      "detail": "21:30",
-      "previous": "7.9%",
-      "actual": "7.5%"
-    },
-    {
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "title": "미시간 소비심리",
-      "category": "macro",
-      "detail": "23:00",
-      "consensus": "53.4",
-      "previous": "51.5"
-    },
-    {
       "start": "2026-12-08",
       "end": "2026-12-08",
       "title": "한국 경상수지",
       "category": "macro",
       "detail": "07:00",
       "previous": "61.46B"
-    },
-    {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "title": "미국 기존주택판매",
-      "category": "macro",
-      "detail": "23:00",
-      "previous": "3.75M"
     },
     {
       "start": "2026-12-09",
@@ -256,6 +210,7 @@
       "title": "미국 CPI",
       "category": "macro",
       "detail": "21:30",
+      "consensus": "0.0%",
       "previous": "0.4%"
     },
     {
@@ -264,6 +219,7 @@
       "title": "미국 근원 CPI",
       "category": "macro",
       "detail": "21:30",
+      "consensus": "0.2%",
       "previous": "0.3%"
     },
     {
@@ -271,36 +227,8 @@
       "end": "2026-12-10",
       "title": "미국 실업수당",
       "category": "macro",
-      "detail": "21:30"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "FOMC 금리결정",
-      "category": "major",
-      "detail": "03:00",
-      "previous": "4.00%"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "FOMC 기자회견",
-      "category": "major",
-      "detail": "03:30"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "FOMC 성명",
-      "category": "major",
-      "detail": "03:00"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "FOMC 점도표",
-      "category": "major",
-      "detail": "03:00"
+      "detail": "21:30",
+      "previous": "181K"
     },
     {
       "start": "2026-12-11",
@@ -308,7 +236,7 @@
       "title": "코스트코 실적",
       "category": "earnings",
       "detail": "COST 장마감 후",
-      "eps_forecast": "$4.89"
+      "eps_forecast": "$4.88"
     },
     {
       "start": "2026-12-11",
@@ -340,30 +268,6 @@
       "category": "macro",
       "detail": "21:30",
       "previous": "5.0%"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "한국 무역수지",
-      "category": "macro",
-      "detail": "08:00",
-      "previous": "48.61B"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "한국 수입",
-      "category": "macro",
-      "detail": "08:00",
-      "previous": "42.4%"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "한국 수출",
-      "category": "macro",
-      "detail": "08:00",
-      "previous": "100.2%"
     },
     {
       "start": "2026-12-16",
@@ -627,7 +531,7 @@
       "title": "골드만삭스 실적",
       "category": "earnings",
       "detail": "GS",
-      "eps_forecast": "$15.55"
+      "eps_forecast": "$15.53"
     },
     {
       "start": "2027-01-21",
@@ -635,7 +539,7 @@
       "title": "모건스탠리 실적",
       "category": "earnings",
       "detail": "MS",
-      "eps_forecast": "$2.93"
+      "eps_forecast": "$2.92"
     },
     {
       "start": "2027-01-26",
@@ -736,23 +640,26 @@
     {
       "start": "2027-01-28",
       "end": "2027-01-28",
-      "title": "FOMC 금리결정",
-      "category": "major",
-      "detail": "02:00"
+      "title": "GE 실적",
+      "category": "earnings",
+      "detail": "GE",
+      "eps_forecast": "$2.03"
     },
     {
       "start": "2027-01-28",
       "end": "2027-01-28",
-      "title": "FOMC 기자회견",
-      "category": "major",
-      "detail": "03:30"
+      "title": "P&G 실적",
+      "category": "earnings",
+      "detail": "PG",
+      "eps_forecast": "$1.81"
     },
     {
       "start": "2027-01-28",
       "end": "2027-01-28",
-      "title": "FOMC 성명",
-      "category": "major",
-      "detail": "03:00"
+      "title": "인텔 실적",
+      "category": "earnings",
+      "detail": "INTC",
+      "eps_forecast": "$0.15"
     },
     {
       "start": "2027-02-06",
@@ -846,8 +753,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-04",
+  "built_on": "2026-12-05",
   "builder_version": 10,
-  "updated_at": "2026-12-04T01:24:27.587398+00:00",
-  "values_updated_at": "2026-12-04T14:21:00.625548+00:00"
+  "updated_at": "2026-12-04T15:01:00.698413+00:00"
 }
