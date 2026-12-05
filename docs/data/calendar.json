@@ -127,6 +127,16 @@
     {
       "start": "2026-12-02",
       "end": "2026-12-02",
+      "title": "ADP 고용",
+      "category": "macro",
+      "detail": "21:15",
+      "consensus": "80K",
+      "actual": "76K",
+      "previous": "67K"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
       "title": "한국 CPI",
       "category": "macro",
       "detail": "07:00",
@@ -165,6 +175,35 @@
       "previous": "191K"
     },
     {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "title": "미국 고용지표",
+      "category": "macro",
+      "detail": "21:30",
+      "consensus": "92K",
+      "actual": "-6K",
+      "previous": "144K"
+    },
+    {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "title": "미국 실업률",
+      "category": "macro",
+      "detail": "21:30",
+      "actual": "7.5%",
+      "previous": "7.9%"
+    },
+    {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "title": "미시간 소비심리",
+      "category": "macro",
+      "detail": "23:00",
+      "consensus": "53.4",
+      "actual": "55.7",
+      "previous": "51.5"
+    },
+    {
       "start": "2026-12-08",
       "end": "2026-12-08",
       "title": "한국 경상수지",
@@ -175,11 +214,19 @@
     {
       "start": "2026-12-09",
       "end": "2026-12-09",
+      "title": "미국 기존주택판매",
+      "category": "macro",
+      "detail": "23:00",
+      "previous": "-5.5%"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
       "title": "한국 GDP",
       "category": "macro",
       "detail": "07:00",
-      "consensus": "3.4%",
-      "previous": "3.4%"
+      "consensus": "1.0%",
+      "previous": "1.0%"
     },
     {
       "start": "2026-12-10",
@@ -231,6 +278,36 @@
       "previous": "181K"
     },
     {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "FOMC 금리결정",
+      "category": "major",
+      "detail": "03:00",
+      "consensus": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "FOMC 기자회견",
+      "category": "major",
+      "detail": "03:30"
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "FOMC 성명",
+      "category": "major",
+      "detail": "03:00"
+    },
+    {
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "title": "FOMC 점도표",
+      "category": "major",
+      "detail": "03:00"
+    },
+    {
       "start": "2026-12-11",
       "end": "2026-12-11",
       "title": "코스트코 실적",
@@ -268,6 +345,30 @@
       "category": "macro",
       "detail": "21:30",
       "previous": "5.0%"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "한국 무역수지",
+      "category": "macro",
+      "detail": "08:00",
+      "previous": "48.61B"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "한국 수입",
+      "category": "macro",
+      "detail": "08:00",
+      "previous": "42.4%"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "한국 수출",
+      "category": "macro",
+      "detail": "08:00",
+      "previous": "100.2%"
     },
     {
       "start": "2026-12-16",
@@ -362,7 +463,7 @@
       "title": "미시간 소비심리",
       "category": "macro",
       "detail": "23:00",
-      "previous": "51.5"
+      "previous": "55.7"
     },
     {
       "start": "2026-12-18",
@@ -662,6 +763,27 @@
       "eps_forecast": "$0.15"
     },
     {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "title": "FOMC 금리결정",
+      "category": "major",
+      "detail": "02:00"
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "title": "FOMC 기자회견",
+      "category": "major",
+      "detail": "03:30"
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "title": "FOMC 성명",
+      "category": "major",
+      "detail": "03:00"
+    },
+    {
       "start": "2027-02-06",
       "end": "2027-02-09",
       "title": "설 연휴 (한국 휴장)",
@@ -753,7 +875,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "builder_version": 10,
-  "updated_at": "2026-12-04T15:01:00.698413+00:00"
+  "updated_at": "2026-12-05T15:01:00.696352+00:00"
 }
