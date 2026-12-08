@@ -2,62 +2,62 @@
   "market": "us",
   "probe": {
     "nasdaq_screener": "OK / 5건",
-    "yahoo_daily": "OK / 20건"
+    "yahoo_daily": "OK / 21건"
   },
-  "chart_count": 14,
-  "as_of_trading_day": "2026-12-07",
-  "universe_count": 5853,
-  "base_passed": 1271,
-  "dropped": 648,
+  "chart_count": 18,
+  "as_of_trading_day": "2026-12-08",
+  "universe_count": 5852,
+  "base_passed": 1285,
+  "dropped": 669,
   "fetch_failures": 0,
   "theme_leaders": [
     {
-      "name": "원료의약",
-      "change_percent": 2.96,
-      "total": 5,
-      "rise": 5
-    },
-    {
-      "name": "육류·수산",
-      "change_percent": 2.63,
-      "total": 5,
-      "rise": 5
-    },
-    {
-      "name": "병원운영",
+      "name": "케이블·유료방송",
       "change_percent": 2.39,
-      "total": 11,
-      "rise": 10
+      "total": 5,
+      "rise": 4
     },
     {
-      "name": "의료기기",
-      "change_percent": 2.18,
-      "total": 27,
-      "rise": 24
-    },
-    {
-      "name": "의료서비스",
-      "change_percent": 1.99,
-      "total": 9,
-      "rise": 7
-    },
-    {
-      "name": "전문 서비스",
-      "change_percent": 1.87,
+      "name": "방송",
+      "change_percent": 1.36,
       "total": 8,
       "rise": 7
     },
     {
-      "name": "게임·완구",
-      "change_percent": 1.83,
-      "total": 6,
+      "name": "레저·엔터",
+      "change_percent": 1.18,
+      "total": 16,
+      "rise": 11
+    },
+    {
+      "name": "해운",
+      "change_percent": 0.93,
+      "total": 23,
+      "rise": 14
+    },
+    {
+      "name": "의료기기",
+      "change_percent": 0.33,
+      "total": 27,
+      "rise": 14
+    },
+    {
+      "name": "음료·주류",
+      "change_percent": 0.27,
+      "total": 18,
+      "rise": 11
+    },
+    {
+      "name": "자동차 딜러",
+      "change_percent": 0.23,
+      "total": 12,
       "rise": 6
     },
     {
-      "name": "바이오 연구서비스",
-      "change_percent": 1.75,
-      "total": 5,
-      "rise": 5
+      "name": "금·귀금속",
+      "change_percent": 0.21,
+      "total": 32,
+      "rise": 17
     }
   ],
   "note": "미국은 외국인·기관 순매수를 공개하지 않아 수급 조건(외인·기관 순매수 하한, 킬스위치 '메이저 수급 이탈', 종가베팅 유형 A, 대시세 유형 C)은 빼고 판정합니다.",
@@ -70,7 +70,32 @@
         "유형 B — 전일 +10% 급등 후 거래량 반토막 + 도지 캔들 + 10·20일선 종가 사수",
         "유형 C — 바닥권 거래대금 폭증(300%↑) + 240일·480일선 장대양봉 종가 돌파"
       ],
-      "items": []
+      "items": [
+        {
+          "code": "OC",
+          "name": "Owens Corning Inc",
+          "market": "NYSE",
+          "tags": [
+            "산업기계"
+          ],
+          "trading_value_usd": 92909631,
+          "market_cap_usd": 9245986351,
+          "close": 131.22,
+          "change_percent": 9.52,
+          "volume": 3754423,
+          "url": "https://finance.yahoo.com/quote/OC",
+          "section": "CLOSING_BET",
+          "section_name": "종가베팅 유력주",
+          "type": "C",
+          "reason": "240일선 장대양봉 종가 돌파 · 거래대금 $93M · 거래량 전일 484%",
+          "exits": [
+            "애프터마켓(한국시간 오전 9시까지, 겨울엔 10시까지) 종가 부근 매수",
+            "다음 정규장 개장 갭상승 시 분할 매도, 개장 30분 이내 고점 형성 시 전량 매도",
+            "돌파선·지지선 이탈 시 손절"
+          ],
+          "stop": 124.85
+        }
+      ]
     },
     {
       "id": "SWING_PULLBACK",
@@ -85,46 +110,22 @@
           "tags": [
             "제약"
           ],
-          "trading_value_usd": 1821465093,
-          "market_cap_usd": 511389073489,
-          "close": 289.37,
-          "change_percent": -0.06,
-          "volume": 4739614,
+          "trading_value_usd": 1391634003,
+          "market_cap_usd": 511698406342,
+          "close": 290.91,
+          "change_percent": 0.53,
+          "volume": 5093876,
           "url": "https://finance.yahoo.com/quote/ABBV",
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
           "type": "20일선",
-          "reason": "거래대금 $1.8B 장대양봉 · 고점 후 8거래일 조정 · 거래량 16% 감소 · 20일선 지지",
+          "reason": "거래대금 $1.8B 장대양봉 · 고점 후 9거래일 조정 · 거래량 9% 감소 · 20일선 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 288.57
-        },
-        {
-          "code": "BBIO",
-          "name": "BridgeBio Pharma Inc",
-          "market": "NASDAQ",
-          "tags": [
-            "제약"
-          ],
-          "trading_value_usd": 161485804,
-          "market_cap_usd": 17676222959,
-          "close": 89.8,
-          "change_percent": -1.05,
-          "volume": 1494378,
-          "url": "https://finance.yahoo.com/quote/BBIO",
-          "section": "SWING_PULLBACK",
-          "section_name": "눌림목 스윙 대기주",
-          "type": "10일선",
-          "reason": "1차 상승 +37% · 고점 후 6거래일 조정 · 거래량 20일 평균 이하 · 10일선 도지 지지",
-          "exits": [
-            "1회 매수 금지 — 3회 분할 매수",
-            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
-            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
-          ],
-          "stop": 88.0
+          "stop": 290.71
         },
         {
           "code": "BILL",
@@ -133,22 +134,94 @@
           "tags": [
             "소프트웨어"
           ],
-          "trading_value_usd": 146355853,
-          "market_cap_usd": 5323030943,
-          "close": 61.59,
-          "change_percent": -0.65,
-          "volume": 5930833,
+          "trading_value_usd": 365340114,
+          "market_cap_usd": 5290395387,
+          "close": 61.99,
+          "change_percent": 0.65,
+          "volume": 1687952,
           "url": "https://finance.yahoo.com/quote/BILL",
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
           "type": "20일선",
-          "reason": "1차 상승 +45% · 고점 후 12거래일 조정 · 거래량 20일 평균 이하 · 20일선 지지",
+          "reason": "1차 상승 +45% · 고점 후 13거래일 조정 · 거래량 12% 감소 · 20일선 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 60.13
+          "stop": 60.54
+        },
+        {
+          "code": "ANF",
+          "name": "Abercrombie & Fitch Company",
+          "market": "NYSE",
+          "tags": [
+            "의류 소매"
+          ],
+          "trading_value_usd": 176192336,
+          "market_cap_usd": 7516260607,
+          "close": 179.5,
+          "change_percent": -0.39,
+          "volume": 794113,
+          "url": "https://finance.yahoo.com/quote/ANF",
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "10일선",
+          "reason": "1차 상승 +39% · 고점 후 5거래일 조정 · 거래량 43% 감소 · 10일선 도지 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 174.65
+        },
+        {
+          "code": "SEZL",
+          "name": "Sezzle Inc",
+          "market": "NASDAQ",
+          "tags": [
+            "소비자금융·결제"
+          ],
+          "trading_value_usd": 74214022,
+          "market_cap_usd": 5384398611,
+          "close": 149.31,
+          "change_percent": -6.25,
+          "volume": 760963,
+          "url": "https://finance.yahoo.com/quote/SEZL",
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +32% · 고점 후 15거래일 조정 · 거래량 31% 감소 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 142.08
+        },
+        {
+          "code": "TNL",
+          "name": "Travel Leisure Co",
+          "market": "NYSE",
+          "tags": [
+            "호텔·리조트"
+          ],
+          "trading_value_usd": 68309854,
+          "market_cap_usd": 4934256155,
+          "close": 82.92,
+          "change_percent": 1.26,
+          "volume": 585290,
+          "url": "https://finance.yahoo.com/quote/TNL",
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +33% · 고점 후 5거래일 조정 · 거래량 27% 감소 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 81.06
         },
         {
           "code": "HTHT",
@@ -157,22 +230,46 @@
           "tags": [
             "호텔·리조트"
           ],
-          "trading_value_usd": 72055598,
-          "market_cap_usd": 16215730976,
-          "close": 53.34,
-          "change_percent": 1.12,
-          "volume": 1165331,
+          "trading_value_usd": 62191749,
+          "market_cap_usd": 16406395744,
+          "close": 53.59,
+          "change_percent": 0.47,
+          "volume": 1334232,
           "url": "https://finance.yahoo.com/quote/HTHT",
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
           "type": "20일선",
-          "reason": "거래대금 $205M 장대양봉 · 고점 후 14거래일 조정 · 거래량 63% 감소 · 20일선 지지",
+          "reason": "거래대금 $205M 장대양봉 · 고점 후 15거래일 조정 · 거래량 66% 감소 · 20일선 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 51.93
+          "stop": 52.1
+        },
+        {
+          "code": "SKY",
+          "name": "Champion Homes Inc",
+          "market": "NYSE",
+          "tags": [
+            "주택건설"
+          ],
+          "trading_value_usd": 54078230,
+          "market_cap_usd": 5205250201,
+          "close": 95.05,
+          "change_percent": -1.79,
+          "volume": 454361,
+          "url": "https://finance.yahoo.com/quote/SKY",
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +32% · 고점 후 7거래일 조정 · 거래량 20일 평균 이하 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 94.77
         }
       ]
     },
@@ -186,42 +283,42 @@
       ],
       "items": [
         {
-          "code": "V",
-          "name": "Visa Inc",
-          "market": "NYSE",
+          "code": "APP",
+          "name": "Applovin Corporation",
+          "market": "NASDAQ",
           "tags": [
-            "비즈니스 서비스"
+            "데이터·IT플랫폼"
           ],
-          "trading_value_usd": 2112017935,
-          "market_cap_usd": 776863866541,
-          "close": 433.56,
-          "change_percent": 0.6,
-          "volume": 3993340,
-          "url": "https://finance.yahoo.com/quote/V",
+          "trading_value_usd": 2719963453,
+          "market_cap_usd": 128943922424,
+          "close": 433.38,
+          "change_percent": 11.4,
+          "volume": 10561172,
+          "url": "https://finance.yahoo.com/quote/APP",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
-          "type": "A",
-          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+          "type": "B",
+          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
           "exits": [
             "일봉 5·10일선 추종",
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 399.9
+          "stop": 325.53
         },
         {
-          "code": "PG",
-          "name": "Procter & Gamble Company",
+          "code": "LNG",
+          "name": "Cheniere Energy Inc",
           "market": "NYSE",
           "tags": [
-            "생활용품·화장품"
+            "파이프라인"
           ],
-          "trading_value_usd": 1564941923,
-          "market_cap_usd": 407744410517,
-          "close": 176.77,
-          "change_percent": 0.51,
-          "volume": 5944397,
-          "url": "https://finance.yahoo.com/quote/PG",
+          "trading_value_usd": 1878352188,
+          "market_cap_usd": 65443270359,
+          "close": 325.79,
+          "change_percent": 1.63,
+          "volume": 2296632,
+          "url": "https://finance.yahoo.com/quote/LNG",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
           "type": "A",
@@ -231,7 +328,7 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 159.63
+          "stop": 291.55
         },
         {
           "code": "MA",
@@ -240,11 +337,11 @@
           "tags": [
             "비즈니스 서비스"
           ],
-          "trading_value_usd": 1561644369,
-          "market_cap_usd": 581989202958,
-          "close": 674.55,
-          "change_percent": 0.97,
-          "volume": 2599734,
+          "trading_value_usd": 1764359634,
+          "market_cap_usd": 587695406504,
+          "close": 677.43,
+          "change_percent": 0.43,
+          "volume": 1893791,
           "url": "https://finance.yahoo.com/quote/MA",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
@@ -255,21 +352,21 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 616.17
+          "stop": 617.89
         },
         {
-          "code": "S",
-          "name": "SentinelOne Inc",
+          "code": "V",
+          "name": "Visa Inc",
           "market": "NYSE",
           "tags": [
-            "소프트웨어"
+            "비즈니스 서비스"
           ],
-          "trading_value_usd": 1338654758,
-          "market_cap_usd": 11063170119,
-          "close": 32.22,
-          "change_percent": 1.03,
-          "volume": 32446868,
-          "url": "https://finance.yahoo.com/quote/S",
+          "trading_value_usd": 1744901160,
+          "market_cap_usd": 781632889152,
+          "close": 437.47,
+          "change_percent": 0.9,
+          "volume": 4520795,
+          "url": "https://finance.yahoo.com/quote/V",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
           "type": "A",
@@ -279,7 +376,31 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 24.11
+          "stop": 400.93
+        },
+        {
+          "code": "IBM",
+          "name": "International Business Machines Corporation",
+          "market": "NYSE",
+          "tags": [
+            "컴퓨터·하드웨어"
+          ],
+          "trading_value_usd": 1572194249,
+          "market_cap_usd": 253330180572,
+          "close": 286.19,
+          "change_percent": 6.76,
+          "volume": 9293280,
+          "url": "https://finance.yahoo.com/quote/IBM",
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "B",
+          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 240.37
         },
         {
           "code": "DIS",
@@ -288,11 +409,11 @@
           "tags": [
             "레저·엔터"
           ],
-          "trading_value_usd": 1274389860,
-          "market_cap_usd": 222078017433,
-          "close": 132.94,
-          "change_percent": 2.24,
-          "volume": 9829994,
+          "trading_value_usd": 1395148072,
+          "market_cap_usd": 227048383767,
+          "close": 133.07,
+          "change_percent": 0.1,
+          "volume": 12160797,
           "url": "https://finance.yahoo.com/quote/DIS",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
@@ -303,55 +424,31 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 113.48
+          "stop": 113.89
         },
         {
-          "code": "VZ",
-          "name": "Verizon Communications Inc",
-          "market": "NYSE",
-          "tags": [
-            "통신장비"
-          ],
-          "trading_value_usd": 1095962557,
-          "market_cap_usd": 200764343396,
-          "close": 48.72,
-          "change_percent": 0.56,
-          "volume": 24878613,
-          "url": "https://finance.yahoo.com/quote/VZ",
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "B",
-          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 46.11
-        },
-        {
-          "code": "DOCU",
-          "name": "DocuSign Inc",
+          "code": "AMGN",
+          "name": "Amgen Inc",
           "market": "NASDAQ",
           "tags": [
-            "소프트웨어"
+            "바이오"
           ],
-          "trading_value_usd": 893625090,
-          "market_cap_usd": 16353970385,
-          "close": 87.96,
-          "change_percent": -0.36,
-          "volume": 4287470,
-          "url": "https://finance.yahoo.com/quote/DOCU",
+          "trading_value_usd": 1252648072,
+          "market_cap_usd": 260319063677,
+          "close": 481.12,
+          "change_percent": -0.03,
+          "volume": 1857639,
+          "url": "https://finance.yahoo.com/quote/AMGN",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
-          "type": "B",
-          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+          "type": "A",
+          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
           "exits": [
             "일봉 5·10일선 추종",
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 76.01
+          "stop": 439.13
         },
         {
           "code": "FFIV",
@@ -360,11 +457,11 @@
           "tags": [
             "네트워크 장비"
           ],
-          "trading_value_usd": 865050076,
-          "market_cap_usd": 22554093332,
-          "close": 395.88,
-          "change_percent": -0.01,
-          "volume": 2042316,
+          "trading_value_usd": 809595032,
+          "market_cap_usd": 22542136753,
+          "close": 412.53,
+          "change_percent": 4.21,
+          "volume": 2115771,
           "url": "https://finance.yahoo.com/quote/FFIV",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
@@ -375,45 +472,21 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 394.97
+          "stop": 394.99
         },
         {
-          "code": "SHOP",
-          "name": "Shopify Inc",
-          "market": "NASDAQ",
+          "code": "CVNA",
+          "name": "Carvana Co",
+          "market": "NYSE",
           "tags": [
-            "소프트웨어"
+            "자동차 딜러"
           ],
-          "trading_value_usd": 812384336,
-          "market_cap_usd": 182274438802,
-          "close": 147.02,
-          "change_percent": 3.78,
-          "volume": 14492446,
-          "url": "https://finance.yahoo.com/quote/SHOP",
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "B",
-          "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 150.91
-        },
-        {
-          "code": "ULTA",
-          "name": "Ulta Beauty Inc",
-          "market": "NASDAQ",
-          "tags": [
-            "전문 소매"
-          ],
-          "trading_value_usd": 756251165,
-          "market_cap_usd": 28266763705,
-          "close": 654.76,
-          "change_percent": -2.84,
-          "volume": 714151,
-          "url": "https://finance.yahoo.com/quote/ULTA",
+          "trading_value_usd": 575341632,
+          "market_cap_usd": 82203984561,
+          "close": 77.5,
+          "change_percent": 4.05,
+          "volume": 11118082,
+          "url": "https://finance.yahoo.com/quote/CVNA",
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
           "type": "B",
@@ -423,13 +496,37 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 604.81
+          "stop": 66.43
+        },
+        {
+          "code": "AKAM",
+          "name": "Akamai Technologies Inc",
+          "market": "NASDAQ",
+          "tags": [
+            "비즈니스 서비스"
+          ],
+          "trading_value_usd": 563146691,
+          "market_cap_usd": 15468579019,
+          "close": 113.62,
+          "change_percent": 5.97,
+          "volume": 10423432,
+          "url": "https://finance.yahoo.com/quote/AKAM",
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "B",
+          "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 97.28
         }
       ]
     }
   ],
-  "built_slot": "2026-12-08/close",
+  "built_slot": "2026-12-09/close",
   "rules_version": 8,
-  "updated_at": "2026-12-07T21:41:00.686335+00:00",
+  "updated_at": "2026-12-08T21:41:00.638104+00:00",
   "intraday": false
 }
