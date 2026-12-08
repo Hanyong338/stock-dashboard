@@ -9,21 +9,41 @@
     {
       "start": "2026-11-30",
       "end": "2026-11-30",
-      "title": "한국 산업생산",
+      "title": "한국 무역수지",
       "category": "macro",
-      "detail": "07:00",
-      "consensus": "14.1%",
-      "actual": "16.1%",
-      "previous": "1.2%"
+      "detail": "08:00",
+      "consensus": "48.03B",
+      "actual": "48.61B",
+      "previous": "42.65B"
     },
     {
       "start": "2026-11-30",
       "end": "2026-11-30",
-      "title": "한국 소매판매",
+      "title": "한국 수입",
       "category": "macro",
-      "detail": "07:00",
-      "actual": "-4.2%",
-      "previous": "3.5%"
+      "detail": "08:00",
+      "consensus": "38.9%",
+      "actual": "42.4%",
+      "previous": "36.0%"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "title": "한국 수출",
+      "category": "macro",
+      "detail": "08:00",
+      "consensus": "96.8%",
+      "actual": "100.2%",
+      "previous": "93.9%"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "title": "한국 제조업 PMI",
+      "category": "macro",
+      "detail": "08:30",
+      "actual": "52.4",
+      "previous": "51.3"
     },
     {
       "start": "2026-12-01",
@@ -209,8 +229,8 @@
       "title": "한국 경상수지",
       "category": "macro",
       "detail": "07:00",
-      "previous": "61.46B",
-      "actual": "50.36B"
+      "actual": "50.36B",
+      "previous": "61.46B"
     },
     {
       "start": "2026-12-09",
@@ -336,26 +356,18 @@
     {
       "start": "2026-12-15",
       "end": "2026-12-15",
-      "title": "S&P글로벌 서비스업 PMI",
-      "category": "macro",
-      "detail": "22:45",
-      "previous": "53.8"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "S&P글로벌 제조업 PMI",
-      "category": "macro",
-      "detail": "22:45",
-      "previous": "53.8"
-    },
-    {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "title": "미국 소매판매",
+      "title": "미국 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "0.6%"
+      "previous": "0.3%"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "title": "미국 근원 PPI",
+      "category": "macro",
+      "detail": "21:30",
+      "previous": "0.3%"
     },
     {
       "start": "2026-12-15",
@@ -406,12 +418,27 @@
       "previous": "0.6%"
     },
     {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "title": "한국 실업률",
+      "category": "macro",
+      "detail": "07:00",
+      "previous": "2.5%"
+    },
+    {
       "start": "2026-12-17",
       "end": "2026-12-17",
       "title": "미국 건축허가",
       "category": "macro",
       "detail": "21:30",
       "previous": "1.297M"
+    },
+    {
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "title": "미국 실업수당",
+      "category": "macro",
+      "detail": "21:30"
     },
     {
       "start": "2026-12-17",
@@ -435,7 +462,7 @@
       "title": "나이키 실적",
       "category": "earnings",
       "detail": "NKE 장마감 후",
-      "eps_forecast": "$0.34"
+      "eps_forecast": "$0.36"
     },
     {
       "start": "2026-12-18",
@@ -475,6 +502,13 @@
       "category": "major",
       "detail": "11:00",
       "previous": "1.25%"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "title": "BOJ 정책성명",
+      "category": "major",
+      "detail": "11:00"
     },
     {
       "start": "2026-12-22",
@@ -574,7 +608,7 @@
       "title": "JP모건 실적",
       "category": "earnings",
       "detail": "JPM 장전",
-      "eps_forecast": "$5.94"
+      "eps_forecast": "$5.91"
     },
     {
       "start": "2027-01-14",
@@ -589,7 +623,7 @@
       "title": "뱅크오브아메리카 실적",
       "category": "earnings",
       "detail": "BAC 장전",
-      "eps_forecast": "$1.13"
+      "eps_forecast": "$1.12"
     },
     {
       "start": "2027-01-15",
@@ -635,7 +669,7 @@
       "title": "골드만삭스 실적",
       "category": "earnings",
       "detail": "GS",
-      "eps_forecast": "$15.53"
+      "eps_forecast": "$15.38"
     },
     {
       "start": "2027-01-21",
@@ -803,6 +837,14 @@
       "eps_forecast": "$4.29"
     },
     {
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "title": "팔란티어 실적",
+      "category": "earnings",
+      "detail": "PLTR",
+      "eps_forecast": "$0.41"
+    },
+    {
       "start": "2027-02-06",
       "end": "2027-02-09",
       "title": "설 연휴 (한국 휴장)",
@@ -894,8 +936,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-08",
+  "built_on": "2026-12-09",
   "builder_version": 10,
-  "updated_at": "2026-12-07T18:41:50.914684+00:00",
-  "values_updated_at": "2026-12-08T11:11:26.496694+00:00"
+  "updated_at": "2026-12-08T15:01:00.739685+00:00"
 }
