@@ -2,7 +2,7 @@
   "exhausted": {
     "gemini-3.5-flash": "2026-10-09T07:02:00+00:00",
     "gemini-3.6-flash": "2026-12-08T08:02:00+00:00",
-    "gemini-3.8-flash": "2026-12-05T08:02:00+00:00",
+    "gemini-3.8-flash": "2026-12-08T08:02:00+00:00",
     "gemini-3.7-flash": "2026-10-08T07:02:00+00:00"
   },
   "last_ok_model": "gemini-3.6-flash",
@@ -67,7 +67,8 @@
       },
       "gemini-3.8-flash": {
         "503": 6,
-        "ReadTimeout": 5
+        "ReadTimeout": 5,
+        "429": 1
       }
     }
   },
