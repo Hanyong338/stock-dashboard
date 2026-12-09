@@ -67,7 +67,8 @@
         "503": 1
       },
       "gemini-3.6-flash": {
-        "ReadTimeout": 1
+        "ReadTimeout": 2,
+        "200": 3
       }
     }
   },
