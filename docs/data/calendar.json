@@ -9,41 +9,21 @@
     {
       "start": "2026-11-30",
       "end": "2026-11-30",
-      "title": "한국 무역수지",
+      "title": "한국 산업생산",
       "category": "macro",
-      "detail": "08:00",
-      "consensus": "48.03B",
-      "actual": "48.61B",
-      "previous": "42.65B"
+      "detail": "07:00",
+      "consensus": "14.1%",
+      "actual": "16.1%",
+      "previous": "1.2%"
     },
     {
       "start": "2026-11-30",
       "end": "2026-11-30",
-      "title": "한국 수입",
+      "title": "한국 소매판매",
       "category": "macro",
-      "detail": "08:00",
-      "consensus": "38.9%",
-      "actual": "42.4%",
-      "previous": "36.0%"
-    },
-    {
-      "start": "2026-11-30",
-      "end": "2026-11-30",
-      "title": "한국 수출",
-      "category": "macro",
-      "detail": "08:00",
-      "consensus": "96.8%",
-      "actual": "100.2%",
-      "previous": "93.9%"
-    },
-    {
-      "start": "2026-11-30",
-      "end": "2026-11-30",
-      "title": "한국 제조업 PMI",
-      "category": "macro",
-      "detail": "08:30",
-      "actual": "52.4",
-      "previous": "51.3"
+      "detail": "07:00",
+      "actual": "-4.2%",
+      "previous": "3.5%"
     },
     {
       "start": "2026-12-01",
@@ -248,8 +228,8 @@
       "category": "macro",
       "detail": "07:00",
       "consensus": "1.0%",
-      "previous": "0.6%",
-      "actual": "1.1%"
+      "actual": "1.1%",
+      "previous": "0.6%"
     },
     {
       "start": "2026-12-10",
@@ -280,8 +260,8 @@
       "title": "미국 CPI",
       "category": "macro",
       "detail": "21:30",
-      "consensus": "-0.1%",
-      "previous": "0.4%"
+      "consensus": "3.7%",
+      "previous": "3.7%"
     },
     {
       "start": "2026-12-10",
@@ -298,7 +278,7 @@
       "title": "미국 실업수당",
       "category": "macro",
       "detail": "21:30",
-      "consensus": "193K",
+      "consensus": "192K",
       "previous": "181K"
     },
     {
@@ -360,7 +340,7 @@
       "title": "미국 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "0.3%"
+      "previous": "6.5%"
     },
     {
       "start": "2026-12-15",
@@ -376,7 +356,8 @@
       "title": "한국 무역수지",
       "category": "macro",
       "detail": "08:00",
-      "previous": "48.61B"
+      "consensus": "48.61B",
+      "previous": "42.65B"
     },
     {
       "start": "2026-12-15",
@@ -384,7 +365,8 @@
       "title": "한국 수입",
       "category": "macro",
       "detail": "08:00",
-      "previous": "42.4%"
+      "consensus": "42.4%",
+      "previous": "36.0%"
     },
     {
       "start": "2026-12-15",
@@ -392,7 +374,8 @@
       "title": "한국 수출",
       "category": "macro",
       "detail": "08:00",
-      "previous": "100.2%"
+      "consensus": "100.2%",
+      "previous": "93.9%"
     },
     {
       "start": "2026-12-16",
@@ -494,7 +477,8 @@
       "title": "미시간 소비심리",
       "category": "macro",
       "detail": "23:00",
-      "previous": "55.7"
+      "consensus": "55.7",
+      "previous": "51.5"
     },
     {
       "start": "2026-12-18",
@@ -590,6 +574,22 @@
       "detail": ""
     },
     {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "title": "한국 산업생산",
+      "category": "macro",
+      "detail": "07:00",
+      "previous": "16.1%"
+    },
+    {
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "title": "한국 소매판매",
+      "category": "macro",
+      "detail": "07:00",
+      "previous": "-4.2%"
+    },
+    {
       "start": "2026-12-31",
       "end": "2027-01-01",
       "title": "연말 휴장·신정연휴 (한국 휴장)",
@@ -678,7 +678,7 @@
       "title": "모건스탠리 실적",
       "category": "earnings",
       "detail": "MS",
-      "eps_forecast": "$2.92"
+      "eps_forecast": "$2.91"
     },
     {
       "start": "2027-01-26",
@@ -846,6 +846,30 @@
       "eps_forecast": "$0.41"
     },
     {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "title": "AMD 실적",
+      "category": "earnings",
+      "detail": "AMD",
+      "eps_forecast": "$2.59"
+    },
+    {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "title": "머크 실적",
+      "category": "earnings",
+      "detail": "MRK",
+      "eps_forecast": "$1.78"
+    },
+    {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "title": "슈퍼마이크로 실적",
+      "category": "earnings",
+      "detail": "SMCI",
+      "eps_forecast": "$1.66"
+    },
+    {
       "start": "2027-02-06",
       "end": "2027-02-09",
       "title": "설 연휴 (한국 휴장)",
@@ -937,8 +961,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-09",
+  "built_on": "2026-12-10",
   "builder_version": 10,
-  "updated_at": "2026-12-08T15:01:00.739685+00:00",
-  "values_updated_at": "2026-12-09T03:24:05.590334+00:00"
+  "updated_at": "2026-12-09T15:01:01.163732+00:00"
 }
