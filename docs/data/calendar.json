@@ -215,12 +215,32 @@
     {
       "start": "2026-12-09",
       "end": "2026-12-09",
+      "title": "브로드컴 실적",
+      "category": "earnings",
+      "detail": "AVGO",
+      "eps_forecast": "$3.45",
+      "eps": "$3.60",
+      "surprise": "4.35"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "title": "어도비 실적",
+      "category": "earnings",
+      "detail": "ADBE",
+      "eps_forecast": "$5.11",
+      "eps": "$5.14",
+      "surprise": "0.59"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
       "title": "미국 기존주택판매",
       "category": "macro",
       "detail": "23:00",
       "consensus": "3.65M",
-      "previous": "3.72M",
-      "actual": "3.49M"
+      "actual": "3.49M",
+      "previous": "3.72M"
     },
     {
       "start": "2026-12-09",
@@ -231,24 +251,6 @@
       "consensus": "1.0%",
       "actual": "1.1%",
       "previous": "0.6%"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "브로드컴 실적",
-      "category": "earnings",
-      "detail": "AVGO 장마감 후",
-      "eps_forecast": "$3.45",
-      "eps": "$1.61"
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "title": "어도비 실적",
-      "category": "earnings",
-      "detail": "ADBE 장마감 후",
-      "eps_forecast": "$5.11",
-      "eps": "$4.55"
     },
     {
       "start": "2026-12-10",
@@ -264,8 +266,8 @@
       "category": "macro",
       "detail": "21:30",
       "consensus": "-0.1%",
-      "previous": "0.4%",
-      "actual": "-0.1%"
+      "actual": "-0.1%",
+      "previous": "0.4%"
     },
     {
       "start": "2026-12-10",
@@ -274,8 +276,8 @@
       "category": "macro",
       "detail": "21:30",
       "consensus": "0.2%",
-      "previous": "0.3%",
-      "actual": "0.2%"
+      "actual": "0.2%",
+      "previous": "0.3%"
     },
     {
       "start": "2026-12-10",
@@ -284,8 +286,8 @@
       "category": "macro",
       "detail": "21:30",
       "consensus": "192K",
-      "previous": "181K",
-      "actual": "193K"
+      "actual": "193K",
+      "previous": "181K"
     },
     {
       "start": "2026-12-10",
@@ -294,8 +296,8 @@
       "category": "major",
       "detail": "03:00",
       "consensus": "4.25%",
-      "previous": "4.00%",
-      "actual": "4.25%"
+      "actual": "4.25%",
+      "previous": "4.00%"
     },
     {
       "start": "2026-12-10",
@@ -347,7 +349,7 @@
       "title": "미국 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "6.5%"
+      "previous": "0.3%"
     },
     {
       "start": "2026-12-15",
@@ -355,7 +357,7 @@
       "title": "미국 근원 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "0.3%"
+      "previous": "5.0%"
     },
     {
       "start": "2026-12-15",
@@ -364,7 +366,7 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "48.61B",
-      "previous": "42.65B"
+      "previous": "48.61B"
     },
     {
       "start": "2026-12-15",
@@ -373,7 +375,7 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "42.4%",
-      "previous": "36.0%"
+      "previous": "42.4%"
     },
     {
       "start": "2026-12-15",
@@ -382,7 +384,7 @@
       "category": "macro",
       "detail": "08:00",
       "consensus": "100.2%",
-      "previous": "93.9%"
+      "previous": "100.2%"
     },
     {
       "start": "2026-12-16",
@@ -604,6 +606,14 @@
       "detail": ""
     },
     {
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "title": "한국 CPI",
+      "category": "macro",
+      "detail": "07:00",
+      "previous": "2.7%"
+    },
+    {
       "start": "2027-01-01",
       "end": "2027-01-01",
       "title": "신정 (미국 휴장)",
@@ -717,7 +727,7 @@
       "title": "시게이트 실적",
       "category": "earnings",
       "detail": "STX",
-      "eps_forecast": "$8.97"
+      "eps_forecast": "$8.98"
     },
     {
       "start": "2027-01-26",
@@ -757,7 +767,7 @@
       "title": "메타 실적",
       "category": "earnings",
       "detail": "META",
-      "eps_forecast": "$8.14"
+      "eps_forecast": "$8.12"
     },
     {
       "start": "2027-01-27",
@@ -877,6 +887,46 @@
       "eps_forecast": "$1.66"
     },
     {
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "title": "ARM 실적",
+      "category": "earnings",
+      "detail": "ARM",
+      "eps_forecast": "$0.29"
+    },
+    {
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "title": "알파벳 실적",
+      "category": "earnings",
+      "detail": "GOOGL",
+      "eps_forecast": "$3.11"
+    },
+    {
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "title": "우버 실적",
+      "category": "earnings",
+      "detail": "UBER",
+      "eps_forecast": "$0.94"
+    },
+    {
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "title": "일라이릴리 실적",
+      "category": "earnings",
+      "detail": "LLY",
+      "eps_forecast": "$11.09"
+    },
+    {
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "title": "퀄컴 실적",
+      "category": "earnings",
+      "detail": "QCOM",
+      "eps_forecast": "$1.33"
+    },
+    {
       "start": "2027-02-06",
       "end": "2027-02-09",
       "title": "설 연휴 (한국 휴장)",
@@ -933,27 +983,6 @@
       "detail": "최종거래일 · 장 막판 프로그램 매매 변동성"
     },
     {
-      "start": "2027-03-18",
-      "end": "2027-03-18",
-      "title": "FOMC 금리결정",
-      "category": "major",
-      "detail": "02:00"
-    },
-    {
-      "start": "2027-03-18",
-      "end": "2027-03-18",
-      "title": "FOMC 기자회견",
-      "category": "major",
-      "detail": "02:30"
-    },
-    {
-      "start": "2027-03-18",
-      "end": "2027-03-18",
-      "title": "FOMC 성명",
-      "category": "major",
-      "detail": "02:00"
-    },
-    {
       "start": "2027-03-19",
       "end": "2027-03-19",
       "title": "미국 쿼드러플 위칭",
@@ -968,8 +997,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-10",
+  "built_on": "2026-12-11",
   "builder_version": 10,
-  "updated_at": "2026-12-09T15:01:01.163732+00:00",
-  "values_updated_at": "2026-12-10T14:47:55.270946+00:00"
+  "updated_at": "2026-12-10T15:01:01.177899+00:00"
 }
