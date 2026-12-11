@@ -7,75 +7,11 @@
     "유형 B — 시초 갭 지지 N자 반등형 (+2~7% 갭 후 시초가 사수 + 당일 고가 재돌파)",
     "유형 C — 장기 이평선 갭 돌파형 (240·480일선을 장초반 거래대금으로 상향 돌파)"
   ],
-  "as_of": "2026-12-07 09:30",
-  "universe_count": 342,
+  "as_of": "2026-12-11 09:30",
+  "universe_count": 364,
   "fetch_failures": 0,
-  "dropped": 1,
-  "items": [
-    {
-      "code": "053300",
-      "name": "한국정보인증",
-      "market": "KOSDAQ",
-      "tags": [],
-      "market_cap_eok": 4328,
-      "type": "A",
-      "reason": "전일 고가 8,420 돌파 · 30분 거래대금 1252억 · 거래량 전일 하루의 107%",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/053300/total",
-      "open_gap": 5.23,
-      "value_30m_eok": 1252,
-      "vol_vs_prev_day": 107,
-      "close": 10300,
-      "volume": 13139831,
-      "change_percent": 22.33
-    },
-    {
-      "code": "108490",
-      "name": "로보티즈",
-      "market": "KOSDAQ",
-      "tags": [],
-      "market_cap_eok": 39905,
-      "type": "C",
-      "reason": "240일선 268,128 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 149억",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/108490/total",
-      "open_gap": 2.82,
-      "value_30m_eok": 149,
-      "vol_vs_prev_day": 11,
-      "close": 276000,
-      "volume": 53658,
-      "change_percent": 3.95
-    },
-    {
-      "code": "028670",
-      "name": "팬오션",
-      "market": "KOSPI",
-      "tags": [],
-      "market_cap_eok": 28653,
-      "type": "C",
-      "reason": "240일선 5,264 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 14억",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/028670/total",
-      "open_gap": 1.52,
-      "value_30m_eok": 14,
-      "vol_vs_prev_day": 16,
-      "close": 5350,
-      "volume": 256802,
-      "change_percent": 1.71
-    }
-  ],
-  "built_on": "2026-12-07",
-  "updated_at": "2026-12-07T00:41:01.251534+00:00"
+  "dropped": 0,
+  "items": [],
+  "built_on": "2026-12-11",
+  "updated_at": "2026-12-11T00:41:00.864927+00:00"
 }
