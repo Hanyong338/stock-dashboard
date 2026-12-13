@@ -2,13 +2,6 @@
   "entries": [
     {
       "at": "2026-12-05T03:12:34Z",
-      "video_id": "YSuY8EUy2NM",
-      "title": "7일 만에 '매도 사이드카' 반등 끝난 걸까?｜신환종 한국투자증권 고문",
-      "changes": [],
-      "notes": ""
-    },
-    {
-      "at": "2026-12-05T03:12:34Z",
       "video_id": "jSdHexgGyos",
       "title": "美 양자·AI 경고에 가상화폐 쇼크...암호 교체 수요 양자·보안주 주목 | 박정언 캐스터",
       "changes": [],
@@ -3511,6 +3504,50 @@
         }
       ],
       "notes": "그 외 수치(475개, RSI, 147달러, 385억 달러 등)는 자막과 일치."
+    },
+    {
+      "at": "2026-12-13T09:11:20Z",
+      "video_id": "7zgiajgJbNw",
+      "title": "양자컴퓨터발 보안 위협에도 기관은 들어온다… CFTC 자문위원이 암호화폐를 낙관하는 이유｜크리스 퍼킨스, 프랭클린템플턴 디지털자산 부문 책임자 [Global Money Talk]",
+      "changes": [
+        {
+          "field": "key_summary",
+          "before": "에 대한 **분할 매수** 관점이 유효합니다.",
+          "after": "에 대해 장기적으로 낙관적인 시각을 밝혔습니다.",
+          "evidence": "자막에 분할 매수 언급 없음. 'I'm long term very, very bullish'"
+        },
+        {
+          "field": "report_markdown",
+          "before": "**[관망/주의 섹터] 펀더멘털 미비 밈코인 및 튜링 안전성 미흡 프로젝트**",
+          "after": "**[관망/주의 섹터] 펀더멘털 미비 밈코인 및 외곽 알트코인**",
+          "evidence": "자막에 튜링 안전성 언급 없음. 'a lot of memes and momentum is now giving way to more fundamentals'"
+        },
+        {
+          "field": "report_markdown",
+          "before": "- **솔라나(Solana)**: 기관용 ETF 및 상장지수 상품 확대 가능성과 높은 처리 속도를 바탕으로 24/7 거래 인프라 수혜 지속.",
+          "after": "- **솔라나(Solana)**: 프랭클린템플턴이 이더, 솔라나, 비트코인 ETF를 제공 중이라고 언급됨.",
+          "evidence": "Franklin offers a number of different ETFs, right? for Ether, for Solana, for Bitcoin"
+        },
+        {
+          "field": "report_markdown",
+          "before": "특히 이더리움은 고정수익(Fixed Income) 및 스태킹(Staking) 이자율 시장의 표준으로 자리매김 중.",
+          "after": "특히 고정수익(Fixed Income)은 크립토에서 덜 발달한 부문이며, 이더리움 무위험 이자율을 표준화하면 금리 시장을 만들 수 있다고 언급.",
+          "evidence": "fixed income is a very underdeveloped part... launch the risk free rate of Ethereum. once you standa"
+        },
+        {
+          "field": "report_markdown",
+          "before": "기관의 투자심의위원회(IC) 실사 과정 및 인프라 구축으로 인해 단기적 시장 정체가 발생할 수 있으나, 0.1%에서 확대될 토큰화 흐름을 고려하여 저점 **분할 매수** 접근이 유효함.",
+          "after": "기관의 투자심의위원회(IC) 실사 과정 및 인프라 구축으로 인해 시간이 걸릴 수 있으나, 0.1%에서 확대될 토큰화 흐름을 고려하면 장기적으로 매우 낙관적임.",
+          "evidence": "자막에 분할 매수 없음. 'I'm long term very, very bullish'"
+        },
+        {
+          "field": "report_markdown",
+          "before": "- **분할 매수 및 장기 시각 유지**",
+          "after": "- **장기 시각 유지**",
+          "evidence": "자막에 분할 매수 언급 없음"
+        }
+      ],
+      "notes": "자막 오타 반복 없음. 이더리움 '상품 자산군 지위 공고화' 등 일부 해석은 자막 근거 약하나 확실치 않아 유지."
     }
   ]
 }
