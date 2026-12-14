@@ -351,7 +351,8 @@
       "title": "미국 PPI",
       "category": "macro",
       "detail": "21:30",
-      "previous": "6.5%"
+      "consensus": "-0.2%",
+      "previous": "0.3%"
     },
     {
       "start": "2026-12-15",
@@ -430,8 +431,7 @@
       "title": "미국 건축허가",
       "category": "macro",
       "detail": "21:30",
-      "consensus": "1.310M",
-      "previous": "1.297M"
+      "previous": "-7.2%"
     },
     {
       "start": "2026-12-17",
@@ -448,7 +448,8 @@
       "title": "미국 주택착공",
       "category": "macro",
       "detail": "21:30",
-      "previous": "9.9%"
+      "consensus": "1.260M",
+      "previous": "1.309M"
     },
     {
       "start": "2026-12-17",
@@ -503,15 +504,6 @@
     {
       "start": "2026-12-18",
       "end": "2026-12-18",
-      "title": "BOJ 금리결정",
-      "category": "major",
-      "detail": "11:00",
-      "consensus": "1.50%",
-      "previous": "1.25%"
-    },
-    {
-      "start": "2026-12-18",
-      "end": "2026-12-18",
       "title": "BOJ 정책성명",
       "category": "major",
       "detail": "11:00"
@@ -551,6 +543,14 @@
     {
       "start": "2026-12-23",
       "end": "2026-12-23",
+      "title": "미국 건축허가",
+      "category": "macro",
+      "detail": "21:00",
+      "previous": "1.297M"
+    },
+    {
+      "start": "2026-12-23",
+      "end": "2026-12-23",
       "title": "미국 근원 PCE",
       "category": "macro",
       "detail": "21:30",
@@ -571,6 +571,13 @@
       "category": "macro",
       "detail": "23:00",
       "previous": "701K"
+    },
+    {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "title": "미국 실업수당",
+      "category": "macro",
+      "detail": "21:30"
     },
     {
       "start": "2026-12-24",
@@ -652,6 +659,14 @@
       "title": "한국 수출",
       "category": "macro",
       "detail": "08:00"
+    },
+    {
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "title": "한국 제조업 PMI",
+      "category": "macro",
+      "detail": "08:30",
+      "previous": "52.4"
     },
     {
       "start": "2027-01-14",
@@ -1107,7 +1122,7 @@
       "detail": ""
     }
   ],
-  "built_on": "2026-12-14",
+  "built_on": "2026-12-15",
   "builder_version": 10,
-  "updated_at": "2026-12-13T22:20:58.126559+00:00"
+  "updated_at": "2026-12-14T15:01:00.662532+00:00"
 }
