@@ -46897,6 +46897,50 @@
       "final_ret": null,
       "closed_on": "",
       "checked_for": "2026-12-15"
+    },
+    {
+      "id": "kr:462860:MORNING_BREAKOUT:2026-12-16",
+      "market": "kr",
+      "code": "462860",
+      "name": "더즌",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "C",
+      "found_on": "2026-12-16",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "462860.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-16T00:41:00.916083+00:00",
+      "reason": "240일선 2,980 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 254억",
+      "stop": null,
+      "checked_for": "2026-12-15"
+    },
+    {
+      "id": "kr:035600:MORNING_BREAKOUT:2026-12-16",
+      "market": "kr",
+      "code": "035600",
+      "name": "KG이니시스",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "C",
+      "found_on": "2026-12-16",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "035600.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-16T00:41:00.916083+00:00",
+      "reason": "240일선 10,110 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 36억",
+      "stop": null,
+      "checked_for": "2026-12-15"
     }
   ],
   "updated_for": {
@@ -46904,8 +46948,8 @@
     "us": "2026-09-25"
   },
   "summary": {
-    "total": 1111,
-    "pending": 28,
+    "total": 1113,
+    "pending": 30,
     "active": 127,
     "half_tp": 367,
     "closed": 904,
@@ -46917,7 +46961,7 @@
     "avg_mdd": -7.12,
     "closed_avg_final": -2.84
   },
-  "updated_at": "2026-12-15T21:41:00.506756+00:00",
+  "updated_at": "2026-12-16T00:41:00.916083+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
