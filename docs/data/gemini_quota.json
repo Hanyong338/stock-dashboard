@@ -7,14 +7,6 @@
   },
   "last_ok_model": "gemini-3.6-flash",
   "sent": {
-    "2026-12-10": {
-      "gemini-3.6-flash": {
-        "200": 10
-      },
-      "gemini-3.8-flash": {
-        "503": 1
-      }
-    },
     "2026-12-11": {
       "gemini-3.6-flash": {
         "200": 9,
@@ -67,6 +59,10 @@
     "2026-12-16": {
       "gemini-3.8-flash": {
         "ReadTimeout": 1
+      },
+      "gemini-3.6-flash": {
+        "200": 3,
+        "ReadTimeout": 1
       }
     }
   },
@@ -103,6 +99,7 @@
   "paid_key_fp": "c85e16c9",
   "probed": {
     "2026-12-16": [
+      "gemini-3.6-flash",
       "gemini-3.8-flash"
     ]
   },
