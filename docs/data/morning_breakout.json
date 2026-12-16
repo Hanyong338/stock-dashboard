@@ -7,117 +7,54 @@
     "유형 B — 시초 갭 지지 N자 반등형 (+2~7% 갭 후 시초가 사수 + 당일 고가 재돌파)",
     "유형 C — 장기 이평선 갭 돌파형 (240·480일선을 장초반 거래대금으로 상향 돌파)"
   ],
-  "as_of": "2026-12-14 09:30",
-  "universe_count": 370,
+  "as_of": "2026-12-16 09:30",
+  "universe_count": 339,
   "fetch_failures": 0,
-  "dropped": 1,
+  "dropped": 0,
   "items": [
     {
-      "code": "003490",
-      "name": "대한항공",
-      "market": "KOSPI",
-      "tags": [],
-      "market_cap_eok": 122617,
-      "type": "A",
-      "reason": "전일 고가 32,200 돌파 · 30분 거래대금 629억 · 거래량 전일 하루의 72%",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/003490/total",
-      "open_gap": 5.11,
-      "value_30m_eok": 629,
-      "vol_vs_prev_day": 72,
-      "close": 33700,
-      "volume": 1875898,
-      "change_percent": 7.67
-    },
-    {
-      "code": "411080",
-      "name": "샌즈랩",
+      "code": "462860",
+      "name": "더즌",
       "market": "KOSDAQ",
       "tags": [],
-      "market_cap_eok": 1327,
-      "type": "B",
-      "reason": "시초 +2.1% 갭 · 시초가 7,900 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 59억",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/411080/total",
-      "open_gap": 2.07,
-      "value_30m_eok": 59,
-      "vol_vs_prev_day": 85,
-      "close": 8570,
-      "volume": 698598,
-      "change_percent": 10.72
-    },
-    {
-      "code": "086280",
-      "name": "현대글로비스",
-      "market": "KOSPI",
-      "tags": [],
-      "market_cap_eok": 161625,
+      "market_cap_eok": 2178,
       "type": "C",
-      "reason": "240일선 214,253 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 27억",
+      "reason": "240일선 2,980 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 254억",
       "exits": [
         "09:30 전후 돌파 타점 확인 즉시 진입",
         "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
         "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
       ],
-      "url": "https://m.stock.naver.com/domestic/stock/086280/total",
-      "open_gap": 1.64,
-      "value_30m_eok": 27,
-      "vol_vs_prev_day": 5,
-      "close": 217000,
-      "volume": 12147,
-      "change_percent": 1.88
+      "url": "https://m.stock.naver.com/domestic/stock/462860/total",
+      "open_gap": 5.84,
+      "value_30m_eok": 254,
+      "vol_vs_prev_day": 51,
+      "close": 3085,
+      "volume": 8024948,
+      "change_percent": 6.01
     },
     {
-      "code": "091580",
-      "name": "상신이디피",
+      "code": "035600",
+      "name": "KG이니시스",
       "market": "KOSDAQ",
       "tags": [],
-      "market_cap_eok": 3085,
-      "type": "B",
-      "reason": "시초 +2.1% 갭 · 시초가 21,550 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 11억",
+      "market_cap_eok": 2855,
+      "type": "C",
+      "reason": "240일선 10,110 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 36억",
       "exits": [
         "09:30 전후 돌파 타점 확인 즉시 진입",
         "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
         "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
       ],
-      "url": "https://m.stock.naver.com/domestic/stock/091580/total",
-      "open_gap": 2.13,
-      "value_30m_eok": 11,
-      "vol_vs_prev_day": 27,
-      "close": 22350,
-      "volume": 47680,
-      "change_percent": 5.92
-    },
-    {
-      "code": "077500",
-      "name": "유니퀘스트",
-      "market": "KOSPI",
-      "tags": [],
-      "market_cap_eok": 2573,
-      "type": "B",
-      "reason": "시초 +2.5% 갭 · 시초가 11,590 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 9억",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/077500/total",
-      "open_gap": 2.48,
-      "value_30m_eok": 9,
-      "vol_vs_prev_day": 25,
-      "close": 12120,
-      "volume": 75575,
-      "change_percent": 7.16
+      "url": "https://m.stock.naver.com/domestic/stock/035600/total",
+      "open_gap": 9.13,
+      "value_30m_eok": 36,
+      "vol_vs_prev_day": 74,
+      "close": 10380,
+      "volume": 339965,
+      "change_percent": 5.27
     }
   ],
-  "built_on": "2026-12-14",
-  "updated_at": "2026-12-14T00:41:00.648664+00:00"
+  "built_on": "2026-12-16",
+  "updated_at": "2026-12-16T00:41:00.916083+00:00"
 }
