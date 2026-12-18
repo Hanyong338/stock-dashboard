@@ -48399,6 +48399,50 @@
       "final_ret": null,
       "closed_on": "",
       "checked_for": "2026-12-17"
+    },
+    {
+      "id": "kr:032190:MORNING_BREAKOUT:2026-12-18",
+      "market": "kr",
+      "code": "032190",
+      "name": "다우데이타",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "A",
+      "found_on": "2026-12-18",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "032190.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-18T01:01:00.554322+00:00",
+      "reason": "전일 고가 19,160 돌파 · 30분 거래대금 201억 · 거래량 전일 하루의 1675%",
+      "stop": null,
+      "checked_for": "2026-12-17"
+    },
+    {
+      "id": "kr:328130:MORNING_BREAKOUT:2026-12-18",
+      "market": "kr",
+      "code": "328130",
+      "name": "루닛",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "C",
+      "found_on": "2026-12-18",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "328130.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-18T01:01:00.554322+00:00",
+      "reason": "480일선 19,006 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 157억",
+      "stop": null,
+      "checked_for": "2026-12-17"
     }
   ],
   "updated_for": {
@@ -48406,8 +48450,8 @@
     "us": "2026-09-25"
   },
   "summary": {
-    "total": 1143,
-    "pending": 18,
+    "total": 1145,
+    "pending": 20,
     "active": 136,
     "half_tp": 380,
     "closed": 938,
@@ -48419,7 +48463,7 @@
     "avg_mdd": -7.09,
     "closed_avg_final": -2.79
   },
-  "updated_at": "2026-12-17T21:21:00.341889+00:00",
+  "updated_at": "2026-12-18T01:01:00.554322+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
