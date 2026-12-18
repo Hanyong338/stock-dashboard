@@ -6,59 +6,59 @@
     "yahoo_daily": "OK / 23건"
   },
   "chart_count": 22,
-  "as_of_trading_day": "2026-12-17",
-  "universe_count": 2661,
-  "base_passed": 240,
-  "dropped": 151,
+  "as_of_trading_day": "2026-12-18",
+  "universe_count": 2662,
+  "base_passed": 249,
+  "dropped": 156,
   "fetch_failures": 0,
   "theme_leaders": [
     {
-      "name": "손해보험",
-      "change_percent": 6.57,
-      "total": 8,
-      "rise": 8
-    },
-    {
-      "name": "보안주(정보)",
-      "change_percent": 6.25,
-      "total": 53,
-      "rise": 44
-    },
-    {
-      "name": "LED장비",
-      "change_percent": 4.97,
-      "total": 11,
+      "name": "오가노이드",
+      "change_percent": 6.26,
+      "total": 9,
       "rise": 7
     },
     {
-      "name": "서울고속버스터미널 재개발 수혜",
-      "change_percent": 4.61,
-      "total": 5,
-      "rise": 5
+      "name": "양자암호/양자컴퓨팅",
+      "change_percent": 4.67,
+      "total": 27,
+      "rise": 23
     },
     {
-      "name": "CXL(컴퓨트익스프레스링크)",
-      "change_percent": 4.51,
-      "total": 13,
-      "rise": 12
-    },
-    {
-      "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
-      "change_percent": 4.38,
-      "total": 14,
+      "name": "원자력발전소 해체",
+      "change_percent": 4.65,
+      "total": 15,
       "rise": 13
     },
     {
-      "name": "HBM(고대역폭메모리)",
-      "change_percent": 4.16,
-      "total": 35,
-      "rise": 31
+      "name": "광통신(광케이블/광섬유 등)",
+      "change_percent": 4.59,
+      "total": 15,
+      "rise": 10
     },
     {
-      "name": "딥페이크(deepfake)",
-      "change_percent": 3.94,
-      "total": 13,
-      "rise": 10
+      "name": "2026 하반기 신규상장",
+      "change_percent": 4.51,
+      "total": 46,
+      "rise": 24
+    },
+    {
+      "name": "면역항암제",
+      "change_percent": 3.52,
+      "total": 36,
+      "rise": 28
+    },
+    {
+      "name": "조선",
+      "change_percent": 3.32,
+      "total": 6,
+      "rise": 5
+    },
+    {
+      "name": "의료AI",
+      "change_percent": 3.07,
+      "total": 28,
+      "rise": 21
     }
   ],
   "sections": [
@@ -73,280 +73,159 @@
       ],
       "items": [
         {
-          "code": "064400",
-          "name": "LG씨엔에스",
-          "market": "KOSPI",
-          "tags": [
-            "클라우드 컴퓨팅",
-            "SI(시스템통합)"
-          ],
-          "trading_value_eok": 2960,
-          "market_cap_eok": 95530,
-          "close": 98500,
-          "change_percent": 6.72,
-          "volume": 3098723,
-          "url": "https://m.stock.naver.com/domestic/stock/064400/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": 31141,
-            "organ": 69607,
-            "individual": -94734
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 69억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 91500
-        },
-        {
-          "code": "066570",
-          "name": "LG전자",
-          "market": "KOSPI",
-          "tags": [
-            "IT 대표주",
-            "무선충전기술"
-          ],
-          "trading_value_eok": 1656,
-          "market_cap_eok": 263222,
-          "close": 161500,
-          "change_percent": 7.81,
-          "volume": 1083480,
-          "url": "https://m.stock.naver.com/domestic/stock/066570/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -53716,
-            "organ": 14668,
-            "individual": 32401
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 24억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 152400
-        },
-        {
-          "code": "036540",
-          "name": "SFA반도체",
+          "code": "032190",
+          "name": "다우데이타",
           "market": "KOSDAQ",
-          "tags": [],
-          "trading_value_eok": 584,
-          "market_cap_eok": 16166,
-          "close": 9870,
-          "change_percent": 2.28,
-          "volume": 6046529,
-          "url": "https://m.stock.naver.com/domestic/stock/036540/total",
+          "tags": [
+            "보안주(정보)",
+            "밸류업(24년 기업가치 제고계획 발표)"
+          ],
+          "trading_value_eok": 731,
+          "market_cap_eok": 9479,
+          "close": 24750,
+          "change_percent": 29.85,
+          "volume": 3043188,
+          "url": "https://m.stock.naver.com/domestic/stock/032190/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 530890,
-            "organ": 280120,
-            "individual": -807814
+            "date": "20261217",
+            "foreign": -14433,
+            "organ": 6621,
+            "individual": 7760
           },
           "section": "CLOSING_BET",
           "section_name": "종가베팅 유력주",
-          "type": "B",
-          "reason": "전일 +18.6% 대량 급등 → 거래량 42% 급감 · 도지(-1.4%) · 10일선 종가 사수",
+          "type": "C",
+          "reason": "240일선 장대양봉 종가 돌파 · 거래대금 731억 · 거래량 전일 5970%",
           "exits": [
             "15:20 동시호가 종가 매수",
             "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
             "돌파선·지지선 이탈 시 손절"
           ],
-          "stop": 8484
+          "stop": 20422
+        },
+        {
+          "code": "012210",
+          "name": "삼미금속",
+          "market": "KOSDAQ",
+          "tags": [
+            "원자력발전",
+            "조선기자재"
+          ],
+          "trading_value_eok": 583,
+          "market_cap_eok": 1952,
+          "close": 8510,
+          "change_percent": 17.38,
+          "volume": 6976452,
+          "url": "https://m.stock.naver.com/domestic/stock/012210/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": -121336,
+            "organ": 0,
+            "individual": 120366
+          },
+          "section": "CLOSING_BET",
+          "section_name": "종가베팅 유력주",
+          "type": "C",
+          "reason": "480일선 장대양봉 종가 돌파 · 거래대금 583억 · 거래량 전일 518%",
+          "exits": [
+            "15:20 동시호가 종가 매수",
+            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
+            "돌파선·지지선 이탈 시 손절"
+          ],
+          "stop": 7683
+        },
+        {
+          "code": "000810",
+          "name": "삼성화재",
+          "market": "KOSPI",
+          "tags": [
+            "코리아 밸류업 지수(Korea Value-up Index)",
+            "손해보험"
+          ],
+          "trading_value_eok": 562,
+          "market_cap_eok": 254491,
+          "close": 570000,
+          "change_percent": 1.42,
+          "volume": 99032,
+          "url": "https://m.stock.naver.com/domestic/stock/000810/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": -2452,
+            "organ": 14783,
+            "individual": -12276
+          },
+          "section": "CLOSING_BET",
+          "section_name": "종가베팅 유력주",
+          "type": "A",
+          "reason": "기관 순매수 84억 집중 + 윗꼬리 없는 양봉 고가 마감",
+          "exits": [
+            "15:20 동시호가 종가 매수",
+            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
+            "돌파선·지지선 이탈 시 손절"
+          ],
+          "stop": 555000
         },
         {
           "code": "456010",
           "name": "아이씨티케이",
           "market": "KOSDAQ",
           "tags": [
-            "보안주(정보)",
-            "딥페이크(deepfake)"
+            "양자암호/양자컴퓨팅",
+            "보안주(정보)"
           ],
-          "trading_value_eok": 458,
-          "market_cap_eok": 5182,
-          "close": 35350,
-          "change_percent": 10.99,
-          "volume": 1375129,
+          "trading_value_eok": 422,
+          "market_cap_eok": 5314,
+          "close": 36250,
+          "change_percent": 2.55,
+          "volume": 1229499,
           "url": "https://m.stock.naver.com/domestic/stock/456010/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 60563,
-            "organ": -59164,
-            "individual": -1792
+            "date": "20261217",
+            "foreign": 213928,
+            "organ": -22643,
+            "individual": -82168
           },
           "section": "CLOSING_BET",
           "section_name": "종가베팅 유력주",
           "type": "A",
-          "reason": "외국인 순매수 21억 집중 + 윗꼬리 없는 양봉 고가 마감",
+          "reason": "외국인 순매수 78억 집중 + 윗꼬리 없는 양봉 고가 마감",
           "exits": [
             "15:20 동시호가 종가 매수",
             "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
             "돌파선·지지선 이탈 시 손절"
           ],
-          "stop": 31400
+          "stop": 33850
         },
         {
-          "code": "005830",
-          "name": "DB손해보험",
-          "market": "KOSPI",
-          "tags": [
-            "손해보험",
-            "코리아 밸류업 지수(Korea Value-up Index)"
-          ],
-          "trading_value_eok": 353,
-          "market_cap_eok": 108862,
-          "close": 166200,
-          "change_percent": 5.52,
-          "volume": 234544,
-          "url": "https://m.stock.naver.com/domestic/stock/005830/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -29407,
-            "organ": 38098,
-            "individual": -4033
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 63억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 159000
-        },
-        {
-          "code": "122640",
-          "name": "예스티",
+          "code": "059090",
+          "name": "미코",
           "market": "KOSDAQ",
           "tags": [
-            "LED장비",
-            "HBM(고대역폭메모리)"
+            "고체산화물 연료전지(SOFC)",
+            "온실가스(탄소배출권)/탄소 포집·활용·저장(CCUS)"
           ],
-          "trading_value_eok": 314,
-          "market_cap_eok": 6669,
-          "close": 30650,
-          "change_percent": 19.49,
-          "volume": 1075521,
-          "url": "https://m.stock.naver.com/domestic/stock/122640/total",
+          "trading_value_eok": 211,
+          "market_cap_eok": 8454,
+          "close": 25300,
+          "change_percent": -0.39,
+          "volume": 862574,
+          "url": "https://m.stock.naver.com/domestic/stock/059090/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 33862,
-            "organ": 10721,
-            "individual": -43882
+            "date": "20261217",
+            "foreign": 270815,
+            "organ": 277405,
+            "individual": -520685
           },
           "section": "CLOSING_BET",
           "section_name": "종가베팅 유력주",
-          "type": "C",
-          "reason": "240일선 장대양봉 종가 돌파 · 거래대금 314억 · 거래량 전일 415%",
+          "type": "B",
+          "reason": "전일 +11.9% 대량 급등 → 거래량 31% 급감 · 도지(+1.0%) · 10일선 종가 사수",
           "exits": [
             "15:20 동시호가 종가 매수",
             "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
             "돌파선·지지선 이탈 시 손절"
           ],
-          "stop": 25666
-        },
-        {
-          "code": "031980",
-          "name": "피에스케이홀딩스",
-          "market": "KOSDAQ",
-          "tags": [
-            "HBM(고대역폭메모리)",
-            "코리아 밸류업 지수(Korea Value-up Index)"
-          ],
-          "trading_value_eok": 214,
-          "market_cap_eok": 30123,
-          "close": 139700,
-          "change_percent": 6.24,
-          "volume": 160606,
-          "url": "https://m.stock.naver.com/domestic/stock/031980/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -15871,
-            "organ": 33472,
-            "individual": -17732
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 47억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 131900
-        },
-        {
-          "code": "138040",
-          "name": "메리츠금융지주",
-          "market": "KOSPI",
-          "tags": [
-            "코리아 밸류업 지수(Korea Value-up Index)",
-            "지주사"
-          ],
-          "trading_value_eok": 213,
-          "market_cap_eok": 207678,
-          "close": 124100,
-          "change_percent": 4.2,
-          "volume": 194572,
-          "url": "https://m.stock.naver.com/domestic/stock/138040/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -27625,
-            "organ": 34316,
-            "individual": -6674
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 43억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 120400
-        },
-        {
-          "code": "181710",
-          "name": "NHN",
-          "market": "KOSPI",
-          "tags": [
-            "재택근무/스마트워크",
-            "데이터센터"
-          ],
-          "trading_value_eok": 142,
-          "market_cap_eok": 21919,
-          "close": 67800,
-          "change_percent": 9.71,
-          "volume": 220825,
-          "url": "https://m.stock.naver.com/domestic/stock/181710/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -42227,
-            "organ": 64110,
-            "individual": -21984
-          },
-          "section": "CLOSING_BET",
-          "section_name": "종가베팅 유력주",
-          "type": "A",
-          "reason": "기관 순매수 43억 집중 + 윗꼬리 없는 양봉 고가 마감",
-          "exits": [
-            "15:20 동시호가 종가 매수",
-            "익일 시초가 갭상승 시 분할 매도, 09:30 이전 고점 형성 시 전량 매도",
-            "돌파선·지지선 이탈 시 손절"
-          ],
-          "stop": 62300
+          "stop": 20545
         }
       ]
     },
@@ -363,59 +242,115 @@
           "tags": [
             "광통신(광케이블/광섬유 등)"
           ],
-          "trading_value_eok": 437,
-          "market_cap_eok": 23416,
-          "close": 15010,
-          "change_percent": -0.79,
-          "volume": 2899580,
+          "trading_value_eok": 470,
+          "market_cap_eok": 22903,
+          "close": 14800,
+          "change_percent": -1.4,
+          "volume": 3211950,
           "url": "https://m.stock.naver.com/domestic/stock/010170/total",
           "flow": {
-            "date": "20261216",
-            "foreign": -445775,
-            "organ": -121472,
-            "individual": 579681
+            "date": "20261217",
+            "foreign": -190107,
+            "organ": -55517,
+            "individual": 234785
           },
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
           "type": "20일선",
-          "reason": "1차 상승 +59% · 고점 후 5거래일 조정 · 거래량 89% 감소 · 20일선 지지",
+          "reason": "1차 상승 +59% · 고점 후 6거래일 조정 · 거래량 90% 감소 · 20일선 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 14711
+          "stop": 14752
         },
         {
-          "code": "000500",
-          "name": "가온전선",
-          "market": "KOSPI",
-          "tags": [
-            "전선",
-            "전력설비"
-          ],
-          "trading_value_eok": 177,
-          "market_cap_eok": 71317,
-          "close": 240000,
-          "change_percent": 1.91,
-          "volume": 78531,
-          "url": "https://m.stock.naver.com/domestic/stock/000500/total",
+          "code": "108490",
+          "name": "로보티즈",
+          "market": "KOSDAQ",
+          "tags": [],
+          "trading_value_eok": 453,
+          "market_cap_eok": 39172,
+          "close": 268000,
+          "change_percent": -1.65,
+          "volume": 178030,
+          "url": "https://m.stock.naver.com/domestic/stock/108490/total",
           "flow": {
-            "date": "20261216",
-            "foreign": -7044,
-            "organ": 7189,
-            "individual": -164
+            "date": "20261217",
+            "foreign": 7240,
+            "organ": -27891,
+            "individual": 19711
           },
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
-          "type": "20일선",
-          "reason": "1차 상승 +58% · 고점 후 10거래일 조정 · 거래량 52% 감소 · 20일선 지지",
+          "type": "60일선",
+          "reason": "1차 상승 +48% · 고점 후 14거래일 조정 · 거래량 61% 감소 · 20일선 이탈 후 60일선 3일 저점 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 239275
+          "stop": 263383
+        },
+        {
+          "code": "003550",
+          "name": "LG",
+          "market": "KOSPI",
+          "tags": [
+            "블록체인",
+            "스마트팩토리(스마트공장)"
+          ],
+          "trading_value_eok": 342,
+          "market_cap_eok": 154367,
+          "close": 102100,
+          "change_percent": 0.0,
+          "volume": 334750,
+          "url": "https://m.stock.naver.com/domestic/stock/003550/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": -20222,
+            "organ": 35657,
+            "individual": -14746
+          },
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "10일선",
+          "reason": "1차 상승 +30% · 고점 후 7거래일 조정 · 거래량 33% 감소 · 10일선 도지 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 100200
+        },
+        {
+          "code": "161890",
+          "name": "한국콜마",
+          "market": "KOSPI",
+          "tags": [],
+          "trading_value_eok": 181,
+          "market_cap_eok": 32127,
+          "close": 136000,
+          "change_percent": -1.95,
+          "volume": 131254,
+          "url": "https://m.stock.naver.com/domestic/stock/161890/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 6774,
+            "organ": -4639,
+            "individual": -2596
+          },
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +38% · 고점 후 11거래일 조정 · 거래량 31% 감소 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 134140
         },
         {
           "code": "006360",
@@ -423,30 +358,90 @@
           "market": "KOSPI",
           "tags": [
             "건설 대표주",
-            "데이터센터"
+            "수자원(양적/질적 개선)"
           ],
-          "trading_value_eok": 106,
-          "market_cap_eok": 25033,
-          "close": 29350,
-          "change_percent": 0.86,
-          "volume": 377857,
+          "trading_value_eok": 176,
+          "market_cap_eok": 25503,
+          "close": 29700,
+          "change_percent": 1.19,
+          "volume": 639025,
           "url": "https://m.stock.naver.com/domestic/stock/006360/total",
           "flow": {
-            "date": "20261216",
-            "foreign": -12655,
-            "organ": 16542,
-            "individual": -733
+            "date": "20261217",
+            "foreign": -9585,
+            "organ": 52194,
+            "individual": -42039
           },
           "section": "SWING_PULLBACK",
           "section_name": "눌림목 스윙 대기주",
           "type": "20일선",
-          "reason": "1차 상승 +30% · 고점 후 5거래일 조정 · 거래량 30% 감소 · 20일선 지지",
+          "reason": "1차 상승 +30% · 고점 후 6거래일 조정 · 거래량 30% 감소 · 20일선 지지",
           "exits": [
             "1회 매수 금지 — 3회 분할 매수",
             "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
             "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
           ],
-          "stop": 29210
+          "stop": 29262
+        },
+        {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "tags": [
+            "폴더블폰"
+          ],
+          "trading_value_eok": 171,
+          "market_cap_eok": 3798,
+          "close": 15980,
+          "change_percent": -0.37,
+          "volume": 1092573,
+          "url": "https://m.stock.naver.com/domestic/stock/060720/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 109353,
+            "organ": -61052,
+            "individual": -50702
+          },
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +92% · 고점 후 6거래일 조정 · 거래량 79% 감소 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 15578
+        },
+        {
+          "code": "000500",
+          "name": "가온전선",
+          "market": "KOSPI",
+          "tags": [
+            "전선"
+          ],
+          "trading_value_eok": 129,
+          "market_cap_eok": 70275,
+          "close": 237000,
+          "change_percent": -1.25,
+          "volume": 62676,
+          "url": "https://m.stock.naver.com/domestic/stock/000500/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": -5877,
+            "organ": 9741,
+            "individual": -3819
+          },
+          "section": "SWING_PULLBACK",
+          "section_name": "눌림목 스윙 대기주",
+          "type": "20일선",
+          "reason": "1차 상승 +58% · 고점 후 11거래일 조정 · 거래량 66% 감소 · 20일선 지지",
+          "exits": [
+            "1회 매수 금지 — 3회 분할 매수",
+            "반등 양봉·갭상승 시 1차 익절, 전고점(+10~30%) 분할 매도",
+            "지지선 종가 이탈 후 1주일 내 복귀 실패 시 손절"
+          ],
+          "stop": 233500
         }
       ]
     },
@@ -468,17 +463,17 @@
             "보안주(정보)",
             "클라우드 컴퓨팅"
           ],
-          "trading_value_eok": 3810,
-          "market_cap_eok": 34770,
-          "close": 308000,
-          "change_percent": 25.71,
-          "volume": 1352572,
+          "trading_value_eok": 3296,
+          "market_cap_eok": 36272,
+          "close": 325000,
+          "change_percent": 5.52,
+          "volume": 1131500,
           "url": "https://m.stock.naver.com/domestic/stock/053800/total",
           "flow": {
-            "date": "20261216",
-            "foreign": -64641,
-            "organ": -48709,
-            "individual": 113975
+            "date": "20261217",
+            "foreign": 90732,
+            "organ": 5675,
+            "individual": -97680
           },
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
@@ -489,210 +484,209 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 125645
+          "stop": 129910
+        },
+        {
+          "code": "028050",
+          "name": "삼성E&A",
+          "market": "KOSPI",
+          "tags": [
+            "수자원(양적/질적 개선)",
+            "전후 재건(우크라/중동 전쟁 등)"
+          ],
+          "trading_value_eok": 2178,
+          "market_cap_eok": 140728,
+          "close": 71800,
+          "change_percent": 4.97,
+          "volume": 3305544,
+          "url": "https://m.stock.naver.com/domestic/stock/028050/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 12078,
+            "organ": 139850,
+            "individual": -423336
+          },
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "A",
+          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 58537
+        },
+        {
+          "code": "064400",
+          "name": "LG씨엔에스",
+          "market": "KOSPI",
+          "tags": [],
+          "trading_value_eok": 1833,
+          "market_cap_eok": 94464,
+          "close": 97200,
+          "change_percent": -1.32,
+          "volume": 1955660,
+          "url": "https://m.stock.naver.com/domestic/stock/064400/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 229761,
+            "organ": 174270,
+            "individual": -412189
+          },
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "C",
+          "reason": "기관 5일 중 4일 순매수(525억) + 240일선 위 10·20일선 지지",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 76062
+        },
+        {
+          "code": "136540",
+          "name": "윈스테크넷",
+          "market": "KOSDAQ",
+          "tags": [
+            "보안주(정보)",
+            "키오스크(KIOSK)"
+          ],
+          "trading_value_eok": 1411,
+          "market_cap_eok": 3088,
+          "close": 25150,
+          "change_percent": 6.12,
+          "volume": 5541619,
+          "url": "https://m.stock.naver.com/domestic/stock/136540/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 42028,
+            "organ": -57890,
+            "individual": 18296
+          },
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "A",
+          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 12956
+        },
+        {
+          "code": "066570",
+          "name": "LG전자",
+          "market": "KOSPI",
+          "tags": [
+            "가상현실(VR)",
+            "마이크로 LED"
+          ],
+          "trading_value_eok": 1280,
+          "market_cap_eok": 263222,
+          "close": 161700,
+          "change_percent": 0.12,
+          "volume": 787762,
+          "url": "https://m.stock.naver.com/domestic/stock/066570/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": 121936,
+            "organ": 254010,
+            "individual": -374555
+          },
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "C",
+          "reason": "기관 5일 중 4일 순매수(616억) + 240일선 위 10·20일선 지지",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 161270
         },
         {
           "code": "018260",
           "name": "삼성에스디에스",
           "market": "KOSPI",
           "tags": [
-            "블록체인",
             "IT 대표주"
           ],
-          "trading_value_eok": 2076,
-          "market_cap_eok": 225943,
-          "close": 291500,
-          "change_percent": 6.97,
-          "volume": 749465,
+          "trading_value_eok": 1278,
+          "market_cap_eok": 219753,
+          "close": 284500,
+          "change_percent": -2.4,
+          "volume": 514113,
           "url": "https://m.stock.naver.com/domestic/stock/018260/total",
           "flow": {
-            "date": "20261216",
-            "foreign": -20416,
-            "organ": 52546,
-            "individual": -35310
+            "date": "20261217",
+            "foreign": 78411,
+            "organ": 32271,
+            "individual": -118965
           },
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
           "type": "C",
-          "reason": "기관 5일 중 4일 순매수(904억) + 240일선 위 10·20일선 지지",
+          "reason": "기관 5일 중 4일 순매수(583억) + 240일선 위 10·20일선 지지",
           "exits": [
             "일봉 5·10일선 추종",
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 222112
+          "stop": 223112
         },
         {
-          "code": "092870",
-          "name": "엑시콘",
+          "code": "115440",
+          "name": "우리넷",
           "market": "KOSDAQ",
           "tags": [
-            "CXL(컴퓨트익스프레스링크)",
-            "반도체 장비"
+            "양자암호/양자컴퓨팅",
+            "광통신(광케이블/광섬유 등)"
           ],
-          "trading_value_eok": 661,
-          "market_cap_eok": 9266,
-          "close": 71200,
-          "change_percent": 11.95,
-          "volume": 936126,
-          "url": "https://m.stock.naver.com/domestic/stock/092870/total",
+          "trading_value_eok": 964,
+          "market_cap_eok": 1517,
+          "close": 13880,
+          "change_percent": 22.18,
+          "volume": 7246492,
+          "url": "https://m.stock.naver.com/domestic/stock/115440/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 50461,
-            "organ": 22689,
-            "individual": -76143
+            "date": "20261217",
+            "foreign": 41678,
+            "organ": -38276,
+            "individual": -4752
           },
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
           "type": "B",
-          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+          "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
           "exits": [
             "일봉 5·10일선 추종",
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 54130
+          "stop": 9363
         },
         {
-          "code": "059090",
-          "name": "미코",
+          "code": "054920",
+          "name": "한컴위드",
           "market": "KOSDAQ",
           "tags": [
-            "고체산화물 연료전지(SOFC)",
-            "반도체 재료/부품"
-          ],
-          "trading_value_eok": 655,
-          "market_cap_eok": 8471,
-          "close": 25400,
-          "change_percent": 18.97,
-          "volume": 2717770,
-          "url": "https://m.stock.naver.com/domestic/stock/059090/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": 177818,
-            "organ": 15912,
-            "individual": -178205
-          },
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "C",
-          "reason": "기관 5일 중 4일 순매수(23억) + 240일선 위 10·20일선 지지",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 21052
-        },
-        {
-          "code": "042510",
-          "name": "라온시큐어",
-          "market": "KOSDAQ",
-          "tags": [
-            "보안주(정보)",
-            "딥페이크(deepfake)"
+            "양자암호/양자컴퓨팅",
+            "보안주(정보)"
           ],
           "trading_value_eok": 621,
-          "market_cap_eok": 3065,
-          "close": 27300,
-          "change_percent": 13.04,
-          "volume": 2324839,
-          "url": "https://m.stock.naver.com/domestic/stock/042510/total",
+          "market_cap_eok": 1995,
+          "close": 7000,
+          "change_percent": 7.36,
+          "volume": 8936917,
+          "url": "https://m.stock.naver.com/domestic/stock/054920/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 24537,
-            "organ": -99965,
-            "individual": 93243
-          },
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "C",
-          "reason": "기관 5일 중 4일 순매수(14억) + 240일선 위 10·20일선 지지",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 17406
-        },
-        {
-          "code": "294570",
-          "name": "쿠콘",
-          "market": "KOSDAQ",
-          "tags": [
-            "마이데이터",
-            "전자결제(전자화폐)"
-          ],
-          "trading_value_eok": 559,
-          "market_cap_eok": 3729,
-          "close": 37100,
-          "change_percent": 6.15,
-          "volume": 1498697,
-          "url": "https://m.stock.naver.com/domestic/stock/294570/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -19434,
-            "organ": 4661,
-            "individual": 11606
-          },
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "B",
-          "reason": "480일선 돌파 3회 실패 후 재돌파 · 상단 우상향",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 23751
-        },
-        {
-          "code": "232140",
-          "name": "와이씨",
-          "market": "KOSDAQ",
-          "tags": [
-            "HBM(고대역폭메모리)",
-            "반도체 장비"
-          ],
-          "trading_value_eok": 518,
-          "market_cap_eok": 13997,
-          "close": 16960,
-          "change_percent": 7.07,
-          "volume": 3070286,
-          "url": "https://m.stock.naver.com/domestic/stock/232140/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": 269713,
-            "organ": 233946,
-            "individual": -506950
-          },
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "B",
-          "reason": "480일선 돌파 5회 실패 후 재돌파 · 상단 우상향",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 14092
-        },
-        {
-          "code": "003160",
-          "name": "디아이",
-          "market": "KOSPI",
-          "tags": [],
-          "trading_value_eok": 211,
-          "market_cap_eok": 8801,
-          "close": 31050,
-          "change_percent": -0.8,
-          "volume": 705774,
-          "url": "https://m.stock.naver.com/domestic/stock/003160/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -95911,
-            "organ": 302071,
-            "individual": -207014
+            "date": "20261217",
+            "foreign": 373234,
+            "organ": 702,
+            "individual": -370470
           },
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
@@ -703,72 +697,73 @@
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 32763
+          "stop": 4492
         },
         {
-          "code": "000700",
-          "name": "유수홀딩스",
-          "market": "KOSPI",
-          "tags": [],
-          "trading_value_eok": 166,
-          "market_cap_eok": 3341,
-          "close": 12830,
-          "change_percent": -0.08,
-          "volume": 1298825,
-          "url": "https://m.stock.naver.com/domestic/stock/000700/total",
-          "flow": {
-            "date": "20261216",
-            "foreign": -263640,
-            "organ": 3220945,
-            "individual": -2955045
-          },
-          "section": "TREND_RALLY",
-          "section_name": "대시세 추세 랠리주",
-          "type": "A",
-          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
-          "exits": [
-            "일봉 5·10일선 추종",
-            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
-            "일봉 60일선 이탈 시 전량 손절"
-          ],
-          "stop": 6666
-        },
-        {
-          "code": "008930",
-          "name": "한미사이언스",
-          "market": "KOSPI",
+          "code": "310210",
+          "name": "보로노이",
+          "market": "KOSDAQ",
           "tags": [
-            "코리아 밸류업 지수(Korea Value-up Index)",
-            "지주사"
+            "치매"
           ],
-          "trading_value_eok": 111,
-          "market_cap_eok": 42532,
-          "close": 62600,
-          "change_percent": 7.56,
-          "volume": 185911,
-          "url": "https://m.stock.naver.com/domestic/stock/008930/total",
+          "trading_value_eok": 469,
+          "market_cap_eok": 39095,
+          "close": 208500,
+          "change_percent": 3.73,
+          "volume": 222572,
+          "url": "https://m.stock.naver.com/domestic/stock/310210/total",
           "flow": {
-            "date": "20261216",
-            "foreign": 27188,
-            "organ": -2537,
-            "individual": -24649
+            "date": "20261217",
+            "foreign": 22570,
+            "organ": 14964,
+            "individual": -37500
           },
           "section": "TREND_RALLY",
           "section_name": "대시세 추세 랠리주",
-          "type": "A",
-          "reason": "완전 정배열 + 480일선 안착 + 52주 신고가 영역",
+          "type": "B",
+          "reason": "480일선 돌파 4회 실패 후 재돌파 · 상단 우상향",
           "exits": [
             "일봉 5·10일선 추종",
             "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
             "일봉 60일선 이탈 시 전량 손절"
           ],
-          "stop": 52122
+          "stop": 133962
+        },
+        {
+          "code": "448900",
+          "name": "한국피아이엠",
+          "market": "KOSDAQ",
+          "tags": [
+            "치아 치료(임플란트 등)"
+          ],
+          "trading_value_eok": 385,
+          "market_cap_eok": 5400,
+          "close": 88900,
+          "change_percent": -4.1,
+          "volume": 429461,
+          "url": "https://m.stock.naver.com/domestic/stock/448900/total",
+          "flow": {
+            "date": "20261217",
+            "foreign": -3414,
+            "organ": -45944,
+            "individual": 48965
+          },
+          "section": "TREND_RALLY",
+          "section_name": "대시세 추세 랠리주",
+          "type": "B",
+          "reason": "480일선 돌파 2회 실패 후 재돌파 · 상단 우상향",
+          "exits": [
+            "일봉 5·10일선 추종",
+            "일봉 20일선 종가 이탈 시 50% 의무 분할 매도",
+            "일봉 60일선 이탈 시 전량 손절"
+          ],
+          "stop": 52364
         }
       ]
     }
   ],
-  "built_slot": "2026-12-17/close",
+  "built_slot": "2026-12-18/close",
   "rules_version": 8,
-  "updated_at": "2026-12-17T07:01:00.635846+00:00",
+  "updated_at": "2026-12-18T07:01:01.038950+00:00",
   "intraday": false
 }
