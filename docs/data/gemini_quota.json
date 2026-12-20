@@ -76,8 +76,8 @@
       },
       "gemini-3.8-flash": {
         "ReadTimeout": 8,
-        "503": 6,
-        "200": 1
+        "503": 7,
+        "200": 5
       }
     }
   },
@@ -120,5 +120,6 @@
   },
   "auto_models": [],
   "retired_models": [],
-  "models_checked_on": "2026-12-20"
+  "models_checked_on": "2026-12-20",
+  "backoff_until": "2026-12-20T08:02:00.000043+00:00"
 }
