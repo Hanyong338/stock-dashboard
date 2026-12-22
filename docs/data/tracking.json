@@ -49627,6 +49627,28 @@
       "final_ret": null,
       "closed_on": "",
       "checked_for": "2026-12-21"
+    },
+    {
+      "id": "kr:054920:MORNING_BREAKOUT:2026-12-22",
+      "market": "kr",
+      "code": "054920",
+      "name": "한컴위드",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "A",
+      "found_on": "2026-12-22",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "054920.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-22T01:01:01.177198+00:00",
+      "reason": "전일 고가 7,590 돌파 · 30분 거래대금 616억 · 거래량 전일 하루의 106%",
+      "stop": null,
+      "checked_for": "2026-12-21"
     }
   ],
   "updated_for": {
@@ -49634,8 +49656,8 @@
     "us": "2026-09-25"
   },
   "summary": {
-    "total": 1167,
-    "pending": 8,
+    "total": 1168,
+    "pending": 9,
     "active": 122,
     "half_tp": 401,
     "closed": 984,
@@ -49647,7 +49669,7 @@
     "avg_mdd": -7.06,
     "closed_avg_final": -2.53
   },
-  "updated_at": "2026-12-21T21:21:01.306996+00:00",
+  "updated_at": "2026-12-22T01:01:01.177198+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
