@@ -7,54 +7,33 @@
     "유형 B — 시초 갭 지지 N자 반등형 (+2~7% 갭 후 시초가 사수 + 당일 고가 재돌파)",
     "유형 C — 장기 이평선 갭 돌파형 (240·480일선을 장초반 거래대금으로 상향 돌파)"
   ],
-  "as_of": "2026-12-18 09:30",
-  "universe_count": 416,
+  "as_of": "2026-12-22 09:30",
+  "universe_count": 413,
   "fetch_failures": 0,
   "dropped": 0,
   "items": [
     {
-      "code": "032190",
-      "name": "다우데이타",
+      "code": "054920",
+      "name": "한컴위드",
       "market": "KOSDAQ",
       "tags": [],
-      "market_cap_eok": 8732,
+      "market_cap_eok": 2212,
       "type": "A",
-      "reason": "전일 고가 19,160 돌파 · 30분 거래대금 201억 · 거래량 전일 하루의 1675%",
+      "reason": "전일 고가 7,590 돌파 · 30분 거래대금 616억 · 거래량 전일 하루의 106%",
       "exits": [
         "09:30 전후 돌파 타점 확인 즉시 진입",
         "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
         "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
       ],
-      "url": "https://m.stock.naver.com/domestic/stock/032190/total",
-      "open_gap": 16.74,
-      "value_30m_eok": 201,
-      "vol_vs_prev_day": 1675,
-      "close": 24100,
-      "volume": 853655,
-      "change_percent": 26.44
-    },
-    {
-      "code": "328130",
-      "name": "루닛",
-      "market": "KOSDAQ",
-      "tags": [],
-      "market_cap_eok": 14966,
-      "type": "C",
-      "reason": "480일선 19,006 갭상승 출발으로 돌파 · 3분봉 5·10·20선 정배열 유지 · 30분 거래대금 157억",
-      "exits": [
-        "09:30 전후 돌파 타점 확인 즉시 진입",
-        "당일 VI 도달 또는 슈팅 시 +3~6% 분할 익절",
-        "당일 시초가 붕괴 또는 3분봉 20선 음봉 이탈 시 -2.0% 기계적 손절"
-      ],
-      "url": "https://m.stock.naver.com/domestic/stock/328130/total",
-      "open_gap": 1.16,
-      "value_30m_eok": 157,
-      "vol_vs_prev_day": 42,
-      "close": 19710,
-      "volume": 793859,
-      "change_percent": 4.01
+      "url": "https://m.stock.naver.com/domestic/stock/054920/total",
+      "open_gap": 2.8,
+      "value_30m_eok": 616,
+      "vol_vs_prev_day": 106,
+      "close": 7750,
+      "volume": 8398763,
+      "change_percent": 20.72
     }
   ],
-  "built_on": "2026-12-18",
-  "updated_at": "2026-12-18T01:01:00.554322+00:00"
+  "built_on": "2026-12-22",
+  "updated_at": "2026-12-22T01:01:01.177198+00:00"
 }
