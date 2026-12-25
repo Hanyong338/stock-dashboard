@@ -5,19 +5,8 @@
     "gemini-3.8-flash": "2026-12-24T08:02:00+00:00",
     "gemini-3.7-flash": "2026-10-08T07:02:00+00:00"
   },
-  "last_ok_model": "gemini-3.8-flash",
+  "last_ok_model": "gemini-3.6-flash",
   "sent": {
-    "2026-12-19": {
-      "gemini-3.6-flash": {
-        "503": 2,
-        "429": 1
-      },
-      "gemini-3.8-flash": {
-        "ReadTimeout": 8,
-        "503": 7,
-        "200": 5
-      }
-    },
     "2026-12-20": {
       "gemini-3.6-flash": {
         "ReadTimeout": 2,
@@ -82,7 +71,11 @@
     },
     "2026-12-25": {
       "gemini-3.6-flash": {
-        "ReadTimeout": 1
+        "ReadTimeout": 2,
+        "200": 1
+      },
+      "gemini-3.8-flash": {
+        "200": 1
       }
     }
   },
@@ -119,11 +112,11 @@
   "paid_key_fp": "c85e16c9",
   "probed": {
     "2026-12-25": [
-      "gemini-3.6-flash"
+      "gemini-3.6-flash",
+      "gemini-3.8-flash"
     ]
   },
   "auto_models": [],
   "retired_models": [],
-  "models_checked_on": "2026-12-26",
-  "backoff_until": "2026-12-25T08:47:03.104600+00:00"
+  "models_checked_on": "2026-12-26"
 }
