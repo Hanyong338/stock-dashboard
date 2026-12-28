@@ -51133,6 +51133,50 @@
       "final_ret": null,
       "closed_on": "",
       "checked_for": "2026-12-27"
+    },
+    {
+      "id": "kr:108490:MORNING_BREAKOUT:2026-12-28",
+      "market": "kr",
+      "code": "108490",
+      "name": "로보티즈",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "A",
+      "found_on": "2026-12-28",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "108490.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-28T00:41:01.198904+00:00",
+      "reason": "전일 고가 267,500 돌파 · 30분 거래대금 238억 · 거래량 전일 하루의 66%",
+      "stop": null,
+      "checked_for": "2026-12-27"
+    },
+    {
+      "id": "kr:394800:MORNING_BREAKOUT:2026-12-28",
+      "market": "kr",
+      "code": "394800",
+      "name": "쓰리빌리언",
+      "board": "KOSDAQ",
+      "tags": [],
+      "section": "MORNING_BREAKOUT",
+      "section_name": "모닝 브레이크아웃",
+      "type": "B",
+      "found_on": "2026-12-28",
+      "entry": null,
+      "stop_line": null,
+      "symbol": "394800.KQ",
+      "status": "PENDING",
+      "rets": [],
+      "last_date": "",
+      "snapshot_at": "2026-12-28T00:41:01.198904+00:00",
+      "reason": "시초 +2.6% 갭 · 시초가 11,370 사수 후 전반부 고점 재돌파(N자) · 3분봉 20선 지지 · 30분 거래대금 36억",
+      "stop": null,
+      "checked_for": "2026-12-27"
     }
   ],
   "updated_for": {
@@ -51140,8 +51184,8 @@
     "us": "2026-09-25"
   },
   "summary": {
-    "total": 1196,
-    "pending": 9,
+    "total": 1198,
+    "pending": 11,
     "active": 98,
     "half_tp": 418,
     "closed": 1038,
@@ -51153,7 +51197,7 @@
     "avg_mdd": -7.09,
     "closed_avg_final": -2.3
   },
-  "updated_at": "2026-12-27T21:21:00.696019+00:00",
+  "updated_at": "2026-12-28T00:41:01.198904+00:00",
   "rules_version": 5,
   "seeds_applied": [
     "kr-close-2026-09-21_23"
