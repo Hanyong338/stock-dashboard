@@ -80,6 +80,11 @@
         "ReadTimeout": 5,
         "503": 14
       }
+    },
+    "2026-12-29": {
+      "gemini-3.6-flash": {
+        "503": 1
+      }
     }
   },
   "exhausted_detail": {
@@ -114,12 +119,12 @@
   },
   "paid_key_fp": "c85e16c9",
   "probed": {
-    "2026-12-28": [
-      "gemini-3.6-flash",
-      "gemini-3.8-flash"
+    "2026-12-29": [
+      "gemini-3.6-flash"
     ]
   },
   "auto_models": [],
   "retired_models": [],
-  "models_checked_on": "2026-12-29"
+  "models_checked_on": "2026-12-29",
+  "backoff_until": "2026-12-29T08:40:13.519784+00:00"
 }
